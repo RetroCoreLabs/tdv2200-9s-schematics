@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TDV2200_9S")(type "KiCad")(uri "${KIPRJMOD}/TDV2200_9S.kicad_sym")(options "")(descr "Block symbols for the logical TD720 schematic"))
+)

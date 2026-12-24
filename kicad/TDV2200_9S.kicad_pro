@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "filename": "TDV2200_9S.kicad_pro",
+    "version": 3
+  },
+  "sheets": [
+    [
+      "3b9cf0d2-bca6-5b71-82f0-22f373977d5c",
+      "Root"
+    ],
+    [
+      "0fea430a-8a2d-5a67-b4b3-b544edb71c4f",
+      "td720_cpu_memory"
+    ],
+    [
+      "4d3f3984-bd00-55af-8dd5-275de8c88a7d",
+      "td720_io_decode"
+    ],
+    [
+      "cb2303f0-5667-5605-9f55-6ddd9f8c5411",
+      "td720_display"
+    ],
+    [
+      "b148e1e7-941c-56d9-9af9-de0748e9b97d",
+      "td720_link"
+    ],
+    [
+      "ce770d5d-8a10-5273-8799-e309ec4ce18e",
+      "td720_lightpen"
+    ],
+    [
+      "f83b9b1c-80ca-53aa-a9dd-76588d23937f",
+      "main_board_interface"
+    ]
+  ],
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  }
+}
