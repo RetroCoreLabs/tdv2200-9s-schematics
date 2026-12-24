@@ -1,0 +1,7 @@
+/* Sheet drawings are wide A3 pages: give them the full width and a white page behind them,
+   so the KiCad colours read the same in the dark scheme. */
+.md-typeset img[src$=".svg"] {
+  width: 100%;
+  background: #f5f4ef;
+  border: 1px solid var(--md-default-fg-color--lightest);
+}

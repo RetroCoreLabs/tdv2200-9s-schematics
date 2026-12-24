@@ -1,0 +1,70 @@
+# Documentation site for TDV2200_9S, built with MkDocs Material.
+#
+# Why MkDocs: this repository holds a KiCad drawing and documents, no code with an API
+# reference, so per the house standard (repo-standards standards/DOCS-SITE.md, section 1 rule 4)
+# it gets MkDocs Material.
+#
+# Shape A of that standard: the repository IS the docs folder. docs_dir is the repository root,
+# so README.md is the home page and every Markdown file in docs/ is a page; nothing is copied.
+# The nav is not listed here: MkDocs builds the page tree from the files. The sheet pages in
+# docs/sheets/ are written by eng/gen_sheet_pages.py from the KiCad sheets.
+#
+# Build, from the repository root (the output must be outside the checkout):
+#   mkdocs build --strict -f eng/docs-site/mkdocs.yml -d <a folder outside the checkout>
+site_name: TDV2200_9S
+site_description: Logical schematic of the TD720 graphics board of the Tandberg TDV 2200/9 S terminal
+site_url: https://retrocorelabs.github.io/TDV2200_9S/
+repo_url: https://github.com/RetroCoreLabs/TDV2200_9S
+repo_name: RetroCoreLabs/TDV2200_9S
+edit_uri: blob/master/
+docs_dir: ../..
+exclude_docs: |
+  /eng/
+  /kicad/
+  /.github/
+  /.claude/
+  README.template.md
+hooks:
+  - hooks.py
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle: {icon: material/brightness-auto, name: Switch to light mode}
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle: {icon: material/brightness-7, name: Switch to dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle: {icon: material/brightness-4, name: Switch to system preference}
+  features:
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - toc.follow
+    - content.code.copy
+extra_css:
+  - docs/site.css
+plugins:
+  - search
+markdown_extensions:
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify {kwds: {case: lower}}
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - footnotes
+  - def_list
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tabbed
+  - mdx_truly_sane_lists:
+      nested_indent: 2
+validation:
+  links: {not_found: warn, anchors: warn}
