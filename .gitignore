@@ -14,3 +14,7 @@ fp-info-cache
 
 # Scaffold written by repo-standards\tools\apply-standards.ps1. Copy from it, then delete it.
 README.template.md
+
+# Python byte code
+__pycache__/
+*.pyc
