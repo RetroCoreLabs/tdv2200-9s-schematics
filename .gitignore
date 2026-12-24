@@ -1,0 +1,16 @@
+# KiCad backups, caches and local state
+*-backups/
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_prl
+*.lck
+~*.lck
+_autosave-*
+fp-info-cache
+*-cache.lib
+*.erc
+*.rpt
+
+# Scaffold written by repo-standards\tools\apply-standards.ps1. Copy from it, then delete it.
+README.template.md

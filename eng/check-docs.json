@@ -1,0 +1,18 @@
+{
+  "_readme": [
+    "Waivers for check-docs.py, which reads this file from its own directory.",
+    "Every waiver needs a reason. See standards/README-TEMPLATE.md in the repo-standards repository."
+  ],
+  "app_folders": [],
+  "waivers": [
+    {
+      "files": [
+        "README.md"
+      ],
+      "checks": [
+        "BADGES"
+      ],
+      "reason": "Deferred, not approved. The four standard badges cannot be true yet: the repository has no build workflow, no release and no licence, and is not on GitHub. Add them when each exists."
+    }
+  ]
+}
