@@ -6,13 +6,14 @@
 #
 # Shape A of that standard: the repository IS the docs folder. docs_dir is the repository root,
 # so README.md is the home page and every Markdown file in docs/ is a page; nothing is copied.
-# The nav is not listed here: MkDocs builds the page tree from the files. The sheet pages in
-# docs/sheets/ are written by eng/gen_sheet_pages.py from the KiCad sheets.
+# The page tree (nav below) is listed by hand so it reads as a story: what the terminal is, how
+# it works, the drawing itself, the other models, then the detail and the sources. The sheet pages
+# in docs/sheets/ are written by eng/gen_sheet_pages.py from the KiCad sheets.
 #
 # Build, from the repository root (the output must be outside the checkout):
 #   mkdocs build --strict -f eng/docs-site/mkdocs.yml -d <a folder outside the checkout>
 site_name: tdv2200-9s-schematics
-site_description: Logical schematic of the TD720 graphics board of the Tandberg TDV 2200/9 S terminal, and a comparison of the TDV terminals
+site_description: How the TD720 graphics board of the Tandberg TDV 2200/9 S terminal works and connects to the main board - a logical schematic made from the firmware, and a comparison of the TDV terminals
 site_url: https://retrocorelabs.github.io/tdv2200-9s-schematics/
 repo_url: https://github.com/RetroCoreLabs/tdv2200-9s-schematics
 repo_name: RetroCoreLabs/tdv2200-9s-schematics
@@ -25,6 +26,26 @@ exclude_docs: |
   /.github/
   /.claude/
   README.template.md
+nav:
+  - Home: README.md
+  - How it works:
+    - docs/how-it-works/index.md
+    - How the boards talk: docs/how-it-works/link.md
+    - The graphics board: docs/how-it-works/graphics-board.md
+    - The picture memory: docs/how-it-works/picture-memory.md
+    - Known and not known: docs/how-it-works/known-and-unknown.md
+  - The schematics:
+    - docs/sheets/index.md
+    - Processor and memory: docs/sheets/td720_cpu_memory.md
+    - I/O ports: docs/sheets/td720_io_decode.md
+    - Display chip and picture memory: docs/sheets/td720_display.md
+    - Byte link to the main board: docs/sheets/td720_link.md
+    - Light pen: docs/sheets/td720_lightpen.md
+    - The main board's side: docs/sheets/main_board_interface.md
+  - Models compared: docs/TDV-MODELS-COMPARED.md
+  - Details and sources:
+    - Sources for every fact: docs/SOURCES.md
+    - Other sources: docs/details/related-sources.md
 hooks:
   - hooks.py
 theme:
@@ -40,6 +61,7 @@ theme:
       toggle: {icon: material/brightness-4, name: Switch to system preference}
   features:
     - navigation.indexes
+    - navigation.sections
     - navigation.path
     - navigation.top
     - navigation.footer

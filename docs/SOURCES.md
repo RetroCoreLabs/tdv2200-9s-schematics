@@ -14,7 +14,7 @@ Labels used below:
 | **Earlier board** | From documents of the original TDV 2200 (1980) main board, not the 9 S. Shown for comparison only. |
 | **NOT KNOWN** | No source shows it. Drawn as a box with that label, never as an invented part. |
 
-The ROM names, part numbers and checksums are listed in the [README](../README.md). The ROM images
+The ROM names, part numbers and checksums are listed in [Other sources](details/related-sources.md#rom-sets). The ROM images
 themselves are not in this repository.
 
 ---

@@ -1,7 +1,17 @@
 /* Sheet drawings are wide A3 pages: give them the full width and a white page behind them,
    so the KiCad colours read the same in the dark scheme. */
-.md-typeset img[src$=".svg"] {
+.md-typeset img[src*="svg/"][src$=".svg"] {
   width: 100%;
   background: #f5f4ef;
   border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+/* The hand-drawn pictures in docs/images/ carry their own light panel, so they need no frame of
+   their own. They are drawn 760 units wide; larger than that they only get blurry text. */
+.md-typeset img[src*="images/"][src$=".svg"] {
+  max-width: 760px;
+  background: none;
+  border: none;
+  display: block;
+  margin: 0 auto;
 }

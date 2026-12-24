@@ -7,7 +7,23 @@ not mean the terminal lacks the thing.
 Nothing here was measured on a real terminal. Facts marked "photo" were read by eye from a
 photograph; facts marked "ROM" were read in the firmware images.
 
-## Sources
+## At a glance
+
+| Model | Norsk Data name | Year | Processor | Graphics |
+|---|---|---|---|---|
+| TDV 2200 | NOT KNOWN | 1980 manuals | NOT KNOWN | NOT KNOWN |
+| TDV 2215 | ND-242 (ND-240 a variant) | 1983 specification | Intel 8085 | none |
+| TDV 2200/9 | ND-246, ND-266, ND-267 | NOT KNOWN | NOT KNOWN | NOT KNOWN |
+| TDV 2200/9 S | ND320 | 1984-1985 | Intel 8085 | TD720 board, 720 x 336 dots |
+| TDV 1200 | ND 110335, ND 110766 | 1988-1989 | Intel 80186 or 80188 | option: 1024 x 1024, 4 greys |
+
+The sources for each of these cells, and much more (ROMs, character sets, screens, keyboards,
+interfaces, set-up), are in the full tables below. The 720 x 336 size is from
+[The picture memory](how-it-works/picture-memory.md).
+
+## The full tables, with sources
+
+### Sources
 
 | Key | What it is | Where |
 |---|---|---|
@@ -24,7 +40,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | [MIR] | Norsk Data hardware pages and library index, local copy of the sintran.com site | page named in the cell |
 | [RONNY] | given by Ronny Hansen, 14 December 2026; not found in a document for this page | - |
 
-## Models and Norsk Data names
+### Models and Norsk Data names
 
 | Model | What it is | ND name |
 |---|---|---|
@@ -36,7 +52,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | TDV 2200/9 S national versions | Norwegian, Danish, Swedish, German, USASCII [9SUG section 4.2] | - |
 | TDV 1200/1, TDV 1200/7 | 1200/1: standard NOTIS terminal; 1200/7: VT220/NOTIS combination [1200PI] | ND 110335 "TDV 1200/1 Notis Graphics", ND 110766 "TDV 1200/7 Notis VT220 Alpha" [MIR, `hw-terminal`] |
 
-## Year and manuals
+### Year and manuals
 
 | Model | Year | Manuals |
 |---|---|---|
@@ -46,7 +62,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | TDV 2200/9 S | User's Guide November 1984 [9SUG]; ND 103240 released March 1984 [MIR]; the unit's label reads "85" [FVDM] | User's Guide (ND) 408356; Specifications and Installation Guide 402227; Reference Manual for Graphics 401616 [9SUG related publications] |
 | TDV 1200 | 1988 manuals [1200FS]; product sheet 1989 [1200PI] | ND-12045 parts 1 and 2, ND-12054-1, ND-812061-1 [MIR library index] |
 
-## Processor, ROMs and RAM
+### Processor, ROMs and RAM
 
 | Model | Processor | ROMs (part number, chip, size) | RAM |
 |---|---|---|---|
@@ -56,7 +72,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | TDV 2200/9 S | Intel 8085 [FVDM; 9SFW: the code uses RIM, RST 5.5-7.5 and TRAP] | main firmware 965090-24 -1- (27128, 16 KB, U93) and 965094-24 -3- (2764, 8 KB, U32); character generator 965115 -2- (27128, 16 KB, U63); 965190 -0- (82S129, U27); 961126 -0- (74S471, U67); 961127 -0- (82S131, U55) [ROMSET]. The board has a 27128 socket beside U31, sharing its chip enable [FVDM] | NOT KNOWN |
 | TDV 1200 | Intel 80186 or 80188; the marking is hidden [1200R] | U5 Intel D27512 64 KB and U15 27C010 128 KB, version 01.0 967200 [1200R, photo] | KM62256 32 KB, MB8464A 8 KB, M5M5165 8 KB, with a battery [1200R, photo] |
 
-## Character set and fonts
+### Character set and fonts
 
 | Model | Character cell | Character sets |
 |---|---|---|
@@ -66,7 +82,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | TDV 2200/9 S | NOT KNOWN | the national set and 14 more [9SUG]; `CSI n U` picks national set 1-11 [9SUG section 11.2]; 12 graphic pages by ESC A to ESC L [9SUG; 9SFW]. "A whole lot more pages in the character generator" than the 2215 [FVDM]: 16 KB against 4 KB [ROMSET] |
 | TDV 1200 | 9 x 16 box, 7 x 9 character at 80 columns; 6 x 16 box, 5 x 9 at 132 [1200PI] | G0-G3, line drawing, DEC supplemental, 12 national sets, loadable characters [1200R] |
 
-## Screen and attributes
+### Screen and attributes
 
 | Model | Screen | Attributes |
 |---|---|---|
@@ -76,7 +92,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | TDV 2200/9 S | 25 x 80 [9SFW]; 70 Hz on the green-screen ND 103240 [MIR] | as the 2215, plus SGR mode [9SUG; 9SFW] |
 | TDV 1200 | 14 inch, white phosphor, 70 Hz; 80 or 132 columns; 24 or 25 lines [1200PI; 1200R] | per-character SGR in this ROM; field attributes in 2115 mode per the manual [1200R; 1200FS] |
 
-## Graphics option
+### Graphics option
 
 | Model | Graphics |
 |---|---|
@@ -86,7 +102,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | TDV 2200/9 S | the TD720 graphics board, ND 965660: version A made by Digital Engineering ("Retro-Graphics"), version B by Tandberg Data; 6 DRAM of 16384 x 4 (48 KB); HD46505 or MC68B45 display controller; Z80A [MIR, `nd-965660`]. On the version A photo: Z8400AB1 Z80A CPU at U47, MC68B45P at U23, D27128 EPROM at U6, TMS4416-15NL RAM, "1984 Digital Engineering, Inc." [photo, MIR `nd-965660-1.jpg`]. ROMs 067141 (2764, U61) and 067142 (2764, U53) [ROMSET]. The drawing of this board is the [schematic in this repository](sheets/index.md) |
 | TDV 1200 | option: 1024 x 1024 page, 4 greys, mouse [1200FS]; command set NOT KNOWN [1200R] |
 
-## Keyboards
+### Keyboards
 
 | Model | Keyboard |
 |---|---|
@@ -96,7 +112,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | TDV 2200/9 S | item 4580, ROM 965313 -0- (2716) [FVDM, ROMSET]; MAB8035, 121 keys [MIR, `nd-965133A`]; item 4513 with two key locks, ROM 961299 -3- [MIR, `nd-965133`]. NOTIS keyboards [RONNY] |
 | TDV 1200 | item 8720: D8751, 114 keys; enhanced version 80C51, 122 keys [MIR, `nd-967003`, `nd-967053`] |
 
-## Interfaces
+### Interfaces
 
 | Model | Host line | Printer | Current loop |
 |---|---|---|---|
@@ -106,7 +122,7 @@ photograph; facts marked "ROM" were read in the firmware images.
 | TDV 2200/9 S | internal V.24; optional serial interface [MIR, `nd-326105`] | MC6850 at ports 18/19 [9SFW] | optional (the same 22xx adapters: NOT KNOWN) |
 | TDV 1200 | channel A always V.24 with modem support; channel B normally current loop, also V.11 or V.24 [1200FS] | on channel A, B or none [1200FS] | channel B [1200FS] |
 
-## Set-up and modes
+### Set-up and modes
 
 | Model | Set-up |
 |---|---|
