@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" role="img" aria-labelledby="t d">
+  <title id="t">How a dot maps to picture memory</title>
+  <desc id="d">Dot lines go to the four banks in turn: line 0 to bank 0, line 1 to bank 1, line 2 to bank 2, line 3 to bank 3, line 4 to bank 0 again. Inside a bank, the byte is 96 times line divided by 4, plus x divided by 8. The leftmost of the eight dots in a byte is bit 7.</desc>
+  <style>
+    text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;fill:#1d2430}
+    .title{font-size:28px;font-weight:700}
+    .h{font-size:22px;font-weight:700}
+    .l{font-size:21px}
+    .s{font-size:18px;fill:#5a6170}
+    .f{font-size:26px;font-family:Consolas,"Cascadia Mono",Menlo,monospace;fill:#1d2430}
+    .b0{fill:#d6e6f8;stroke:#2f6fb3;stroke-width:2}
+    .b1{fill:#d3efe5;stroke:#1f8a70;stroke-width:2}
+    .b2{fill:#f8e6c6;stroke:#c27c0e;stroke-width:2}
+    .b3{fill:#eadcf3;stroke:#8e44ad;stroke-width:2}
+  </style>
+  <rect x="1" y="1" width="758" height="698" rx="16" fill="#fbfaf7" stroke="#d9d6cc"/>
+  <text class="title" x="380" y="44" text-anchor="middle">From a dot to a bit in memory</text>
+
+  <!-- step 1: lines to banks -->
+  <text class="h" x="40" y="88">1. Each line goes to a bank, in turn</text>
+  <text class="s" x="40" y="116">dot lines, from the top</text>
+  <rect class="b0" x="40" y="128" width="280" height="32" rx="4"/><text class="l" x="54" y="151">line 0</text>
+  <rect class="b1" x="40" y="164" width="280" height="32" rx="4"/><text class="l" x="54" y="187">line 1</text>
+  <rect class="b2" x="40" y="200" width="280" height="32" rx="4"/><text class="l" x="54" y="223">line 2</text>
+  <rect class="b3" x="40" y="236" width="280" height="32" rx="4"/><text class="l" x="54" y="259">line 3</text>
+  <rect class="b0" x="40" y="272" width="280" height="32" rx="4"/><text class="l" x="54" y="295">line 4</text>
+  <rect class="b1" x="40" y="308" width="280" height="32" rx="4"/><text class="l" x="54" y="331">line 5</text>
+  <text class="s" x="180" y="366" text-anchor="middle">and so on</text>
+
+  <rect class="b0" x="380" y="128" width="340" height="46" rx="6"/><text class="l" x="396" y="158"><tspan style="font-weight:700">bank 0:</tspan> lines 0, 4, 8 ...</text>
+  <rect class="b1" x="380" y="182" width="340" height="46" rx="6"/><text class="l" x="396" y="212"><tspan style="font-weight:700">bank 1:</tspan> lines 1, 5, 9 ...</text>
+  <rect class="b2" x="380" y="236" width="340" height="46" rx="6"/><text class="l" x="396" y="266"><tspan style="font-weight:700">bank 2:</tspan> lines 2, 6, 10 ...</text>
+  <rect class="b3" x="380" y="290" width="340" height="46" rx="6"/><text class="l" x="396" y="320"><tspan style="font-weight:700">bank 3:</tspan> lines 3, 7, 11 ...</text>
+
+  <!-- step 2: the byte -->
+  <text class="h" x="40" y="430">2. The byte inside the bank</text>
+  <rect x="40" y="446" width="680" height="96" rx="12" fill="#ffffff" stroke="#d9d6cc" stroke-width="2"/>
+  <text class="f" x="380" y="484" text-anchor="middle">bank = line AND 3</text>
+  <text class="f" x="380" y="522" text-anchor="middle">byte = 96 × (line ÷ 4) + x ÷ 8</text>
+
+  <!-- step 3: the bit -->
+  <text class="h" x="40" y="590">3. The bit inside the byte</text>
+  <g>
+    <rect x="300" y="610" width="52" height="44" fill="#1f8a70" stroke="#1d2430" stroke-width="1.5"/><text class="l" x="326" y="639" text-anchor="middle" style="fill:#ffffff;font-weight:700">7</text>
+    <rect x="352" y="610" width="52" height="44" fill="#ffffff" stroke="#1d2430" stroke-width="1.5"/><text class="l" x="378" y="639" text-anchor="middle">6</text>
+    <rect x="404" y="610" width="52" height="44" fill="#ffffff" stroke="#1d2430" stroke-width="1.5"/><text class="l" x="430" y="639" text-anchor="middle">5</text>
+    <rect x="456" y="610" width="52" height="44" fill="#ffffff" stroke="#1d2430" stroke-width="1.5"/><text class="l" x="482" y="639" text-anchor="middle">4</text>
+    <rect x="508" y="610" width="52" height="44" fill="#ffffff" stroke="#1d2430" stroke-width="1.5"/><text class="l" x="534" y="639" text-anchor="middle">3</text>
+    <rect x="560" y="610" width="52" height="44" fill="#ffffff" stroke="#1d2430" stroke-width="1.5"/><text class="l" x="586" y="639" text-anchor="middle">2</text>
+    <rect x="612" y="610" width="52" height="44" fill="#ffffff" stroke="#1d2430" stroke-width="1.5"/><text class="l" x="638" y="639" text-anchor="middle">1</text>
+    <rect x="664" y="610" width="52" height="44" fill="#ffffff" stroke="#1d2430" stroke-width="1.5"/><text class="l" x="690" y="639" text-anchor="middle">0</text>
+  </g>
+  <text class="l" x="40" y="630">8 dots in a row.</text>
+  <text class="l" x="40" y="656">The leftmost is bit 7.</text>
+  <text class="s" x="508" y="680" text-anchor="middle">left on screen  →  right on screen</text>
+</svg>

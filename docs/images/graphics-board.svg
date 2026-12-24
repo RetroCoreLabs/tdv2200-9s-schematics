@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" role="img" aria-labelledby="t d">
+  <title id="t">Inside the TD720 graphics board</title>
+  <desc id="d">The Z80, the two firmware ROMs U61 and U53, the work RAM and the mailboxes sit on one board bus. Below the bus are the picture memory with its four banks behind one window, the display chip and the light pen inputs.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;fill:#1d2430}
+    .title{font-size:28px;font-weight:700}
+    .h{font-size:21px;font-weight:700}
+    .l{font-size:20px}
+    .s{font-size:18px;fill:#5a6170}
+    .box{fill:#ffffff;stroke:#1f8a70;stroke-width:2}
+    .cpu{fill:#1f8a70;stroke:#1f8a70;stroke-width:2}
+    .ln{stroke:#33415c;stroke-width:3;fill:none}
+    .bus{stroke:#1f8a70;stroke-width:3}
+    .unk{stroke:#8a8f98;stroke-width:3;fill:none;stroke-dasharray:8 6}
+  </style>
+  <rect x="1" y="1" width="758" height="618" rx="16" fill="#fbfaf7" stroke="#d9d6cc"/>
+  <text class="title" x="380" y="44" text-anchor="middle">Inside the graphics board</text>
+
+  <!-- to the main board -->
+  <line class="ln" x1="675" y1="66" x2="675" y2="96" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text class="s" x="663" y="86" text-anchor="end">to the main board</text>
+
+  <!-- top row -->
+  <rect class="cpu" x="24" y="100" width="140" height="110" rx="12"/>
+  <text class="h" x="94" y="150" text-anchor="middle" style="fill:#ffffff">Z80</text>
+  <text class="s" x="94" y="176" text-anchor="middle" style="fill:#e6f5ef">processor</text>
+  <rect class="box" x="176" y="100" width="134" height="110" rx="12"/>
+  <text class="h" x="243" y="140" text-anchor="middle">ROM U61</text>
+  <text class="s" x="243" y="166" text-anchor="middle">firmware</text>
+  <text class="s" x="243" y="188" text-anchor="middle">part 1, 8 KB</text>
+  <rect class="box" x="322" y="100" width="134" height="110" rx="12"/>
+  <text class="h" x="389" y="140" text-anchor="middle">ROM U53</text>
+  <text class="s" x="389" y="166" text-anchor="middle">firmware</text>
+  <text class="s" x="389" y="188" text-anchor="middle">part 2, 8 KB</text>
+  <rect class="box" x="468" y="100" width="134" height="110" rx="12"/>
+  <text class="h" x="535" y="140" text-anchor="middle">Work RAM</text>
+  <text class="s" x="535" y="166" text-anchor="middle">8 KB</text>
+  <rect x="614" y="100" width="122" height="110" rx="12" fill="#fbefd9" stroke="#c27c0e" stroke-width="2"/>
+  <text class="h" x="675" y="140" text-anchor="middle">Mailboxes</text>
+  <text class="s" x="675" y="166" text-anchor="middle">ports</text>
+  <text class="s" x="675" y="188" text-anchor="middle">20 and 40</text>
+
+  <!-- bus -->
+  <rect x="24" y="250" width="712" height="34" rx="17" fill="#1f8a70"/>
+  <text x="380" y="274" text-anchor="middle" style="font-size:19px;font-weight:700;fill:#ffffff">board bus: address and data</text>
+  <line class="bus" x1="94" y1="210" x2="94" y2="250"/>
+  <line class="bus" x1="243" y1="210" x2="243" y2="250"/>
+  <line class="bus" x1="389" y1="210" x2="389" y2="250"/>
+  <line class="bus" x1="535" y1="210" x2="535" y2="250"/>
+  <line class="bus" x1="675" y1="210" x2="675" y2="250"/>
+  <line class="bus" x1="160" y1="284" x2="160" y2="324"/>
+  <line class="bus" x1="455" y1="284" x2="455" y2="324"/>
+  <line class="bus" x1="655" y1="284" x2="655" y2="324"/>
+
+  <!-- picture memory -->
+  <rect x="24" y="324" width="300" height="222" rx="14" fill="#dff3ec" stroke="#1f8a70" stroke-width="2.5"/>
+  <text class="h" x="174" y="356" text-anchor="middle">Picture memory</text>
+  <text class="s" x="174" y="380" text-anchor="middle">one 8 KB window, four banks</text>
+  <rect class="box" x="84" y="398" width="200" height="34" rx="6"/>
+  <text class="l" x="184" y="422" text-anchor="middle">bank 0</text>
+  <rect class="box" x="74" y="430" width="200" height="34" rx="6"/>
+  <text class="l" x="174" y="454" text-anchor="middle">bank 1</text>
+  <rect class="box" x="64" y="462" width="200" height="34" rx="6"/>
+  <text class="l" x="164" y="486" text-anchor="middle">bank 2</text>
+  <rect class="box" x="54" y="494" width="200" height="34" rx="6"/>
+  <text class="l" x="154" y="518" text-anchor="middle">bank 3</text>
+
+  <!-- display chip -->
+  <rect class="box" x="370" y="324" width="170" height="120" rx="12" style="stroke-width:2.5"/>
+  <text class="h" x="455" y="370" text-anchor="middle">Display chip</text>
+  <text class="s" x="455" y="396" text-anchor="middle">6845 type</text>
+  <text class="s" x="455" y="418" text-anchor="middle">ports E0, E1</text>
+
+  <!-- light pen -->
+  <rect x="580" y="324" width="156" height="120" rx="12" fill="#ece9f7" stroke="#6b5ca5" stroke-width="2"/>
+  <text class="h" x="658" y="370" text-anchor="middle">Light pen</text>
+  <text class="s" x="658" y="396" text-anchor="middle">ports 20, 60</text>
+  <line class="ln" x1="580" y1="420" x2="542" y2="420" marker-end="url(#a)"/>
+
+  <!-- not known: refresh path and the dots out -->
+  <path class="unk" d="M324 480 H410 V446" marker-end="url(#g)"/>
+  <path class="unk" d="M500 446 V560" marker-end="url(#g)"/>
+  <text class="s" x="516" y="500">to the screen</text>
+  <text class="s" x="516" y="524">dashed: NOT KNOWN</text>
+  <text class="s" x="380" y="596" text-anchor="middle">Port 00 bits 0 and 1 choose which bank the window shows.</text>
+</svg>

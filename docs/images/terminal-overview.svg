@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 700" role="img" aria-labelledby="t d">
+  <title id="t">The TDV 2200/9 S terminal with its graphics board</title>
+  <desc id="d">The main board sits between the host computer, the printer, the keyboard and the tube. The TD720 graphics board hangs below it on a byte link and has its own processor, firmware, picture memory, display chip and light pen.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8f98"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;fill:#1d2430}
+    .title{font-size:28px;font-weight:700}
+    .h{font-size:22px;font-weight:700}
+    .l{font-size:20px}
+    .s{font-size:18px;fill:#5a6170}
+    .ext{fill:#ece9f7;stroke:#6b5ca5;stroke-width:2}
+    .main{fill:#e3eefa;stroke:#2f6fb3;stroke-width:2.5}
+    .mainin{fill:#ffffff;stroke:#2f6fb3;stroke-width:1.5}
+    .gfx{fill:#dff3ec;stroke:#1f8a70;stroke-width:2.5}
+    .gfxin{fill:#ffffff;stroke:#1f8a70;stroke-width:1.5}
+    .ln{stroke:#33415c;stroke-width:3;fill:none}
+    .unk{stroke:#8a8f98;stroke-width:3;fill:none;stroke-dasharray:8 6}
+  </style>
+  <rect x="1" y="1" width="758" height="698" rx="16" fill="#fbfaf7" stroke="#d9d6cc"/>
+  <text class="title" x="380" y="44" text-anchor="middle">The terminal and its graphics board</text>
+
+  <!-- outside world -->
+  <rect class="ext" x="150" y="72" width="200" height="64" rx="12"/>
+  <text class="h" x="250" y="112" text-anchor="middle">Host computer</text>
+  <rect class="ext" x="410" y="72" width="200" height="64" rx="12"/>
+  <text class="h" x="510" y="112" text-anchor="middle">Printer</text>
+  <line class="ln" x1="250" y1="140" x2="250" y2="186" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text class="s" x="262" y="169">host line</text>
+  <line class="ln" x1="510" y1="186" x2="510" y2="140" marker-end="url(#a)"/>
+  <text class="s" x="522" y="169">printer port</text>
+
+  <!-- main board -->
+  <rect class="main" x="150" y="190" width="460" height="190" rx="18"/>
+  <text class="h" x="380" y="224" text-anchor="middle">Main board</text>
+  <rect class="mainin" x="168" y="246" width="136" height="110" rx="10"/>
+  <text class="l" x="236" y="294" text-anchor="middle">8085</text>
+  <text class="l" x="236" y="320" text-anchor="middle">processor</text>
+  <rect class="mainin" x="312" y="246" width="136" height="110" rx="10"/>
+  <text class="l" x="380" y="294" text-anchor="middle">Firmware</text>
+  <text class="l" x="380" y="320" text-anchor="middle">U93 + U32</text>
+  <rect class="mainin" x="456" y="246" width="136" height="110" rx="10"/>
+  <text class="l" x="524" y="294" text-anchor="middle">Text</text>
+  <text class="l" x="524" y="320" text-anchor="middle">screen</text>
+
+  <!-- keyboard and tube -->
+  <rect class="ext" x="20" y="250" width="112" height="100" rx="12"/>
+  <text class="h" x="76" y="307" text-anchor="middle">Keyboard</text>
+  <line class="ln" x1="132" y1="300" x2="148" y2="300" marker-end="url(#a)"/>
+  <rect class="ext" x="628" y="250" width="112" height="100" rx="12"/>
+  <text class="h" x="684" y="307" text-anchor="middle">Tube</text>
+  <line class="ln" x1="610" y1="300" x2="626" y2="300" marker-end="url(#a)"/>
+
+  <!-- the link -->
+  <line class="ln" x1="300" y1="384" x2="300" y2="446" marker-start="url(#a)" marker-end="url(#a)" style="stroke-width:4"/>
+  <text class="l" x="316" y="412" style="font-weight:600">byte link</text>
+  <text class="s" x="316" y="436">cable J2</text>
+
+  <!-- graphics board -->
+  <rect class="gfx" x="150" y="450" width="460" height="196" rx="18"/>
+  <text class="h" x="380" y="484" text-anchor="middle">TD720 graphics board</text>
+  <rect class="gfxin" x="164" y="504" width="104" height="120" rx="10"/>
+  <text class="l" x="216" y="558" text-anchor="middle">Z80</text>
+  <text class="s" x="216" y="584" text-anchor="middle">processor</text>
+  <rect class="gfxin" x="276" y="504" width="104" height="120" rx="10"/>
+  <text class="l" x="328" y="558" text-anchor="middle">Firmware</text>
+  <text class="s" x="328" y="584" text-anchor="middle">U61 + U53</text>
+  <rect class="gfxin" x="388" y="504" width="104" height="120" rx="10"/>
+  <text class="l" x="440" y="558" text-anchor="middle">Picture</text>
+  <text class="s" x="440" y="584" text-anchor="middle">memory</text>
+  <rect class="gfxin" x="500" y="504" width="96" height="120" rx="10"/>
+  <text class="l" x="548" y="558" text-anchor="middle">Display</text>
+  <text class="s" x="548" y="584" text-anchor="middle">chip</text>
+
+  <!-- light pen -->
+  <rect class="ext" x="20" y="500" width="112" height="100" rx="12"/>
+  <text class="h" x="76" y="545" text-anchor="middle">Light</text>
+  <text class="h" x="76" y="572" text-anchor="middle">pen</text>
+  <line class="ln" x1="132" y1="550" x2="148" y2="550" marker-end="url(#a)"/>
+
+  <!-- graphics picture to the tube: path not known -->
+  <path class="unk" d="M610 560 H684 V356" marker-end="url(#g)"/>
+  <text class="s" x="684" y="600" text-anchor="middle">route</text>
+  <text class="s" x="684" y="622" text-anchor="middle">NOT KNOWN</text>
+</svg>

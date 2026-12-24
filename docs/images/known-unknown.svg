@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1072" role="img" aria-labelledby="t d">
+  <title id="t">What is known and what is not known</title>
+  <desc id="d">Green: known from the firmware. Amber: worked out backwards from the firmware's arithmetic. Grey: not known, no source shows it.</desc>
+  <style>
+    text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;fill:#1d2430}
+    .title{font-size:30px;font-weight:700}
+    .h{font-size:25px;font-weight:700}
+    .t{font-size:23px}
+    .k{fill:#d3efe5;stroke:#1f8a70;stroke-width:2}
+    .r{fill:#f8e6c6;stroke:#c27c0e;stroke-width:2}
+    .u{fill:#efefef;stroke:#8a8f98;stroke-width:2;stroke-dasharray:7 5}
+    .ut{font-size:23px;fill:#454b55}
+  </style>
+  <rect x="1" y="1" width="758" height="1070" rx="16" fill="#fbfaf7" stroke="#d9d6cc"/>
+  <text class="title" x="380" y="46" text-anchor="middle">Known and not known</text>
+  <circle cx="34" cy="83" r="10" fill="#1f8a70"/>
+  <text class="h" x="54" y="92">Known from the firmware</text>
+  <rect class="k" x="24" y="112" width="350" height="58" rx="10"/><text class="t" x="199" y="149" text-anchor="middle">Memory map</text>
+  <rect class="k" x="386" y="112" width="350" height="58" rx="10"/><text class="t" x="561" y="149" text-anchor="middle">Every I/O port used</text>
+  <rect class="k" x="24" y="180" width="350" height="58" rx="10"/><text class="t" x="199" y="217" text-anchor="middle">Mailbox status bits</text>
+  <rect class="k" x="386" y="180" width="350" height="58" rx="10"/><text class="t" x="561" y="217" text-anchor="middle">Display chip settings</text>
+  <rect class="k" x="24" y="248" width="350" height="58" rx="10"/><text class="t" x="199" y="285" text-anchor="middle">Picture memory layout</text>
+  <rect class="k" x="386" y="248" width="350" height="58" rx="10"/><text class="t" x="561" y="285" text-anchor="middle">Light pen status bits</text>
+  <rect class="k" x="24" y="316" width="350" height="58" rx="10"/><text class="t" x="199" y="353" text-anchor="middle">Main board ports 80, 90</text>
+  <rect class="k" x="386" y="316" width="350" height="58" rx="10"/><text class="t" x="561" y="353" text-anchor="middle">Both ROMs read</text>
+  <rect class="k" x="24" y="384" width="350" height="58" rx="10"/><text class="t" x="199" y="421" text-anchor="middle">Reset and start-up code</text>
+  <circle cx="34" cy="483" r="10" fill="#c27c0e"/>
+  <text class="h" x="54" y="492">Worked out backwards</text>
+  <rect class="r" x="24" y="512" width="350" height="58" rx="10"/><text class="t" x="199" y="549" text-anchor="middle">Port 60 bit meanings</text>
+  <circle cx="34" cy="611" r="10" fill="#8a8f98"/>
+  <text class="h" x="54" y="620">NOT KNOWN</text>
+  <rect class="u" x="24" y="640" width="350" height="58" rx="10"/><text class="ut" x="199" y="677" text-anchor="middle">Z80 clock</text>
+  <rect class="u" x="386" y="640" width="350" height="58" rx="10"/><text class="ut" x="561" y="677" text-anchor="middle">NMI and reset source</text>
+  <rect class="u" x="24" y="708" width="350" height="58" rx="10"/><text class="ut" x="199" y="745" text-anchor="middle">Address decode chips</text>
+  <rect class="u" x="386" y="708" width="350" height="58" rx="10"/><text class="ut" x="561" y="745" text-anchor="middle">RAM chips</text>
+  <rect class="u" x="24" y="776" width="350" height="58" rx="10"/><text class="ut" x="199" y="813" text-anchor="middle">Latch bits 3-7, port C0</text>
+  <rect class="u" x="386" y="776" width="350" height="58" rx="10"/><text class="ut" x="561" y="813" text-anchor="middle">Memory to display path</text>
+  <rect class="u" x="24" y="844" width="350" height="58" rx="10"/><text class="ut" x="199" y="881" text-anchor="middle">Dots out, mix with text</text>
+  <rect class="u" x="386" y="844" width="350" height="58" rx="10"/><text class="ut" x="561" y="881" text-anchor="middle">Mailbox chips</text>
+  <rect class="u" x="24" y="912" width="350" height="58" rx="10"/><text class="ut" x="199" y="949" text-anchor="middle">Light pen circuit</text>
+  <rect class="u" x="386" y="912" width="350" height="58" rx="10"/><text class="ut" x="561" y="949" text-anchor="middle">Main board 80/90 decode</text>
+  <rect class="u" x="24" y="980" width="350" height="58" rx="10"/><text class="ut" x="199" y="1017" text-anchor="middle">Where the video joins</text>
+  <rect class="u" x="386" y="980" width="350" height="58" rx="10"/><text class="ut" x="561" y="1017" text-anchor="middle">The job of U9</text>
+</svg>
