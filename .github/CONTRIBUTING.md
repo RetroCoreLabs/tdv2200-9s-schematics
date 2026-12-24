@@ -1,4 +1,4 @@
-# Contributing to TDV2200_9S
+# Contributing to tdv2200-9s-schematics
 
 Thanks for looking. This file says what you need, what a change to the drawing must carry, and what
 will get a change sent back.
@@ -93,4 +93,5 @@ the old name `HackerCorpLabs` is retired and must not appear in anything new.
 
 ## Licence
 
-No licence has been chosen for this repository yet.
+By contributing you agree your work is licensed under Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0), the licence in [LICENSE](../LICENSE).

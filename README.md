@@ -1,6 +1,9 @@
-# TDV2200_9S
+# tdv2200-9s-schematics
 
-**TDV2200_9S is a KiCad drawing of the graphics board inside the Tandberg TDV 2200/9 S terminal and
+[![docs site](https://github.com/RetroCoreLabs/tdv2200-9s-schematics/actions/workflows/docs.yml/badge.svg)](https://github.com/RetroCoreLabs/tdv2200-9s-schematics/actions/workflows/docs.yml)
+[![licence](https://img.shields.io/github/license/RetroCoreLabs/tdv2200-9s-schematics)](LICENSE)
+
+**tdv2200-9s-schematics is a KiCad drawing of the graphics board inside the Tandberg TDV 2200/9 S terminal and
 its link to the main board, drawn from what the boards' own firmware does, for anyone repairing,
 documenting or emulating the terminal.**
 
@@ -60,11 +63,9 @@ No tagged release yet. What is in the repository, checked on 24 December 2026:
 
 ## Quick start
 
-The repository is not on GitHub yet; the clone URL below is the planned one.
-
 ```powershell
-git clone https://github.com/RetroCoreLabs/TDV2200_9S.git
-cd TDV2200_9S
+git clone https://github.com/RetroCoreLabs/tdv2200-9s-schematics.git
+cd tdv2200-9s-schematics
 kicad-cli sch erc kicad\TDV2200_9S.kicad_sch
 start kicad\TDV2200_9S.kicad_pro
 ```
@@ -126,6 +127,8 @@ that run its original firmware. Reference: [SIGGRAPH 1985 exhibitor listing, Tan
 
 - [docs/SOURCES.md](docs/SOURCES.md) - every fact on every sheet and the firmware address or file
   that proves it.
+- [docs/TDV-MODELS-COMPARED.md](docs/TDV-MODELS-COMPARED.md) - the TDV 2200, 2200/9, 2200/9 S, 2215
+  and 1200 side by side, every cell with its source.
 - [docs/sheets/](docs/sheets/index.md) - one page per sheet: the drawing, every block with its
   pins and nets, every NOT KNOWN box and the notes on the sheet. Written by
   `eng/gen_sheet_pages.py` from the KiCad files.
@@ -210,4 +213,4 @@ See [.github/CONTRIBUTING.md](.github/CONTRIBUTING.md). Every new fact needs its
 
 ## Licence
 
-No licence has been chosen yet.
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0). See [LICENSE](LICENSE).

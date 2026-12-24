@@ -13,7 +13,7 @@ import os
 import re
 
 log = logging.getLogger("mkdocs.hooks.tdv2200_9s")
-REPO = "https://github.com/RetroCoreLabs/TDV2200_9S"
+REPO = "https://github.com/RetroCoreLabs/tdv2200-9s-schematics"
 BRANCH = "master"
 LINK = re.compile(r"\]\(([^)#\s]+)(#[^)\s]*)?\)")
 ALERT = re.compile(r"^> \[!(NOTE|TIP|IMPORTANT|WARNING|CAUTION)\]\n((?:>.*\n?)*)", re.M)

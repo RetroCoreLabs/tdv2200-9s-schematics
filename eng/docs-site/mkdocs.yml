@@ -1,4 +1,4 @@
-# Documentation site for TDV2200_9S, built with MkDocs Material.
+# Documentation site for tdv2200-9s-schematics, built with MkDocs Material.
 #
 # Why MkDocs: this repository holds a KiCad drawing and documents, no code with an API
 # reference, so per the house standard (repo-standards standards/DOCS-SITE.md, section 1 rule 4)
@@ -11,12 +11,13 @@
 #
 # Build, from the repository root (the output must be outside the checkout):
 #   mkdocs build --strict -f eng/docs-site/mkdocs.yml -d <a folder outside the checkout>
-site_name: TDV2200_9S
-site_description: Logical schematic of the TD720 graphics board of the Tandberg TDV 2200/9 S terminal
-site_url: https://retrocorelabs.github.io/TDV2200_9S/
-repo_url: https://github.com/RetroCoreLabs/TDV2200_9S
-repo_name: RetroCoreLabs/TDV2200_9S
+site_name: tdv2200-9s-schematics
+site_description: Logical schematic of the TD720 graphics board of the Tandberg TDV 2200/9 S terminal, and a comparison of the TDV terminals
+site_url: https://retrocorelabs.github.io/tdv2200-9s-schematics/
+repo_url: https://github.com/RetroCoreLabs/tdv2200-9s-schematics
+repo_name: RetroCoreLabs/tdv2200-9s-schematics
 edit_uri: blob/master/
+copyright: Licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> - RetroCore Labs - <a href="https://github.com/RetroCoreLabs/tdv2200-9s-schematics">source on GitHub</a>
 docs_dir: ../..
 exclude_docs: |
   /eng/
