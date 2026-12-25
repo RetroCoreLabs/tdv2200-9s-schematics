@@ -1,0 +1,4 @@
+# What the programs in this folder need besides Python 3.
+# The build server installs these to run 'pages.py --check'.
+numpy==2.2.5
+opencv-python-headless==5.1.0.95

@@ -4,6 +4,7 @@
 
 The TD720 graphics board as traced from photos: 69 chips, 1168 pins. 270 pins have a traced net, 398 an inferred one, 500 none. What the three words mean is on [The board, traced from photos](index.md#the-three-kinds-of-join).
 
+- **Name**: the pin's name in the data sheet. The pins of a plain gate have none; there the column says *input* or *output*.
 - **Net**: a name such as D0 or +5V is a signal that is known by name. N and a number is a traced net with no name yet. UNDER and FAINT with a number are nets the program joined by inference; the name says how, not what the line is.
 - **How**: *traced*, or *inferred* with the code of its reason. The codes are explained in the [measuring plan](measuring-plan.md#3-the-inferred-joins).
 - **Also on this net**: the other pads on the same net. C is a capacitor, R a resistor, RP a resistor pack, J a connector, E a strap pin.
@@ -14,19 +15,19 @@ The TD720 graphics board as traced from photos: 69 chips, 1168 pins. 270 pins ha
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | N060 | traced | U2-1 (/R) |
-| 2 |  | +5V | inferred, B6 | 142 other pins |
-| 3 |  | N027 | inferred, B6 | J1-3, R2-2, U10-12, U12-12 |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
-| 6 |  |  |  |  |
+| 1 | output | N060 | traced | U2-1 (/R) |
+| 2 | input | +5V | inferred, B6 | 142 other pins |
+| 3 | input | N027 | inferred, B6 | J1-3, R2-2, U10-12, U12-12 |
+| 4 | output |  |  |  |
+| 5 | input |  |  |  |
+| 6 | input |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  | N051 | traced | U4-3 |
-| 9 |  | +5V | inferred, B6 | 142 other pins |
-| 10 |  | N050 | traced | U5-10 (/S) |
-| 11 |  | +5V | inferred, B6 | 142 other pins |
-| 12 |  |  |  |  |
-| 13 |  | FAINT015 | inferred, B6 | U17-14 (J) |
+| 8 | input | N051 | traced | U4-3 |
+| 9 | input | +5V | inferred, B6 | 142 other pins |
+| 10 | output | N050 | traced | U5-10 (/S) |
+| 11 | input | +5V | inferred, B6 | 142 other pins |
+| 12 | input |  |  |  |
+| 13 | output | FAINT015 | inferred, B6 | U17-14 (J) |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U2
@@ -79,19 +80,19 @@ The TD720 graphics board as traced from photos: 69 chips, 1168 pins. 270 pins ha
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  | N051 | traced | U1-8 |
-| 4 |  |  |  |  |
-| 5 |  | FAINT020 | inferred, B6 | U13-10, U17-6 (Q) |
-| 6 |  |  |  |  |
+| 1 | input |  |  |  |
+| 2 | input |  |  |  |
+| 3 | input | N051 | traced | U1-8 |
+| 4 | input |  |  |  |
+| 5 | input | FAINT020 | inferred, B6 | U13-10, U17-6 (Q) |
+| 6 | output |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  | FAINT021 | inferred, B6 | U5-2 (D) |
-| 9 |  |  |  |  |
-| 10 |  | N053 | traced | R4-1 |
-| 11 |  | +5V | inferred, B6 | 142 other pins |
-| 12 |  |  |  |  |
-| 13 |  |  |  |  |
+| 8 | output | FAINT021 | inferred, B6 | U5-2 (D) |
+| 9 | input |  |  |  |
+| 10 | input | N053 | traced | R4-1 |
+| 11 | input | +5V | inferred, B6 | 142 other pins |
+| 12 | output |  |  |  |
+| 13 | input |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U5
@@ -142,19 +143,19 @@ The TD720 graphics board as traced from photos: 69 chips, 1168 pins. 270 pins ha
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  | N062 | traced | U14-9 |
-| 4 |  | N063 | inferred, B6 | U6-1 (/R), U6-2 (D), U6-4 (/S), U8-3 (D0), U20-2, U26-1, U43-1 (/OE), U48-10 (I0b) |
-| 5 |  | BUF-IN6 | traced | U33-5 (O1), U34-5 (O1), U39-15 (I2b), U40-15 (I2b) |
-| 6 |  |  |  |  |
+| 1 | input |  |  |  |
+| 2 | output |  |  |  |
+| 3 | input | N062 | traced | U14-9 |
+| 4 | output | N063 | inferred, B6 | U6-1 (/R), U6-2 (D), U6-4 (/S), U8-3 (D0), U20-2, U26-1, U43-1 (/OE), U48-10 (I0b) |
+| 5 | input | BUF-IN6 | traced | U33-5 (O1), U34-5 (O1), U39-15 (I2b), U40-15 (I2b) |
+| 6 | output |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | +5V | inferred, B2 | 142 other pins |
-| 10 |  |  |  |  |
-| 11 |  |  |  |  |
-| 12 |  |  |  |  |
-| 13 |  | N049 | traced | U11-11 (C), U23-21 (CLK) |
+| 8 | output |  |  |  |
+| 9 | input | +5V | inferred, B2 | 142 other pins |
+| 10 | output |  |  |  |
+| 11 | input |  |  |  |
+| 12 | output |  |  |  |
+| 13 | input | N049 | traced | U11-11 (C), U23-21 (CLK) |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U8
@@ -213,19 +214,19 @@ N82S123: PROM, 32 x 8 bits (Signetics).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | N082 | traced | U10-4, U29-13 (O2) |
-| 2 |  | N080 | traced | U12-5 |
-| 3 |  | N081 | traced | U11-1 (/R) |
-| 4 |  | N082 | traced | U10-1, U29-13 (O2) |
-| 5 |  | UNDER005 | inferred, B5 | U35-2 (D), U35-4 (/S), U47-22 (/WR) |
-| 6 |  |  |  |  |
+| 1 | input | N082 | traced | U10-4, U29-13 (O2) |
+| 2 | input | N080 | traced | U12-5 |
+| 3 | output | N081 | traced | U11-1 (/R) |
+| 4 | input | N082 | traced | U10-1, U29-13 (O2) |
+| 5 | input | UNDER005 | inferred, B5 | U35-2 (D), U35-4 (/S), U47-22 (/WR) |
+| 6 | output |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | FAINT030 | inferred, B6 | U11-8 (/Q) |
-| 10 |  | N070 | traced | C11-1 |
-| 11 |  | N066 | traced | U17-1 (/R) |
-| 12 |  | N027 | inferred, B6 | J1-3, R2-2, U1-3, U12-12 |
-| 13 |  | +5V | inferred, B6 | 142 other pins |
+| 8 | output |  |  |  |
+| 9 | input | FAINT030 | inferred, B6 | U11-8 (/Q) |
+| 10 | input | N070 | traced | C11-1 |
+| 11 | output | N066 | traced | U17-1 (/R) |
+| 12 | input | N027 | inferred, B6 | J1-3, R2-2, U1-3, U12-12 |
+| 13 | input | +5V | inferred, B6 | 142 other pins |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U11
@@ -255,19 +256,19 @@ N82S123: PROM, 32 x 8 bits (Signetics).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  | FAINT031 | inferred, B6 | U12-3, U36-5 (E2) |
-| 3 |  | FAINT031 | inferred, B6 | U12-2, U36-5 (E2) |
-| 4 |  |  |  |  |
-| 5 |  | N080 | traced | U10-2 |
-| 6 |  |  |  |  |
+| 1 | input |  |  |  |
+| 2 | output | FAINT031 | inferred, B6 | U12-3, U36-5 (E2) |
+| 3 | input | FAINT031 | inferred, B6 | U12-2, U36-5 (E2) |
+| 4 | output |  |  |  |
+| 5 | input | N080 | traced | U10-2 |
+| 6 | output |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  |  |  |  |
-| 10 |  |  |  |  |
-| 11 |  | FAINT036 | inferred, B6 | U19-15 (O5) |
-| 12 |  | N027 | traced | J1-3, R2-2, U1-3, U10-12 |
-| 13 |  |  |  |  |
+| 8 | output |  |  |  |
+| 9 | input |  |  |  |
+| 10 | output |  |  |  |
+| 11 | input | FAINT036 | inferred, B6 | U19-15 (O5) |
+| 12 | output | N027 | traced | J1-3, R2-2, U1-3, U10-12 |
+| 13 | input |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U13
@@ -276,19 +277,19 @@ N82S123: PROM, 32 x 8 bits (Signetics).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  | GND | inferred, B6 | 135 other pins |
-| 3 |  |  |  |  |
-| 4 |  | GND | inferred, B6 | 135 other pins |
-| 5 |  |  |  |  |
-| 6 |  | N079 | traced | U34-1 (OE) |
+| 1 | input |  |  |  |
+| 2 | input | GND | inferred, B6 | 135 other pins |
+| 3 | output |  |  |  |
+| 4 | input | GND | inferred, B6 | 135 other pins |
+| 5 | input |  |  |  |
+| 6 | output | N079 | traced | U34-1 (OE) |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  | N075 | traced | U13-12, U13-13 |
-| 9 |  |  |  |  |
-| 10 |  | FAINT020 | inferred, B6 | U4-5, U17-6 (Q) |
-| 11 |  |  |  |  |
-| 12 |  | N075 | inferred, B6 | U13-8, U13-13 |
-| 13 |  | N075 | traced | U13-8, U13-12 |
+| 8 | output | N075 | traced | U13-12, U13-13 |
+| 9 | input |  |  |  |
+| 10 | input | FAINT020 | inferred, B6 | U4-5, U17-6 (Q) |
+| 11 | output |  |  |  |
+| 12 | input | N075 | inferred, B6 | U13-8, U13-13 |
+| 13 | input | N075 | traced | U13-8, U13-12 |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U14
@@ -297,19 +298,19 @@ N82S123: PROM, 32 x 8 bits (Signetics).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  | N029 | traced | U16-3 (I/O2), U23-28 (D5), U39-14 (O2a) |
-| 3 |  | N085 | traced | U18-1 (/R) |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
-| 6 |  | FAINT034 | inferred, B6 | RP3-1 |
+| 1 | input |  |  |  |
+| 2 | input | N029 | traced | U16-3 (I/O2), U23-28 (D5), U39-14 (O2a) |
+| 3 | output | N085 | traced | U18-1 (/R) |
+| 4 | input |  |  |  |
+| 5 | input |  |  |  |
+| 6 | output | FAINT034 | inferred, B6 | RP3-1 |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  | N077 | traced | U15-14 (I0d) |
-| 9 |  | N062 | traced | U7-3 |
-| 10 |  |  |  |  |
-| 11 |  |  |  |  |
-| 12 |  |  |  |  |
-| 13 |  |  |  |  |
+| 8 | output | N077 | traced | U15-14 (I0d) |
+| 9 | input | N062 | traced | U7-3 |
+| 10 | input |  |  |  |
+| 11 | output |  |  |  |
+| 12 | input |  |  |  |
+| 13 | input |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U15
@@ -437,19 +438,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  | N063 | inferred, B6 | U6-1 (/R), U6-2 (D), U6-4 (/S), U7-4, U8-3 (D0), U26-1, U43-1 (/OE), U48-10 (I0b) |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  | FAINT037 | inferred, B6 | U36-15 (O0) |
-| 6 |  | N109 | traced | U46-11 (Cp) |
+| 1 | input |  |  |  |
+| 2 | input | N063 | inferred, B6 | U6-1 (/R), U6-2 (D), U6-4 (/S), U7-4, U8-3 (D0), U26-1, U43-1 (/OE), U48-10 (I0b) |
+| 3 | output |  |  |  |
+| 4 | input |  |  |  |
+| 5 | input | FAINT037 | inferred, B6 | U36-15 (O0) |
+| 6 | output | N109 | traced | U46-11 (Cp) |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  |  |  |  |
-| 10 |  | N098 | traced | U20-13 |
-| 11 |  | UNDER003 | inferred, B5 | U2-3 (C) |
-| 12 |  |  |  |  |
-| 13 |  | N098 | traced | U20-10 |
+| 8 | output |  |  |  |
+| 9 | input |  |  |  |
+| 10 | input | N098 | traced | U20-13 |
+| 11 | output | UNDER003 | inferred, B5 | U2-3 (C) |
+| 12 | input |  |  |  |
+| 13 | input | N098 | traced | U20-10 |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U21
@@ -597,19 +598,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | N063 | inferred, B6 | U6-1 (/R), U6-2 (D), U6-4 (/S), U7-4, U8-3 (D0), U20-2, U43-1 (/OE), U48-10 (I0b) |
-| 2 |  | N102 | traced | U26-5, U27-3 (C) |
-| 3 |  | N105 | traced | U38-4 (I2a) |
-| 4 |  |  |  |  |
-| 5 |  | N102 | traced | U26-2, U27-3 (C) |
-| 6 |  | N103 | traced | U28-1 |
+| 1 | input | N063 | inferred, B6 | U6-1 (/R), U6-2 (D), U6-4 (/S), U7-4, U8-3 (D0), U20-2, U43-1 (/OE), U48-10 (I0b) |
+| 2 | input | N102 | traced | U26-5, U27-3 (C) |
+| 3 | output | N105 | traced | U38-4 (I2a) |
+| 4 | input |  |  |  |
+| 5 | input | N102 | traced | U26-2, U27-3 (C) |
+| 6 | output | N103 | traced | U28-1 |
 | 7 | GND | GND | traced | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  |  |  |  |
-| 10 |  |  |  |  |
-| 11 |  |  |  |  |
-| 12 |  |  |  |  |
-| 13 |  |  |  |  |
+| 8 | output |  |  |  |
+| 9 | input |  |  |  |
+| 10 | input |  |  |  |
+| 11 | output |  |  |  |
+| 12 | input |  |  |  |
+| 13 | input |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U27
@@ -639,19 +640,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | N103 | traced | U26-6 |
-| 2 |  | GND | inferred, B6 | 135 other pins |
-| 3 |  |  |  |  |
-| 4 |  | GND | inferred, B6 | 135 other pins |
-| 5 |  |  |  |  |
-| 6 |  |  |  |  |
+| 1 | input | N103 | traced | U26-6 |
+| 2 | input | GND | inferred, B6 | 135 other pins |
+| 3 | output |  |  |  |
+| 4 | input | GND | inferred, B6 | 135 other pins |
+| 5 | input |  |  |  |
+| 6 | output |  |  |  |
 | 7 | GND | GND | traced | 135 other pins |
-| 8 |  | N096 | traced | RP6-7 |
-| 9 |  | N087 | traced | U19-5 (O1) |
-| 10 |  | N095 | traced | U28-12, U28-13 |
-| 11 |  |  |  |  |
-| 12 |  | N095 | inferred, B6 | U28-10, U28-13 |
-| 13 |  | N095 | traced | U28-10, U28-12 |
+| 8 | output | N096 | traced | RP6-7 |
+| 9 | input | N087 | traced | U19-5 (O1) |
+| 10 | input | N095 | traced | U28-12, U28-13 |
+| 11 | output |  |  |  |
+| 12 | input | N095 | inferred, B6 | U28-10, U28-13 |
+| 13 | input | N095 | traced | U28-10, U28-12 |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U29
@@ -706,19 +707,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  | N130 | traced | U32-1 |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  | N035 | traced | C25-1, R9-2, U35-3 (C) |
-| 6 |  | N132 | traced | R11-2, R12-2 |
+| 1 | input |  |  |  |
+| 2 | output | N130 | traced | U32-1 |
+| 3 | input |  |  |  |
+| 4 | output |  |  |  |
+| 5 | input | N035 | traced | C25-1, R9-2, U35-3 (C) |
+| 6 | output | N132 | traced | R11-2, R12-2 |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | N112 | traced | U30-14 (Q0) |
-| 10 |  |  |  |  |
-| 11 |  | N113 | traced | U30-13 (Q1) |
-| 12 |  | N114 | traced | U30-9 (/PE) |
-| 13 |  | N116 | traced | U30-15 (TC) |
+| 8 | output |  |  |  |
+| 9 | input | N112 | traced | U30-14 (Q0) |
+| 10 | output |  |  |  |
+| 11 | input | N113 | traced | U30-13 (Q1) |
+| 12 | output | N114 | traced | U30-9 (/PE) |
+| 13 | input | N116 | traced | U30-15 (TC) |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U32
@@ -727,19 +728,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | N130 | traced | U31-2 |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
-| 6 |  |  |  |  |
+| 1 | input | N130 | traced | U31-2 |
+| 2 | input |  |  |  |
+| 3 | output |  |  |  |
+| 4 | input |  |  |  |
+| 5 | input |  |  |  |
+| 6 | output |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  | FAINT041 | inferred, B6 | U25-1 (/OE) |
-| 9 |  | D4 | inferred, B6 | U47-7 (D4), U53-16 (D4), U60-11 (O5b), U61-16 (D4) |
-| 10 |  | GND | traced | 135 other pins |
-| 11 |  | RAM2-WE | traced | U16-4 (/WE), U25-4 (/WE) |
-| 12 |  | FAINT044 | inferred, B6 | U62-2 (D), U62-11 (C), U63-10, U63-11 |
-| 13 |  | GND | traced | 135 other pins |
+| 8 | output | FAINT041 | inferred, B6 | U25-1 (/OE) |
+| 9 | input | D4 | inferred, B6 | U47-7 (D4), U53-16 (D4), U60-11 (O5b), U61-16 (D4) |
+| 10 | input | GND | traced | 135 other pins |
+| 11 | output | RAM2-WE | traced | U16-4 (/WE), U25-4 (/WE) |
+| 12 | input | FAINT044 | inferred, B6 | U62-2 (D), U62-11 (C), U63-10, U63-11 |
+| 13 | input | GND | traced | 135 other pins |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U33
@@ -846,19 +847,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | FAINT049 | inferred, B6 | R12-1 |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  | N141 | traced | U53-20 (/CE) |
-| 6 |  | FAINT050 | inferred, B6 | U61-20 (/CE) |
+| 1 | input | FAINT049 | inferred, B6 | R12-1 |
+| 2 | input |  |  |  |
+| 3 | output |  |  |  |
+| 4 | input |  |  |  |
+| 5 | input | N141 | traced | U53-20 (/CE) |
+| 6 | output | FAINT050 | inferred, B6 | U61-20 (/CE) |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | N133 | traced | U37-11 |
-| 10 |  |  |  |  |
-| 11 |  | N133 | traced | U37-9 |
-| 12 |  |  |  |  |
-| 13 |  | N127 | traced | E10-1 |
+| 8 | output |  |  |  |
+| 9 | input | N133 | traced | U37-11 |
+| 10 | input |  |  |  |
+| 11 | output | N133 | traced | U37-9 |
+| 12 | input |  |  |  |
+| 13 | input | N127 | traced | E10-1 |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U38
@@ -944,19 +945,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
-| 6 |  |  |  |  |
+| 1 | input |  |  |  |
+| 2 | input |  |  |  |
+| 3 | output |  |  |  |
+| 4 | input |  |  |  |
+| 5 | input |  |  |  |
+| 6 | output |  |  |  |
 | 7 | GND | GND | traced | 135 other pins |
-| 8 |  | N136 | traced | RP6-4 |
-| 9 |  |  |  |  |
-| 10 |  |  |  |  |
-| 11 |  |  |  |  |
-| 12 |  |  |  |  |
-| 13 |  |  |  |  |
+| 8 | output | N136 | traced | RP6-4 |
+| 9 | input |  |  |  |
+| 10 | input |  |  |  |
+| 11 | output |  |  |  |
+| 12 | input |  |  |  |
+| 13 | input |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U42
@@ -1268,18 +1269,18 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
-| 6 |  |  |  |  |
+| 1 | input |  |  |  |
+| 2 | input |  |  |  |
+| 3 | input |  |  |  |
+| 4 | input |  |  |  |
+| 5 | input |  |  |  |
+| 6 | input |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  | FAINT061 | inferred, B6 | U70-13 |
+| 8 | output | FAINT061 | inferred, B6 | U70-13 |
 | 9 |  |  |  |  |
 | 10 |  |  |  |  |
-| 11 |  |  |  |  |
-| 12 |  | FAINT067 | inferred, B6 | U59-5 (Q1) |
+| 11 | input |  |  |  |
+| 12 | input | FAINT067 | inferred, B6 | U59-5 (Q1) |
 | 13 |  |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
@@ -1493,19 +1494,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  | N198 | traced | C49-2 |
-| 6 |  |  |  |  |
+| 1 | input |  |  |  |
+| 2 | input |  |  |  |
+| 3 | output |  |  |  |
+| 4 | input |  |  |  |
+| 5 | input | N198 | traced | C49-2 |
+| 6 | output |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | N183 | traced | U62-5 (Q) |
-| 10 |  | FAINT044 | inferred, B6 | U32-12, U62-2 (D), U62-11 (C), U63-11 |
-| 11 |  | FAINT044 | inferred, B6 | U32-12, U62-2 (D), U62-11 (C), U63-10 |
-| 12 |  |  |  |  |
-| 13 |  |  |  |  |
+| 8 | output |  |  |  |
+| 9 | input | N183 | traced | U62-5 (Q) |
+| 10 | input | FAINT044 | inferred, B6 | U32-12, U62-2 (D), U62-11 (C), U63-11 |
+| 11 | output | FAINT044 | inferred, B6 | U32-12, U62-2 (D), U62-11 (C), U63-10 |
+| 12 | input |  |  |  |
+| 13 | input |  |  |  |
 | 14 | VCC | +5V | traced | 142 other pins |
 
 ## U64
@@ -1514,19 +1515,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  | N192 | traced | U64-5 |
-| 4 |  |  |  |  |
-| 5 |  | N192 | traced | U64-3 |
-| 6 |  |  |  |  |
+| 1 | output |  |  |  |
+| 2 | input |  |  |  |
+| 3 | input | N192 | traced | U64-5 |
+| 4 | output |  |  |  |
+| 5 | input | N192 | traced | U64-3 |
+| 6 | input |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | N045 | traced | U58-3 (C), U67-13 |
-| 10 |  |  |  |  |
-| 11 |  | FAINT062 | inferred, B6 | U55-3 (I3a) |
-| 12 |  |  |  |  |
-| 13 |  |  |  |  |
+| 8 | input |  |  |  |
+| 9 | input | N045 | traced | U58-3 (C), U67-13 |
+| 10 | output |  |  |  |
+| 11 | input | FAINT062 | inferred, B6 | U55-3 (I3a) |
+| 12 | input |  |  |  |
+| 13 | output |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U65
@@ -1581,19 +1582,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | N190 | inferred, B6 | U66-7 (Clk), U67-2 |
-| 2 |  | N190 | traced | U66-7 (Clk), U67-1 |
-| 3 |  | N189 | traced | U67-5 |
-| 4 |  |  |  |  |
-| 5 |  | N189 | traced | U67-3 |
-| 6 |  |  |  |  |
+| 1 | input | N190 | inferred, B6 | U66-7 (Clk), U67-2 |
+| 2 | input | N190 | traced | U66-7 (Clk), U67-1 |
+| 3 | output | N189 | traced | U67-5 |
+| 4 | input |  |  |  |
+| 5 | input | N189 | traced | U67-3 |
+| 6 | output |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | FAINT070 | inferred, B6 | U65-15 (PE) |
-| 10 |  | N044 | inferred, B5 | R15-2, U58-8 (/Q), U58-10 (/S) |
-| 11 |  |  |  |  |
-| 12 |  | N185 | traced | U66-13 (Qh) |
-| 13 |  | N045 | traced | U58-3 (C), U64-9 |
+| 8 | output |  |  |  |
+| 9 | input | FAINT070 | inferred, B6 | U65-15 (PE) |
+| 10 | input | N044 | inferred, B5 | R15-2, U58-8 (/Q), U58-10 (/S) |
+| 11 | output |  |  |  |
+| 12 | input | N185 | traced | U66-13 (Qh) |
+| 13 | input | N045 | traced | U58-3 (C), U64-9 |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U68
@@ -1602,19 +1603,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | N197 | traced | J4-3 |
-| 2 |  | N196 | inferred, B6 | J4-2, U68-5 |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  | N196 | traced | J4-2, U68-2 |
-| 6 |  | N201 | traced | U69-5 |
+| 1 | input | N197 | traced | J4-3 |
+| 2 | input | N196 | inferred, B6 | J4-2, U68-5 |
+| 3 | output |  |  |  |
+| 4 | input |  |  |  |
+| 5 | input | N196 | traced | J4-2, U68-2 |
+| 6 | output | N201 | traced | U69-5 |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | N047 | inferred, B6 | J5-B3, U69-2, U69-4, U69-11, U70-9 |
-| 10 |  |  |  |  |
-| 11 |  |  |  |  |
-| 12 |  |  |  |  |
-| 13 |  |  |  |  |
+| 8 | output |  |  |  |
+| 9 | input | N047 | inferred, B6 | J5-B3, U69-2, U69-4, U69-11, U70-9 |
+| 10 | input |  |  |  |
+| 11 | output |  |  |  |
+| 12 | input |  |  |  |
+| 13 | input |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U69
@@ -1623,19 +1624,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | N203 | traced | J5-B2 |
-| 2 |  | N047 | traced | J5-B3, U68-9, U69-4, U69-11, U70-9 |
-| 3 |  | N202 | traced | J5-B4 |
-| 4 |  | N047 | inferred, B6 | J5-B3, U68-9, U69-2, U69-11, U70-9 |
-| 5 |  | N201 | traced | U68-6 |
-| 6 |  |  |  |  |
+| 1 | input | N203 | traced | J5-B2 |
+| 2 | input | N047 | traced | J5-B3, U68-9, U69-4, U69-11, U70-9 |
+| 3 | output | N202 | traced | J5-B4 |
+| 4 | input | N047 | inferred, B6 | J5-B3, U68-9, U69-2, U69-11, U70-9 |
+| 5 | input | N201 | traced | U68-6 |
+| 6 | output |  |  |  |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  | N025 | inferred, B6 | J5-A2, U8-1 (OE), U69-12 |
-| 9 |  |  |  |  |
-| 10 |  |  |  |  |
-| 11 |  | N047 | inferred, B6 | J5-B3, U68-9, U69-2, U69-4, U70-9 |
-| 12 |  | N025 | traced | J5-A2, U8-1 (OE), U69-8 |
-| 13 |  |  |  |  |
+| 8 | output | N025 | inferred, B6 | J5-A2, U8-1 (OE), U69-12 |
+| 9 | input |  |  |  |
+| 10 | input |  |  |  |
+| 11 | output | N047 | inferred, B6 | J5-B3, U68-9, U69-2, U69-4, U70-9 |
+| 12 | input | N025 | traced | J5-A2, U8-1 (OE), U69-8 |
+| 13 | input |  |  |  |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## U70
@@ -1644,19 +1645,19 @@ D41416C-15: dynamic memory, 16,384 x 4 bits (NEC).
 
 | Pin | Name | Net | How | Also on this net |
 |---|---|---|---|---|
-| 1 |  | FAINT072 | inferred, B6 | U70-6, U70-10 |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
-| 6 |  | FAINT072 | inferred, B6 | U70-1, U70-10 |
+| 1 | input | FAINT072 | inferred, B6 | U70-6, U70-10 |
+| 2 | input |  |  |  |
+| 3 | output |  |  |  |
+| 4 | input |  |  |  |
+| 5 | input |  |  |  |
+| 6 | output | FAINT072 | inferred, B6 | U70-1, U70-10 |
 | 7 | GND | GND | inferred, B2 | 135 other pins |
-| 8 |  |  |  |  |
-| 9 |  | N047 | traced | J5-B3, U68-9, U69-2, U69-4, U69-11 |
-| 10 |  | FAINT072 | inferred, B6 | U70-1, U70-6 |
-| 11 |  |  |  |  |
-| 12 |  |  |  |  |
-| 13 |  | FAINT061 | inferred, B6 | U54-8 |
+| 8 | output |  |  |  |
+| 9 | input | N047 | traced | J5-B3, U68-9, U69-2, U69-4, U69-11 |
+| 10 | input | FAINT072 | inferred, B6 | U70-1, U70-6 |
+| 11 | output |  |  |  |
+| 12 | input |  |  |  |
+| 13 | input | FAINT061 | inferred, B6 | U54-8 |
 | 14 | VCC | +5V | inferred, B2 | 142 other pins |
 
 ## Connectors and resistor packs

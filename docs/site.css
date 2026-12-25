@@ -15,3 +15,34 @@
   display: block;
   margin: 0 auto;
 }
+
+/* Two pieces of the theme's own text are just under the 4.5:1 contrast that small text needs
+   (measured with check-contrast.js from the repo-standards repository): the hint in the search
+   box, 4.4:1 in the light scheme and 4.1:1 in the dark one, and the "Made with" line in the
+   footer, a shade under 4.5:1. Both take the next stronger of the theme's own text colours. */
+.md-search-result__meta {
+  color: var(--md-default-fg-color);
+}
+.md-copyright {
+  color: var(--md-footer-fg-color--light);
+}
+
+/* Dark scheme: a link written as code (a file name that links somewhere) is the theme's link
+   blue on the darker code background, 4.1:1. A lighter blue gives 5.9:1. */
+[data-md-color-scheme="slate"] .md-typeset a code {
+  color: #7aa6f0;
+}
+
+/* Code blocks: some of the theme's highlight colours measure a shade under 4.5:1. In the light
+   scheme the comments, operators and punctuation (all the theme's lighter text colour, 0.54
+   black on the code background); in the dark scheme the shell's built-in commands ("cd",
+   "start"). Each is made a little stronger, through the theme's own colour variables where it
+   has one. */
+[data-md-color-scheme="default"] {
+  --md-code-hl-comment-color: rgba(0, 0, 0, 0.7);
+  --md-code-hl-operator-color: rgba(0, 0, 0, 0.7);
+  --md-code-hl-punctuation-color: rgba(0, 0, 0, 0.7);
+}
+[data-md-color-scheme="slate"] .md-typeset .highlight .nb {
+  color: #aa9cee;
+}

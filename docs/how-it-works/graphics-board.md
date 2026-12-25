@@ -59,7 +59,8 @@ Both are marked as assumptions in its source, so neither is drawn on the schemat
 
 ## The real boards
 
-Two boards have been photographed. Which version Ronny Hansen's board is, is not known.
+Three boards are described here: the two versions on the Norsk Data hardware page, and Ronny
+Hansen's own. Which version his is, is not known.
 
 **Version A**, on the [Norsk Data hardware page for board 965660](http://norsk-data.com/hardware/hw-terminal/nd-965660.html)
 ("TDV-2200/S graphics board"; read in a local copy of the sintran.com site, photo
@@ -77,6 +78,13 @@ The same page says: version A was made by Digital Engineering and called Retro-G
 by Tandberg Data; 6 DRAM chips of 16384 x 4 bits (48 KB in all); an HD46505 or MC68B45 display
 chip; an MK3880 or Z80A processor; chips marked 965786-2.1 at U53 and U61; a 338 x 165 mm board
 with 2 layers; connectors J1 and J4 for power, J2 and J5 to the main board.
+
+**Version B**, on the same hardware page (photos `nd-965660-3.jpg`, component side, and
+`nd-965660-4.jpg`, solder side): printed "TDG 2200S GRAPHICS BOARD 965660 REV L07". This is the
+board whose wiring is being read from the photos, chip by chip:
+[The board, traced from photos](../traced-board/index.md). It has a Mostek MK3880N-4 processor
+at U47, a Hitachi HD46505SP display chip at U23, six NEC D41416C-15 RAM chips, and 27128 EPROMs
+at U53 and U61 with labels "965786-2.1".
 
 **Ronny Hansen's board**, from one photo taken on 11 December 2026 and recorded in the RetroTerm
 repository ([`docs/BUGS.md`, entry B65](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md#b65---td720-board-the-graphics-text-mark-does-not-blink-on-screen-because-the-boards-tick-rate-is-not-known-open)). The photo is not in any repository and was **not checked

@@ -22,9 +22,14 @@ same advisory.
 
 ## What is in scope
 
-This repository holds schematics and documents only: KiCad 9 project files, an exported PDF and
-Markdown. It has no program that parses input from others, listens on a port or runs on a
-reader's machine. The one script, `eng/check-docs.py`, only reads this repository's own Markdown.
+This repository holds schematics, documents and the scripts that make them: KiCad 9 project
+files, exported PDF and SVG files, Markdown, and Python scripts in `eng/` and `trace/`. Nothing
+here listens on a port, and nothing runs on a reader's machine unless the reader starts it.
+
+The scripts in `eng/` read only this repository's own files. `trace/pcbtrace.py` is different: it
+opens the photo files of a board that the person running it points it at, with the OpenCV
+library, and writes a scratch folder that person names. A photo crafted to exploit the image
+reader would reach it that way.
 
 In scope: a file in this repository that would harm a reader who opens it - for example a KiCad
 file or PDF crafted to exploit the program that opens it, or a link that leads somewhere other than

@@ -2,7 +2,8 @@
 # Settings -> Pages -> Source must be "GitHub Actions".
 # It builds the site only. The sheet drawings (docs/sheets/svg/) need KiCad and are made locally
 # with `python eng/gen_sheet_pages.py --svg`; here --check only proves the sheet pages match the
-# KiCad files that are committed.
+# KiCad files that are committed. The same goes for the pages of the traced board: `python
+# trace/pages.py --svg` locally, `--check` here.
 name: Docs site on GitHub Pages
 on:
   push: {branches: [master]}
@@ -19,6 +20,10 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r eng/docs-site/requirements.txt
       - run: python3 eng/gen_sheet_pages.py --check
+      # The pages in docs/traced-board/ are written from the text files in trace/. This proves
+      # they match those files as committed; it needs no photos and no KiCad.
+      - run: pip install -r trace/requirements.txt
+      - run: python3 trace/pages.py --check
       - run: python3 eng/check-docs.py
       - run: mkdocs build --strict -f eng/docs-site/mkdocs.yml -d "${{ runner.temp }}/site"
       - uses: actions/upload-pages-artifact@v5
