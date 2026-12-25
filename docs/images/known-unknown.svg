@@ -24,6 +24,7 @@
   <rect class="k" x="24" y="316" width="350" height="58" rx="10"/><text class="t" x="199" y="353" text-anchor="middle">Main board ports 80, 90</text>
   <rect class="k" x="386" y="316" width="350" height="58" rx="10"/><text class="t" x="561" y="353" text-anchor="middle">Both ROMs read</text>
   <rect class="k" x="24" y="384" width="350" height="58" rx="10"/><text class="t" x="199" y="421" text-anchor="middle">Reset and start-up code</text>
+  <rect class="k" x="386" y="384" width="350" height="58" rx="10"/><text class="t" x="561" y="421" text-anchor="middle">Link codes 82h and 87h</text>
   <circle cx="34" cy="483" r="10" fill="#c27c0e"/>
   <text class="h" x="54" y="492">Worked out backwards</text>
   <rect class="r" x="24" y="512" width="350" height="58" rx="10"/><text class="t" x="199" y="549" text-anchor="middle">Port 60 bit meanings</text>

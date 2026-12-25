@@ -4,7 +4,7 @@ Everything on the schematic is one of three kinds: **known** from the firmware, 
 backwards** from the firmware's arithmetic, or **NOT KNOWN**. A NOT KNOWN part is drawn as a box
 with that label, never as an invented chip.
 
-![Known and not known: nine things known from the firmware, one worked out backwards, twelve not known.](../images/known-unknown.svg)
+![Known and not known: ten things known from the firmware, one worked out backwards, twelve not known.](../images/known-unknown.svg)
 
 *Green is proven by the firmware. Amber was worked out backwards. Grey has no source yet.*
 
@@ -12,6 +12,8 @@ with that label, never as an invented chip.
 
 - The graphics board's memory map, and every I/O port its firmware uses.
 - The four mailbox status bits, on both boards, and the main board's ports 80 and 90.
+- The codes on the link: the main board sends each host byte as 82h and the byte, and waits for
+  the graphics board's 87h after every byte. See [How the boards talk](link.md#details).
 - The display chip settings loaded at start, and how the picture memory is laid out.
 - The light pen's status bits, and how the firmware reads the pen.
 - The contents of both graphics ROMs (U61 and U53), and the reset and start-up code.
