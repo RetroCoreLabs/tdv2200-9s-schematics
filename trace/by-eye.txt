@@ -1,0 +1,94 @@
+# Readings made by eye on the enlarged photos, applied by "pcbtrace.py build".
+# First kind:   apart | PIN PIN ... | what was seen
+# "apart": no two of these pins are on one net. A join between them is refused; if the tight
+# trace already joins them, "pcbtrace.py check" lists the net as one that cannot be right.
+# Every reading is one person's look at a photo: it goes on the list for the multimeter test.
+# A few "apart" lines are not from a photo but follow from what the two pins do; they say so.
+
+# Second kind:   bare | PIN PIN ... | what was seen
+# "bare": the pad has no track on the solder side; the bright strip that leaves it is the chip's
+# bent-over leg, lying on the board's coating. The build takes the pad's solder point out of
+# the solder-side copper, so the leg joins it to nothing. Where the pin goes instead (component
+# side, or under the chip) is for the rest of the trace to find.
+
+bare | U17-1 U17-2 U17-3 U17-5 | solder side, enlarged 8 times: one thin track comes from the left above pads 1 to 3 and turns down into the corner of pad 4. Pads 1 and 2 have their legs bent up as far as that track, pad 3 up and to the side, pad 5 to the side; no track leaves pads 1, 2, 3 or 5.
+bare | U6-1 | solder side, enlarged 8 times: the round pad of pin 1 has a leg bent up towards the track that passes above it and no track of its own; pads 2 and 3 each have their own track leaving at the lower left corner.
+bare | U27-2 | solder side, enlarged 6 times: a track runs from pad 1 up and over pads 2 and 3 into the corner of pad 4. Pad 2 has a leg bent down that ends on bare board, and no track.
+bare-in | U26-4 | solder side, enlarged 6 times: a track runs from pad 2 up and over pads 3 and 4 into the corner of pad 5. Pad 4 has its own track leaving at the lower right; nothing joins its upper edge to the track above.
+bare-out | U28-12 | solder side, enlarged 6 times: a track runs from pad 13 over pads 12 and 11 into the corner of pad 10. Pad 12 has its own track leaving on the chip side; on the outer side only a leg bent towards the track.
+bare-out | U18-12 U18-13 | solder side, enlarged 6 times: the legs of pads 12, 13 and 14 are bent straight out as far as the track that passes the pin row; no copper runs from pad 12 or 13 to it.
+bare | U55-1 U55-2 U55-3 | solder side, enlarged 6 times: the legs of pads 1, 2 and 3 are bent towards the wide supply track under the chip and stop short of it; no track leaves these pads. The supply track has a hole above pad 1 and one above pad 2.
+bare-top | U49-15 U49-17 | component side, enlarged 8 times: no track ends on pad 15 or pad 17 of U49. The tracks from pads 4 and 2 of U43 step left and run in under U49 beside them.
+bare-top | U50-17 | component side, enlarged 8 times: no track ends on pad 17 of U50; the tracks next to it run in under the chip.
+apart | U44-3 U50-16 | component side, enlarged 8 times: the track from pad 3 of U44 steps right and runs in under U50 between pads 16 and 15; the track that ends on pad 16 of U50 comes out from under U44 one gap to the left. Pad 3 is a data pin of the memory chip and pad 16 its column select.
+apart | R2-2 R3-2 | solder side, enlarged 6 times: one track leaves the lower pad of R2 and another the lower pad of R3; the two run side by side to the right, 11 pixels apart, and do not meet in the picture. (Two pull-up resistors from +5 V onto one line would also make no sense.)
+apart | U63-3 U63-4 | solder side, enlarged 7 times: the two pads lie side by side with dull board between them; no strip of copper joins them. Pad 3 has a track leaving upward and one at its lower left.
+apart | U49-4 U49-5 | not seen on a photo: follows from the chip. Pin 4 is the write enable and pin 5 the row select of the memory chip; one line cannot be both.
+apart | U50-4 U50-5 | not seen on a photo: follows from the chip, as for U49.
+
+# Third kind:   track | PIN | SIDE X,Y | what was seen
+# "track": the track that runs through the point X,Y ends on this pad. SIDE is top (component
+# side, pixels of the component photo) or bot (solder side, pixels of the mirrored solder photo,
+# the frame "pcbtrace.py look" shows). The program then follows that track as far as it can.
+
+track | U1-13 | bot 360,92 | solder side, enlarged 5 times: a track leaves the upper right corner of pad 13 and runs up and to the right.
+track | U1-11 | bot 416,136 | solder side, enlarged 5 times: a track leaves the lower right corner of pad 11, steps down and runs to the right.
+track | U1-10 | bot 438,95 | solder side, enlarged 5 times: a thin track leaves the upper right corner of pad 10 and runs up and to the right.
+track | U1-8 | bot 500,113 | solder side, enlarged 5 times: a track leaves pad 8 straight to the right.
+track | U1-1 | bot 360,208 | solder side, enlarged 5 times: a track leaves the lower right of pad 1 and runs to the right below pads 2 to 7.
+track | U1-11 | top 400,120 | component side, enlarged 5 times: a track runs in a bow above the chip from pin 11 to pin 9.
+track | U1-9 | top 400,120 | component side, enlarged 5 times: the same bow, its other end.
+
+# Fourth kind:   straight | SIDE | X0,Y0 X1,Y1 | what was seen
+# "straight": in this box of the photo every track runs straight through, from one side of the
+# box to the other, and none bends, ends or starts inside it. Used where something lies over
+# the tracks that the program cannot see through.
+
+straight | bot | 1825,970 1985,1062 | solder side, enlarged 4 times: an inspector's ink stamp (a circle with letters) lies over about twenty tracks side by side. In this box, the lower part of the stamp, every track runs straight across; no solder point lies in it.
+straight | bot | 1825,925 1950,966 | the upper part of the same stamp (the letters): five tracks run straight across.
+
+# Kind "join":   join | PIN PIN ... | what was seen
+# "join": these are on one track, followed by eye from end to end. A hole that is no pad of a
+# part is named by its place on the component photo: top@X,Y (the hole within 6 pixels of it).
+# Used for short stubs between a chip pin and the hole beside it, which the program walks from
+# one end only and so does not take.
+
+join | U16-6 top@2550,418 | component side, enlarged 10 times: a pale track 25 pixels long runs straight down from pad 6 of U16 into the hole below it. From that hole another track goes on down between pads 13 and 12 of U25.
+join | U4-8 top@1526,111 | component side, enlarged 7 times: a pale stub runs straight up from pad 8 of U4 into the hole above it; nothing else is near.
+join | U1-2 top@325,245 | component side, enlarged 7 times: a track runs from pad 2 of U1 down and slightly left into the hole below it.
+join | U39-8 top@2843,907 | component side, enlarged 7 times: a track runs straight down from pad 8 of U39 into the hole below it.
+join | U23-31 top@1663,482 | component side, enlarged 7 times: a pale stub runs straight up from pad 31 of U23 into the hole above it.
+join | U49-7 top@2819,1258 | component side, enlarged 7 times: a track runs straight down from pad 7 of U49 into the hole below it.
+join | C27-1 top@2252,834 | component side, enlarged 7 times: inside the printed outline of C27 a broad strip of copper, as wide as the pad, runs from pad 1 down to a second hole filled with solder. The capacitor's leg sits in pad 1.
+join | C5-1 top@1668,167 | component side, enlarged 7 times: the same inside the outline of C5: a broad strip from pad 1 down to a second hole.
+join | C3-1 top@960,168 | component side, enlarged 7 times: the same inside the outline of C3.
+join | C34-1 top@2979,1011 | component side, enlarged 7 times: the same inside the outline of C34.
+join | C37-1 top@2603,1174 | component side, enlarged 7 times: the same inside the outline of C37.
+join | C17-2 top@1340,569 | solder side, enlarged 7 times: a broad strip of copper, as wide as the pads, runs from pad 2 of C17 to the hole beside it.
+join | C18-1 top@2080,484 | solder side, enlarged 7 times: a broad strip of copper runs from pad 1 of C18 to the hole beside it.
+join | C38-2 top@3037,1192 | solder side, enlarged 7 times: a broad strip of copper runs from pad 2 of C38 to the hole beside it.
+join | R8-1 top@3329,427 | solder side, enlarged 7 times: a short strip of copper runs from pad 1 of R8 to the hole beside it.
+join | C20-1 U26-14 | solder side, enlarged 7 times: a broad strip of copper runs from pad 1 of C20 to pad 14 of U26, its neighbour.
+join | C26-2 U37-14 | solder side, enlarged 7 times: a broad strip of copper runs from pad 2 of C26 to pad 14 of U37, its neighbour.
+join | C41-1 U53-28 | solder side, enlarged 7 times: a broad strip of copper runs from pad 1 of C41 to pad 28 of U53, its neighbour.
+join | C35-1 R13-1 | solder side, enlarged 7 times: a short strip of copper runs between pad 1 of C35 and pad 1 of R13, side by side.
+join | R16-2 C57-2 | solder side, enlarged 7 times: a thin pale track runs between pad 2 of R16 and pad 2 of C57, side by side.
+join | U13-13 U13-8 | solder side, enlarged 7 times: a track leaves the lower right corner of pad 13 of U13, runs to the right below pads 12 to 9 and turns up into the bottom of pad 8. A second track, from the lower right corner of pad 12, runs beside it, turns up between pads 9 and 8 and goes on to the right above the row: pad 12 is not on the track of pad 13.
+join | top@1342,713 top@1379,713 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2733,160 top@2766,157 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2284,833 top@2252,834 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2333,853 top@2306,854 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2635,1013 top@2602,1016 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2287,1023 top@2255,1023 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2336,1197 top@2310,1197 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2294,1388 top@2260,1389 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2312,1410 top@2339,1409 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2638,1708 top@2613,1708 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@617,332 top@662,332 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@2052,328 top@2088,328 | solder side, enlarged 7 times: a broad strip of copper, as wide as the solder points, joins two holes side by side.
+join | top@1592,289 top@1587,263 | component side, enlarged 7 times: a short track runs from the lower right of one hole straight down into the top of the hole below it.
+
+# Measured with a multimeter on a real board. Same two kinds as above, and stronger than a look
+# at a photo:   join | PIN PIN ... | measured: beeps      apart | PIN PIN ... | measured: no beep
+# The build takes a measured join as traced and never joins two pins measured apart.
+# None yet. The tests to make are on the page docs/traced-board/measuring-plan.md.

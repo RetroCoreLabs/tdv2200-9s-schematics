@@ -1,0 +1,1102 @@
+# Machine output of pcbtrace.py, NOT CHECKED. It holds false joins and missing joins; see ../README.md.
+# Traced nets only: the tightest copper setting and the walks. What is inferred is in ../inferred.txt,
+# under-chip-joins.txt and faint-joins.txt.
+N000 (21 pins, 37 vias): C16-2 C17-2 C18-2 C19-2 C20-2 C21-2 C22-2 C29-2 U21-8 U22-7 U24-8 U25-18 U26-7 U27-7 U28-7 U32-10 U32-13 U34-10 U35-7 U40-10 U41-7
+N001 (13 pins, 27 vias): C32-1 C34-1 C35-1 C48-1 R13-1 U42-16 U43-9 U44-9 U45-14 U47-11 U61-28 U62-14 U63-14
+N002 (12 pins, 17 vias): C1-2 C11-2 C12-2 C13-2 U10-7 U11-3 U11-7 U12-7 U13-7 U14-7 U15-8 U23-22
+N003 (10 pins, 10 vias): C2-2 C3-2 C4-2 C6-2 C7-2 U1-7 U2-7 U3-8 U4-7 U5-7
+N004 (9 pins, 15 vias): C31-2 C32-2 C33-2 C34-2 U42-1 U42-8 U43-18 U44-18 U47-29
+N005 (7 pins, 8 vias): C4-1 C5-1 C7-1 U4-14 U5-13 U5-14 U7-14
+N006 (6 pins, 7 vias): C8-2 C9-2 U7-7 U8-10 U9-8 U9-15
+N007 (6 pins, 5 vias): C40-2 C41-2 C42-2 U52-10 U53-14 U59-10
+N008 (5 pins, 13 vias): C50-2 C51-2 E18-1 U64-7 U67-7
+N009 (4 pins, 3 vias): U1-9 U1-11 U4-11 U5-12
+N010 (4 pins, 10 vias): U7-9 U32-14 U34-20 U35-1
+N011 (4 pins, 3 vias): U8-2 U24-1 U25-2 U33-19
+N012 (4 pins, 8 vias): C14-1 U16-9 U18-13 U18-14
+N013 (4 pins, 6 vias): C14-2 U17-8 U18-7 U19-10
+N014 (4 pins, 5 vias): R8-2 U15-3 U27-1 U27-4
+N015 (4 pins, 10 vias): C27-2 Q1-1 U38-6 U47-31
+N016 (4 pins, 0 vias): E2-1 E3-1 E6-1 E7-1
+N017 (4 pins, 0 vias): C25-2 Q1-3 R9-1 R10-1
+N018 (4 pins, 10 vias): C37-1 C39-1 U49-9 U50-9
+N019 (4 pins, 3 vias): C37-2 C38-2 C39-2 U50-18
+N020 (4 pins, 14 vias): C58-1 U64-14 U68-14 U69-14
+N021 (4 pins, 4 vias): C46-2 C47-2 U61-14 U63-7
+N022 (4 pins, 3 vias): C54-2 C58-2 U68-7 U69-7
+N023 (3 pins, 5 vias): C3-1 R16-1 U3-16
+N024 (3 pins, 0 vias): R5-1 U6-10 U6-13
+N025 (3 pins, 2 vias): J5-A2 U8-1 U69-12
+N026 (3 pins, 6 vias): U7-5 U33-5 U34-5
+N027 (3 pins, 4 vias): J1-3 R2-2 U12-12
+N028 (3 pins, 3 vias): U16-15 U21-11 U23-27
+N029 (3 pins, 3 vias): U14-2 U16-3 U23-28
+N030 (3 pins, 1 vias): RP2-1 U15-1 U25-11
+N031 (3 pins, 0 vias): C26-2 U23-2 U37-14
+N032 (3 pins, 3 vias): U33-2 U34-2 U40-17
+N033 (3 pins, 0 vias): U33-3 U39-3 U43-17
+N034 (3 pins, 4 vias): U29-3 U38-5 U47-37
+N035 (3 pins, 1 vias): C25-1 R9-2 U31-5
+N036 (3 pins, 0 vias): RP4-7 U43-11 U44-11
+N037 (3 pins, 0 vias): J2-L14 J2-R14 U46-14
+N038 (3 pins, 1 vias): R13-2 U45-1 U45-4
+N039 (3 pins, 0 vias): J2-L16 U46-7 U52-6
+N040 (3 pins, 0 vias): RP6-8 U49-5 U50-5
+N041 (3 pins, 1 vias): RP5-1 U49-8 U50-8
+N042 (3 pins, 1 vias): C42-1 U54-14 U62-4
+N043 (3 pins, 0 vias): C41-1 U53-27 U53-28
+N044 (3 pins, 0 vias): R15-2 U58-8 U58-10
+N045 (3 pins, 2 vias): U58-3 U64-9 U67-13
+N046 (3 pins, 0 vias): U59-8 U60-9 U61-15
+N047 (3 pins, 2 vias): J5-B3 U69-2 U70-9
+N048 (2 pins, 0 vias): R2-1 R3-1
+N049 (2 pins, 6 vias): U7-13 U11-11
+N050 (2 pins, 1 vias): U1-10 U5-10
+N051 (2 pins, 3 vias): U1-8 U4-3
+N052 (2 pins, 1 vias): U2-13 U2-14
+N053 (2 pins, 0 vias): R4-1 U4-10
+N054 (2 pins, 4 vias): C9-1 C10-1
+N055 (2 pins, 0 vias): U6-8 U6-12
+N056 (2 pins, 0 vias): C8-1 U8-20
+N057 (2 pins, 1 vias): U8-17 U29-12
+N058 (2 pins, 0 vias): C6-1 U6-14
+N059 (2 pins, 1 vias): R3-2 U1-2
+N060 (2 pins, 1 vias): U1-1 U2-1
+N061 (2 pins, 0 vias): C57-1 U3-6
+N062 (2 pins, 1 vias): U7-3 U14-9
+N063 (2 pins, 14 vias): U6-1 U43-1
+N064 (2 pins, 6 vias): U5-5 U11-12
+N065 (2 pins, 2 vias): U6-5 U16-16
+N066 (2 pins, 3 vias): U10-11 U17-1
+N067 (2 pins, 4 vias): U18-5 U18-11
+N068 (2 pins, 3 vias): U17-12 U18-6
+N069 (2 pins, 0 vias): C57-2 R16-2
+N070 (2 pins, 0 vias): C11-1 U10-10
+N071 (2 pins, 0 vias): C1-1 U10-14
+N072 (2 pins, 1 vias): U11-13 U11-14
+N073 (2 pins, 1 vias): U18-12 U19-16
+N074 (2 pins, 0 vias): C12-1 U13-14
+N075 (2 pins, 1 vias): U13-8 U13-13
+N076 (2 pins, 11 vias): U14-14 U15-16
+N077 (2 pins, 2 vias): U14-8 U15-14
+N078 (2 pins, 0 vias): C13-1 U16-18
+N079 (2 pins, 4 vias): U13-6 U34-1
+N080 (2 pins, 1 vias): U10-2 U12-5
+N081 (2 pins, 1 vias): U10-3 U11-1
+N082 (2 pins, 0 vias): U10-1 U10-4
+N083 (2 pins, 0 vias): U11-5 U21-12
+N084 (2 pins, 1 vias): U13-2 U13-4
+N085 (2 pins, 6 vias): U14-3 U18-1
+N086 (2 pins, 1 vias): U19-2 U27-12
+N087 (2 pins, 2 vias): U19-5 U28-9
+N088 (2 pins, 1 vias): RP2-3 U16-6
+N089 (2 pins, 2 vias): U16-2 U23-29
+N090 (2 pins, 1 vias): RP2-8 U25-13
+N091 (2 pins, 1 vias): RP2-5 U25-12
+N092 (2 pins, 1 vias): C21-1 U27-14
+N093 (2 pins, 2 vias): U23-31 U25-15
+N094 (2 pins, 0 vias): U27-10 U27-13
+N095 (2 pins, 2 vias): U28-10 U28-13
+N096 (2 pins, 2 vias): RP6-7 U28-8
+N097 (2 pins, 0 vias): C20-1 U26-14
+N098 (2 pins, 0 vias): U20-10 U20-13
+N099 (2 pins, 0 vias): C16-1 U22-14
+N100 (2 pins, 1 vias): C18-1 U24-16
+N101 (2 pins, 2 vias): C15-2 U20-7
+N102 (2 pins, 8 vias): U26-2 U26-5
+N103 (2 pins, 0 vias): U26-6 U28-1
+N104 (2 pins, 0 vias): U28-2 U28-4
+N105 (2 pins, 5 vias): U26-3 U38-4
+N106 (2 pins, 2 vias): U25-4 U32-11
+N107 (2 pins, 1 vias): RP3-8 U25-7
+N108 (2 pins, 5 vias): U20-2 U48-10
+N109 (2 pins, 2 vias): U20-6 U46-11
+N110 (2 pins, 2 vias): U23-10 U38-12
+N111 (2 pins, 0 vias): U29-15 U59-11
+N112 (2 pins, 0 vias): U30-14 U31-9
+N113 (2 pins, 0 vias): U30-13 U31-11
+N114 (2 pins, 0 vias): U30-9 U31-12
+N115 (2 pins, 11 vias): RP1-1 U30-16
+N116 (2 pins, 0 vias): U30-15 U31-13
+N117 (2 pins, 0 vias): C24-1 U31-14
+N118 (2 pins, 2 vias): U23-4 U38-13
+N119 (2 pins, 2 vias): U23-5 U42-3
+N120 (2 pins, 2 vias): U23-7 U48-3
+N121 (2 pins, 2 vias): U23-14 U48-12
+N122 (2 pins, 2 vias): U23-12 U42-12
+N123 (2 pins, 2 vias): U23-13 U48-4
+N124 (2 pins, 3 vias): C23-2 U29-8
+N125 (2 pins, 4 vias): C28-2 U32-7
+N126 (2 pins, 8 vias): C24-2 U31-7
+N127 (2 pins, 2 vias): E10-1 U37-13
+N128 (2 pins, 3 vias): U29-2 U47-36
+N129 (2 pins, 0 vias): U30-1 U30-7
+N130 (2 pins, 0 vias): U31-2 U32-1
+N131 (2 pins, 0 vias): E4-1 U30-6
+N132 (2 pins, 0 vias): R11-2 U31-6
+N133 (2 pins, 0 vias): U37-9 U37-11
+N134 (2 pins, 0 vias): U39-11 U40-11
+N135 (2 pins, 0 vias): U39-19 U40-19
+N136 (2 pins, 2 vias): RP6-4 U41-8
+N137 (2 pins, 2 vias): U38-10 U47-38
+N138 (2 pins, 0 vias): C29-1 U40-20
+N139 (2 pins, 0 vias): C30-2 J2-R3
+N140 (2 pins, 0 vias): Q1-2 R10-2
+N141 (2 pins, 2 vias): U37-5 U53-20
+N142 (2 pins, 1 vias): C30-1 U36-16
+N143 (2 pins, 0 vias): U39-4 U40-4
+N144 (2 pins, 0 vias): U39-6 U40-6
+N145 (2 pins, 0 vias): U39-2 U40-2
+N146 (2 pins, 1 vias): U39-8 U40-8
+N147 (2 pins, 1 vias): J2-R10 U36-2
+N148 (2 pins, 1 vias): J2-L10 U36-3
+N149 (2 pins, 0 vias): RP4-3 U43-13
+N150 (2 pins, 0 vias): RP4-5 U43-12
+N151 (2 pins, 0 vias): RP4-8 U42-9
+N152 (2 pins, 0 vias): U45-10 U45-13
+N153 (2 pins, 1 vias): U42-11 U47-34
+N154 (2 pins, 0 vias): U43-10 U44-10
+N155 (2 pins, 1 vias): C35-2 U45-7
+N156 (2 pins, 1 vias): J2-R13 U46-18
+N157 (2 pins, 0 vias): J2-L15 U46-13
+N158 (2 pins, 2 vias): RP5-5 U43-6
+N159 (2 pins, 2 vias): U43-2 U57-17
+N160 (2 pins, 1 vias): J2-R15 U46-8
+N161 (2 pins, 0 vias): J2-R17 U46-3
+N162 (2 pins, 2 vias): J2-R16 U46-4
+N163 (2 pins, 3 vias): J2-L18 U47-16
+N164 (2 pins, 0 vias): U49-14 U50-14
+N165 (2 pins, 0 vias): C36-1 U48-16
+N166 (2 pins, 0 vias): U49-13 U50-13
+N167 (2 pins, 0 vias): U49-12 U50-12
+N168 (2 pins, 0 vias): J2-L17 U52-2
+N169 (2 pins, 0 vias): C40-1 U52-20
+N170 (2 pins, 1 vias): RP5-2 U48-7
+N171 (2 pins, 1 vias): U49-2 U57-13
+N172 (2 pins, 1 vias): U49-3 U56-13
+N173 (2 pins, 0 vias): U49-4 U50-4
+N174 (2 pins, 1 vias): U49-6 U50-6
+N175 (2 pins, 2 vias): U49-7 U50-7
+N176 (2 pins, 0 vias): C43-1 U55-16
+N177 (2 pins, 0 vias): C44-1 U56-20
+N178 (2 pins, 0 vias): U56-11 U57-11
+N179 (2 pins, 0 vias): C45-1 U58-14
+N180 (2 pins, 0 vias): U58-1 U58-4
+N181 (2 pins, 1 vias): U57-9 U66-5
+N182 (2 pins, 2 vias): U59-3 U61-18
+N183 (2 pins, 0 vias): U62-5 U63-9
+N184 (2 pins, 0 vias): C50-1 U66-16
+N185 (2 pins, 0 vias): U66-13 U67-12
+N186 (2 pins, 0 vias): C51-1 U67-14
+N187 (2 pins, 1 vias): U60-13 U61-17
+N188 (2 pins, 0 vias): U60-11 U61-16
+N189 (2 pins, 0 vias): U67-3 U67-5
+N190 (2 pins, 1 vias): U66-7 U67-2
+N191 (2 pins, 0 vias): C47-1 U60-16
+N192 (2 pins, 0 vias): U64-3 U64-5
+N193 (2 pins, 0 vias): C55-1 U70-14
+N194 (2 pins, 0 vias): U60-3 U61-11
+N195 (2 pins, 0 vias): U60-5 U61-12
+N196 (2 pins, 0 vias): J4-2 U68-5
+N197 (2 pins, 0 vias): J4-3 U68-1
+N198 (2 pins, 0 vias): C49-2 U63-5
+N199 (2 pins, 0 vias): C55-2 J5-A7
+N200 (2 pins, 2 vias): C56-2 U70-7
+N201 (2 pins, 0 vias): U68-6 U69-5
+N202 (2 pins, 0 vias): J5-B4 U69-3
+N203 (2 pins, 0 vias): J5-B2 U69-1
+N204 (1 pins, 0 vias): R1-1
+N205 (1 pins, 1 vias): U8-14
+N206 (1 pins, 2 vias): U9-10
+N207 (1 pins, 2 vias): U4-8
+N208 (1 pins, 2 vias): U7-8
+N209 (1 pins, 1 vias): U1-13
+N210 (1 pins, 0 vias): C2-1
+N211 (1 pins, 0 vias): U1-14
+N212 (1 pins, 0 vias): U1-12
+N213 (1 pins, 0 vias): U2-12
+N214 (1 pins, 0 vias): U2-11
+N215 (1 pins, 0 vias): U2-10
+N216 (1 pins, 0 vias): U2-9
+N217 (1 pins, 0 vias): U2-8
+N218 (1 pins, 0 vias): U3-15
+N219 (1 pins, 0 vias): U3-14
+N220 (1 pins, 0 vias): U3-13
+N221 (1 pins, 0 vias): U3-12
+N222 (1 pins, 0 vias): U3-11
+N223 (1 pins, 1 vias): U3-10
+N224 (1 pins, 0 vias): U3-9
+N225 (1 pins, 0 vias): U4-13
+N226 (1 pins, 0 vias): U4-12
+N227 (1 pins, 1 vias): U7-12
+N228 (1 pins, 0 vias): U8-13
+N229 (1 pins, 0 vias): U9-16
+N230 (1 pins, 0 vias): U9-14
+N231 (1 pins, 0 vias): U9-13
+N232 (1 pins, 0 vias): U9-12
+N233 (1 pins, 0 vias): U9-11
+N234 (1 pins, 0 vias): U9-9
+N235 (1 pins, 0 vias): U4-9
+N236 (1 pins, 0 vias): U8-18
+N237 (1 pins, 0 vias): U8-16
+N238 (1 pins, 0 vias): U8-15
+N239 (1 pins, 0 vias): U8-12
+N240 (1 pins, 1 vias): U8-11
+N241 (1 pins, 1 vias): U5-11
+N242 (1 pins, 0 vias): U5-9
+N243 (1 pins, 0 vias): U5-8
+N244 (1 pins, 0 vias): U7-11
+N245 (1 pins, 0 vias): U8-19
+N246 (1 pins, 0 vias): U6-11
+N247 (1 pins, 0 vias): U6-9
+N248 (1 pins, 0 vias): U7-10
+N249 (1 pins, 0 vias): U1-3
+N250 (1 pins, 0 vias): U1-4
+N251 (1 pins, 0 vias): U1-5
+N252 (1 pins, 0 vias): U1-6
+N253 (1 pins, 1 vias): U2-5
+N254 (1 pins, 0 vias): U2-2
+N255 (1 pins, 1 vias): U2-3
+N256 (1 pins, 0 vias): U2-4
+N257 (1 pins, 1 vias): U2-6
+N258 (1 pins, 0 vias): U3-1
+N259 (1 pins, 0 vias): U3-2
+N260 (1 pins, 0 vias): U3-3
+N261 (1 pins, 0 vias): U3-4
+N262 (1 pins, 0 vias): U3-5
+N263 (1 pins, 1 vias): U3-7
+N264 (1 pins, 2 vias): U9-3
+N265 (1 pins, 1 vias): U4-1
+N266 (1 pins, 0 vias): U4-2
+N267 (1 pins, 0 vias): U9-1
+N268 (1 pins, 0 vias): U9-2
+N269 (1 pins, 0 vias): U9-4
+N270 (1 pins, 2 vias): U9-5
+N271 (1 pins, 0 vias): U9-6
+N272 (1 pins, 0 vias): U9-7
+N273 (1 pins, 0 vias): U4-4
+N274 (1 pins, 0 vias): U4-5
+N275 (1 pins, 1 vias): U4-6
+N276 (1 pins, 0 vias): U5-3
+N277 (1 pins, 0 vias): U8-7
+N278 (1 pins, 0 vias): U8-8
+N279 (1 pins, 1 vias): U8-9
+N280 (1 pins, 0 vias): U5-1
+N281 (1 pins, 0 vias): U5-2
+N282 (1 pins, 0 vias): U5-4
+N283 (1 pins, 1 vias): U6-2
+N284 (1 pins, 0 vias): U6-4
+N285 (1 pins, 0 vias): U6-6
+N286 (1 pins, 0 vias): U7-2
+N287 (1 pins, 0 vias): U8-3
+N288 (1 pins, 0 vias): U8-4
+N289 (1 pins, 1 vias): U8-5
+N290 (1 pins, 1 vias): U8-6
+N291 (1 pins, 0 vias): U5-6
+N292 (1 pins, 1 vias): U6-3
+N293 (1 pins, 0 vias): U6-7
+N294 (1 pins, 0 vias): U7-4
+N295 (1 pins, 0 vias): U7-6
+N296 (1 pins, 0 vias): U7-1
+N297 (1 pins, 0 vias): R1-2
+N298 (1 pins, 2 vias): U19-15
+N299 (1 pins, 1 vias): U18-10
+N300 (1 pins, 3 vias): U10-12
+N301 (1 pins, 0 vias): R4-2
+N302 (1 pins, 0 vias): R5-2
+N303 (1 pins, 1 vias): U13-10
+N304 (1 pins, 4 vias): U17-6
+N305 (1 pins, 1 vias): U10-8
+N306 (1 pins, 0 vias): U17-10
+N307 (1 pins, 1 vias): U15-13
+N308 (1 pins, 1 vias): U10-13
+N309 (1 pins, 1 vias): U10-9
+N310 (1 pins, 1 vias): U15-10
+N311 (1 pins, 0 vias): U11-10
+N312 (1 pins, 0 vias): U17-9
+N313 (1 pins, 0 vias): U11-9
+N314 (1 pins, 0 vias): U11-8
+N315 (1 pins, 0 vias): U12-14
+N316 (1 pins, 0 vias): U12-13
+N317 (1 pins, 1 vias): U12-9
+N318 (1 pins, 0 vias): U17-11
+N319 (1 pins, 0 vias): U12-11
+N320 (1 pins, 0 vias): U12-10
+N321 (1 pins, 1 vias): U12-8
+N322 (1 pins, 0 vias): U13-12
+N323 (1 pins, 1 vias): U13-9
+N324 (1 pins, 0 vias): U19-20
+N325 (1 pins, 0 vias): U19-19
+N326 (1 pins, 0 vias): U19-18
+N327 (1 pins, 0 vias): U19-17
+N328 (1 pins, 0 vias): U19-14
+N329 (1 pins, 0 vias): U19-13
+N330 (1 pins, 1 vias): U19-12
+N331 (1 pins, 0 vias): U13-11
+N332 (1 pins, 0 vias): U18-9
+N333 (1 pins, 0 vias): U18-8
+N334 (1 pins, 0 vias): U19-11
+N335 (1 pins, 0 vias): U14-13
+N336 (1 pins, 0 vias): U14-12
+N337 (1 pins, 0 vias): U14-11
+N338 (1 pins, 0 vias): U14-10
+N339 (1 pins, 0 vias): U16-13
+N340 (1 pins, 0 vias): U17-16
+N341 (1 pins, 0 vias): U17-14
+N342 (1 pins, 0 vias): U17-13
+N343 (1 pins, 0 vias): U15-15
+N344 (1 pins, 0 vias): U15-9
+N345 (1 pins, 2 vias): U16-17
+N346 (1 pins, 0 vias): U16-14
+N347 (1 pins, 0 vias): U16-12
+N348 (1 pins, 0 vias): U16-11
+N349 (1 pins, 0 vias): U16-10
+N350 (1 pins, 0 vias): U17-15
+N351 (1 pins, 0 vias): U15-12
+N352 (1 pins, 0 vias): U15-11
+N353 (1 pins, 0 vias): U10-6
+N354 (1 pins, 1 vias): U10-5
+N355 (1 pins, 0 vias): U11-2
+N356 (1 pins, 0 vias): U11-4
+N357 (1 pins, 1 vias): U11-6
+N358 (1 pins, 1 vias): U12-1
+N359 (1 pins, 0 vias): U12-6
+N360 (1 pins, 0 vias): U19-4
+N361 (1 pins, 0 vias): U12-2
+N362 (1 pins, 0 vias): U12-3
+N363 (1 pins, 0 vias): U12-4
+N364 (1 pins, 0 vias): U13-1
+N365 (1 pins, 0 vias): U18-2
+N366 (1 pins, 0 vias): U14-4
+N367 (1 pins, 0 vias): U17-2
+N368 (1 pins, 1 vias): U19-6
+N369 (1 pins, 3 vias): U13-3
+N370 (1 pins, 3 vias): U13-5
+N371 (1 pins, 0 vias): U14-5
+N372 (1 pins, 0 vias): U17-4
+N373 (1 pins, 0 vias): U17-7
+N374 (1 pins, 0 vias): U18-4
+N375 (1 pins, 0 vias): U19-1
+N376 (1 pins, 0 vias): U19-3
+N377 (1 pins, 0 vias): U19-7
+N378 (1 pins, 0 vias): U19-8
+N379 (1 pins, 0 vias): U14-1
+N380 (1 pins, 0 vias): U14-6
+N381 (1 pins, 0 vias): U17-3
+N382 (1 pins, 0 vias): U17-5
+N383 (1 pins, 0 vias): U18-3
+N384 (1 pins, 0 vias): U15-2
+N385 (1 pins, 0 vias): U16-4
+N386 (1 pins, 0 vias): U16-5
+N387 (1 pins, 0 vias): U16-7
+N388 (1 pins, 0 vias): U16-8
+N389 (1 pins, 0 vias): U15-4
+N390 (1 pins, 0 vias): U15-5
+N391 (1 pins, 0 vias): U15-6
+N392 (1 pins, 0 vias): U15-7
+N393 (1 pins, 0 vias): U16-1
+N394 (1 pins, 0 vias): U19-9
+N395 (1 pins, 1 vias): J1-1
+N396 (1 pins, 0 vias): J1-2
+N397 (1 pins, 2 vias): RP2-7
+N398 (1 pins, 0 vias): RP2-2
+N399 (1 pins, 0 vias): RP2-4
+N400 (1 pins, 0 vias): RP2-6
+N401 (1 pins, 1 vias): U25-17
+N402 (1 pins, 2 vias): U29-13
+N403 (1 pins, 0 vias): U27-11
+N404 (1 pins, 1 vias): R8-1
+N405 (1 pins, 1 vias): U28-12
+N406 (1 pins, 0 vias): U28-11
+N407 (1 pins, 0 vias): U27-9
+N408 (1 pins, 0 vias): U27-8
+N409 (1 pins, 1 vias): U28-14
+N410 (1 pins, 0 vias): U25-10
+N411 (1 pins, 0 vias): U26-13
+N412 (1 pins, 0 vias): U26-12
+N413 (1 pins, 0 vias): U26-11
+N414 (1 pins, 0 vias): U26-10
+N415 (1 pins, 0 vias): U26-9
+N416 (1 pins, 0 vias): U26-8
+N417 (1 pins, 0 vias): U25-16
+N418 (1 pins, 0 vias): U25-14
+N419 (1 pins, 1 vias): U22-12
+N420 (1 pins, 2 vias): U23-37
+N421 (1 pins, 0 vias): C15-1
+N422 (1 pins, 1 vias): U20-14
+N423 (1 pins, 1 vias): U20-12
+N424 (1 pins, 1 vias): U20-11
+N425 (1 pins, 0 vias): U20-9
+N426 (1 pins, 0 vias): U20-8
+N427 (1 pins, 0 vias): U21-15
+N428 (1 pins, 0 vias): U21-16
+N429 (1 pins, 0 vias): U21-14
+N430 (1 pins, 0 vias): U21-13
+N431 (1 pins, 1 vias): U23-30
+N432 (1 pins, 0 vias): U21-10
+N433 (1 pins, 0 vias): U21-9
+N434 (1 pins, 0 vias): U22-13
+N435 (1 pins, 0 vias): U22-11
+N436 (1 pins, 0 vias): U22-10
+N437 (1 pins, 0 vias): U22-9
+N438 (1 pins, 0 vias): U22-8
+N439 (1 pins, 0 vias): U24-15
+N440 (1 pins, 0 vias): U24-14
+N441 (1 pins, 0 vias): U24-13
+N442 (1 pins, 0 vias): U24-12
+N443 (1 pins, 0 vias): U24-11
+N444 (1 pins, 0 vias): U24-10
+N445 (1 pins, 0 vias): U24-9
+N446 (1 pins, 1 vias): U23-36
+N447 (1 pins, 0 vias): C17-1
+N448 (1 pins, 0 vias): U23-40
+N449 (1 pins, 0 vias): U23-39
+N450 (1 pins, 0 vias): U23-38
+N451 (1 pins, 0 vias): U23-35
+N452 (1 pins, 0 vias): U23-34
+N453 (1 pins, 0 vias): U23-32
+N454 (1 pins, 1 vias): U23-26
+N455 (1 pins, 0 vias): U23-25
+N456 (1 pins, 0 vias): U23-24
+N457 (1 pins, 0 vias): U23-23
+N458 (1 pins, 0 vias): U23-21
+N459 (1 pins, 0 vias): U23-33
+N460 (1 pins, 1 vias): U22-4
+N461 (1 pins, 2 vias): U25-3
+N462 (1 pins, 0 vias): U27-5
+N463 (1 pins, 0 vias): U27-6
+N464 (1 pins, 1 vias): U28-3
+N465 (1 pins, 0 vias): U28-5
+N466 (1 pins, 1 vias): U28-6
+N467 (1 pins, 0 vias): U25-8
+N468 (1 pins, 0 vias): U25-9
+N469 (1 pins, 0 vias): U26-4
+N470 (1 pins, 2 vias): U27-2
+N471 (1 pins, 0 vias): U27-3
+N472 (1 pins, 0 vias): U25-1
+N473 (1 pins, 0 vias): U25-5
+N474 (1 pins, 0 vias): U25-6
+N475 (1 pins, 0 vias): U26-1
+N476 (1 pins, 1 vias): U20-3
+N477 (1 pins, 0 vias): U20-1
+N478 (1 pins, 1 vias): U20-4
+N479 (1 pins, 0 vias): U20-5
+N480 (1 pins, 1 vias): U21-1
+N481 (1 pins, 0 vias): U21-2
+N482 (1 pins, 1 vias): U21-3
+N483 (1 pins, 0 vias): U21-4
+N484 (1 pins, 0 vias): U21-5
+N485 (1 pins, 0 vias): U21-6
+N486 (1 pins, 0 vias): U21-7
+N487 (1 pins, 0 vias): U22-1
+N488 (1 pins, 0 vias): U22-2
+N489 (1 pins, 1 vias): U22-3
+N490 (1 pins, 0 vias): U22-5
+N491 (1 pins, 0 vias): U22-6
+N492 (1 pins, 0 vias): U24-2
+N493 (1 pins, 0 vias): U24-3
+N494 (1 pins, 0 vias): U24-4
+N495 (1 pins, 0 vias): U24-5
+N496 (1 pins, 0 vias): U24-6
+N497 (1 pins, 0 vias): U24-7
+N498 (1 pins, 0 vias): U35-14
+N499 (1 pins, 0 vias): U35-13
+N500 (1 pins, 0 vias): U35-12
+N501 (1 pins, 0 vias): U35-11
+N502 (1 pins, 0 vias): U35-10
+N503 (1 pins, 0 vias): U35-9
+N504 (1 pins, 1 vias): U35-8
+N505 (1 pins, 2 vias): U31-8
+N506 (1 pins, 2 vias): U32-8
+N507 (1 pins, 1 vias): RP3-2
+N508 (1 pins, 7 vias): U59-9
+N509 (1 pins, 1 vias): RP3-1
+N510 (1 pins, 1 vias): RP3-3
+N511 (1 pins, 0 vias): RP3-4
+N512 (1 pins, 1 vias): RP3-5
+N513 (1 pins, 0 vias): RP3-6
+N514 (1 pins, 0 vias): RP3-7
+N515 (1 pins, 5 vias): U41-2
+N516 (1 pins, 2 vias): U29-14
+N517 (1 pins, 1 vias): U29-9
+N518 (1 pins, 0 vias): U33-16
+N519 (1 pins, 0 vias): U33-14
+N520 (1 pins, 0 vias): U33-13
+N521 (1 pins, 0 vias): U33-12
+N522 (1 pins, 0 vias): U33-11
+N523 (1 pins, 0 vias): U34-19
+N524 (1 pins, 0 vias): U34-18
+N525 (1 pins, 0 vias): U34-17
+N526 (1 pins, 0 vias): U34-16
+N527 (1 pins, 0 vias): U34-15
+N528 (1 pins, 0 vias): U34-14
+N529 (1 pins, 0 vias): U34-13
+N530 (1 pins, 0 vias): U34-12
+N531 (1 pins, 0 vias): U34-11
+N532 (1 pins, 1 vias): U33-20
+N533 (1 pins, 0 vias): U33-18
+N534 (1 pins, 0 vias): U33-17
+N535 (1 pins, 0 vias): U33-15
+N536 (1 pins, 9 vias): U32-9
+N537 (1 pins, 0 vias): U29-16
+N538 (1 pins, 0 vias): U29-11
+N539 (1 pins, 0 vias): U29-10
+N540 (1 pins, 3 vias): U32-12
+N541 (1 pins, 3 vias): U35-2
+N542 (1 pins, 0 vias): U30-12
+N543 (1 pins, 0 vias): U30-11
+N544 (1 pins, 0 vias): U30-10
+N545 (1 pins, 0 vias): U31-10
+N546 (1 pins, 6 vias): U41-13
+N547 (1 pins, 0 vias): U23-1
+N548 (1 pins, 0 vias): U23-3
+N549 (1 pins, 1 vias): U23-6
+N550 (1 pins, 1 vias): U23-8
+N551 (1 pins, 0 vias): U35-5
+N552 (1 pins, 1 vias): U23-9
+N553 (1 pins, 1 vias): U23-11
+N554 (1 pins, 0 vias): U23-15
+N555 (1 pins, 0 vias): U23-16
+N556 (1 pins, 0 vias): U23-17
+N557 (1 pins, 0 vias): U23-18
+N558 (1 pins, 0 vias): U23-19
+N559 (1 pins, 0 vias): U23-20
+N560 (1 pins, 0 vias): U35-3
+N561 (1 pins, 0 vias): U35-4
+N562 (1 pins, 0 vias): U35-6
+N563 (1 pins, 1 vias): U33-1
+N564 (1 pins, 0 vias): C23-1
+N565 (1 pins, 1 vias): U33-9
+N566 (1 pins, 1 vias): E9-1
+N567 (1 pins, 0 vias): E11-1
+N568 (1 pins, 0 vias): U34-3
+N569 (1 pins, 0 vias): U34-4
+N570 (1 pins, 0 vias): U34-6
+N571 (1 pins, 0 vias): U34-7
+N572 (1 pins, 0 vias): U34-8
+N573 (1 pins, 0 vias): U34-9
+N574 (1 pins, 0 vias): U33-4
+N575 (1 pins, 0 vias): U33-6
+N576 (1 pins, 0 vias): U33-7
+N577 (1 pins, 0 vias): U33-8
+N578 (1 pins, 0 vias): U33-10
+N579 (1 pins, 1 vias): U31-4
+N580 (1 pins, 1 vias): U29-1
+N581 (1 pins, 0 vias): U29-4
+N582 (1 pins, 1 vias): U29-5
+N583 (1 pins, 0 vias): U29-6
+N584 (1 pins, 0 vias): U29-7
+N585 (1 pins, 0 vias): U30-2
+N586 (1 pins, 0 vias): U30-3
+N587 (1 pins, 0 vias): U30-4
+N588 (1 pins, 0 vias): U30-5
+N589 (1 pins, 0 vias): U30-8
+N590 (1 pins, 3 vias): U31-1
+N591 (1 pins, 0 vias): E14-1
+N592 (1 pins, 0 vias): U31-3
+N593 (1 pins, 0 vias): U32-2
+N594 (1 pins, 0 vias): U32-3
+N595 (1 pins, 0 vias): U32-4
+N596 (1 pins, 0 vias): U32-5
+N597 (1 pins, 0 vias): U32-6
+N598 (1 pins, 0 vias): J2-L1
+N599 (1 pins, 1 vias): J2-R1
+N600 (1 pins, 2 vias): U37-12
+N601 (1 pins, 0 vias): U37-10
+N602 (1 pins, 0 vias): U37-8
+N603 (1 pins, 1 vias): U41-10
+N604 (1 pins, 1 vias): U40-13
+N605 (1 pins, 0 vias): J2-L2
+N606 (1 pins, 0 vias): J2-R2
+N607 (1 pins, 0 vias): E1-1
+N608 (1 pins, 0 vias): U40-16
+N609 (1 pins, 0 vias): U40-14
+N610 (1 pins, 0 vias): U40-12
+N611 (1 pins, 0 vias): U41-14
+N612 (1 pins, 0 vias): U41-12
+N613 (1 pins, 1 vias): U41-11
+N614 (1 pins, 1 vias): U41-9
+N615 (1 pins, 3 vias): C27-1
+N616 (1 pins, 0 vias): U38-16
+N617 (1 pins, 0 vias): U38-15
+N618 (1 pins, 0 vias): U38-14
+N619 (1 pins, 0 vias): U38-11
+N620 (1 pins, 0 vias): U38-9
+N621 (1 pins, 0 vias): U39-20
+N622 (1 pins, 0 vias): U39-18
+N623 (1 pins, 0 vias): U39-17
+N624 (1 pins, 0 vias): U39-16
+N625 (1 pins, 0 vias): U39-15
+N626 (1 pins, 0 vias): U39-14
+N627 (1 pins, 0 vias): U39-13
+N628 (1 pins, 0 vias): U39-12
+N629 (1 pins, 0 vias): U40-18
+N630 (1 pins, 0 vias): U40-15
+N631 (1 pins, 0 vias): J2-L3
+N632 (1 pins, 0 vias): E5-1
+N633 (1 pins, 1 vias): E8-1
+N634 (1 pins, 1 vias): U37-3
+N635 (1 pins, 0 vias): J2-L4
+N636 (1 pins, 0 vias): J2-R4
+N637 (1 pins, 0 vias): U36-15
+N638 (1 pins, 0 vias): U36-14
+N639 (1 pins, 0 vias): U36-13
+N640 (1 pins, 0 vias): U36-12
+N641 (1 pins, 0 vias): U36-11
+N642 (1 pins, 0 vias): U36-10
+N643 (1 pins, 0 vias): U36-9
+N644 (1 pins, 1 vias): R11-1
+N645 (1 pins, 0 vias): U37-4
+N646 (1 pins, 1 vias): U37-1
+N647 (1 pins, 0 vias): U37-2
+N648 (1 pins, 1 vias): U37-6
+N649 (1 pins, 0 vias): U37-7
+N650 (1 pins, 0 vias): J2-L5
+N651 (1 pins, 0 vias): J2-R5
+N652 (1 pins, 0 vias): RP1-2
+N653 (1 pins, 0 vias): RP1-3
+N654 (1 pins, 0 vias): RP1-4
+N655 (1 pins, 0 vias): RP1-5
+N656 (1 pins, 1 vias): U41-1
+N657 (1 pins, 0 vias): RP1-6
+N658 (1 pins, 0 vias): RP1-7
+N659 (1 pins, 0 vias): RP1-8
+N660 (1 pins, 3 vias): R12-1
+N661 (1 pins, 0 vias): R12-2
+N662 (1 pins, 8 vias): U54-8
+N663 (1 pins, 0 vias): U38-1
+N664 (1 pins, 0 vias): U38-2
+N665 (1 pins, 1 vias): U38-3
+N666 (1 pins, 1 vias): U38-7
+N667 (1 pins, 0 vias): U38-8
+N668 (1 pins, 0 vias): U39-1
+N669 (1 pins, 0 vias): U39-5
+N670 (1 pins, 2 vias): U39-7
+N671 (1 pins, 2 vias): U39-9
+N672 (1 pins, 0 vias): U39-10
+N673 (1 pins, 0 vias): U40-1
+N674 (1 pins, 0 vias): U40-3
+N675 (1 pins, 0 vias): U40-5
+N676 (1 pins, 1 vias): U40-7
+N677 (1 pins, 0 vias): U40-9
+N678 (1 pins, 0 vias): U41-3
+N679 (1 pins, 0 vias): U41-4
+N680 (1 pins, 0 vias): U41-5
+N681 (1 pins, 0 vias): U41-6
+N682 (1 pins, 0 vias): J2-L6
+N683 (1 pins, 0 vias): J2-R6
+N684 (1 pins, 1 vias): U36-6
+N685 (1 pins, 3 vias): U47-22
+N686 (1 pins, 0 vias): J2-L7
+N687 (1 pins, 0 vias): J2-R7
+N688 (1 pins, 0 vias): U36-1
+N689 (1 pins, 1 vias): U36-4
+N690 (1 pins, 1 vias): U36-5
+N691 (1 pins, 0 vias): U36-7
+N692 (1 pins, 0 vias): U36-8
+N693 (1 pins, 1 vias): RP4-1
+N694 (1 pins, 0 vias): RP4-2
+N695 (1 pins, 0 vias): RP4-4
+N696 (1 pins, 0 vias): RP4-6
+N697 (1 pins, 1 vias): U42-10
+N698 (1 pins, 1 vias): U47-39
+N699 (1 pins, 1 vias): U45-9
+N700 (1 pins, 1 vias): U45-11
+N701 (1 pins, 0 vias): J2-L8
+N702 (1 pins, 0 vias): J2-R8
+N703 (1 pins, 1 vias): U42-13
+N704 (1 pins, 1 vias): J2-R9
+N705 (1 pins, 0 vias): U45-12
+N706 (1 pins, 0 vias): U45-8
+N707 (1 pins, 1 vias): U44-15
+N708 (1 pins, 2 vias): U47-35
+N709 (1 pins, 0 vias): J2-L9
+N710 (1 pins, 0 vias): C31-1
+N711 (1 pins, 0 vias): U47-40
+N712 (1 pins, 0 vias): U47-33
+N713 (1 pins, 0 vias): U47-32
+N714 (1 pins, 0 vias): U47-30
+N715 (1 pins, 0 vias): U47-28
+N716 (1 pins, 0 vias): U47-27
+N717 (1 pins, 0 vias): U47-26
+N718 (1 pins, 0 vias): U47-25
+N719 (1 pins, 0 vias): U47-24
+N720 (1 pins, 0 vias): U47-23
+N721 (1 pins, 0 vias): U47-21
+N722 (1 pins, 2 vias): U62-11
+N723 (1 pins, 0 vias): U42-15
+N724 (1 pins, 0 vias): U42-14
+N725 (1 pins, 0 vias): C33-1
+N726 (1 pins, 0 vias): U43-16
+N727 (1 pins, 1 vias): U43-15
+N728 (1 pins, 0 vias): U43-14
+N729 (1 pins, 0 vias): U44-17
+N730 (1 pins, 0 vias): U44-16
+N731 (1 pins, 0 vias): U44-14
+N732 (1 pins, 0 vias): U44-13
+N733 (1 pins, 0 vias): U44-12
+N734 (1 pins, 1 vias): J2-L11
+N735 (1 pins, 0 vias): J2-R11
+N736 (1 pins, 0 vias): U46-20
+N737 (1 pins, 0 vias): U46-19
+N738 (1 pins, 1 vias): U46-17
+N739 (1 pins, 0 vias): U46-16
+N740 (1 pins, 0 vias): U46-15
+N741 (1 pins, 0 vias): U46-12
+N742 (1 pins, 1 vias): U45-2
+N743 (1 pins, 0 vias): U45-3
+N744 (1 pins, 1 vias): U45-5
+N745 (1 pins, 0 vias): U45-6
+N746 (1 pins, 1 vias): U42-5
+N747 (1 pins, 1 vias): U42-6
+N748 (1 pins, 0 vias): J2-L12
+N749 (1 pins, 0 vias): J2-R12
+N750 (1 pins, 0 vias): U44-1
+N751 (1 pins, 0 vias): U42-7
+N752 (1 pins, 0 vias): U43-4
+N753 (1 pins, 0 vias): U43-7
+N754 (1 pins, 0 vias): U44-4
+N755 (1 pins, 0 vias): U42-2
+N756 (1 pins, 1 vias): U42-4
+N757 (1 pins, 0 vias): U43-3
+N758 (1 pins, 0 vias): U43-5
+N759 (1 pins, 0 vias): U43-8
+N760 (1 pins, 1 vias): U44-2
+N761 (1 pins, 0 vias): U44-3
+N762 (1 pins, 0 vias): U44-5
+N763 (1 pins, 0 vias): U44-6
+N764 (1 pins, 0 vias): U44-7
+N765 (1 pins, 0 vias): U44-8
+N766 (1 pins, 3 vias): U46-10
+N767 (1 pins, 0 vias): J2-L13
+N768 (1 pins, 0 vias): E21-1
+N769 (1 pins, 0 vias): E22-1
+N770 (1 pins, 0 vias): E23-1
+N771 (1 pins, 1 vias): U47-3
+N772 (1 pins, 0 vias): U46-1
+N773 (1 pins, 0 vias): U46-2
+N774 (1 pins, 0 vias): U46-5
+N775 (1 pins, 0 vias): U46-6
+N776 (1 pins, 0 vias): U46-9
+N777 (1 pins, 1 vias): U47-5
+N778 (1 pins, 1 vias): U49-15
+N779 (1 pins, 1 vias): U49-17
+N780 (1 pins, 1 vias): U47-12
+N781 (1 pins, 1 vias): U50-17
+N782 (1 pins, 0 vias): U48-13
+N783 (1 pins, 2 vias): U47-1
+N784 (1 pins, 0 vias): U47-2
+N785 (1 pins, 0 vias): U47-6
+N786 (1 pins, 2 vias): U47-7
+N787 (1 pins, 2 vias): U47-8
+N788 (1 pins, 2 vias): U47-10
+N789 (1 pins, 1 vias): U47-13
+N790 (1 pins, 2 vias): U47-14
+N791 (1 pins, 0 vias): U47-15
+N792 (1 pins, 0 vias): U47-17
+N793 (1 pins, 0 vias): U47-19
+N794 (1 pins, 0 vias): U47-20
+N795 (1 pins, 0 vias): U48-15
+N796 (1 pins, 0 vias): U48-14
+N797 (1 pins, 1 vias): U48-11
+N798 (1 pins, 0 vias): U48-9
+N799 (1 pins, 0 vias): U49-18
+N800 (1 pins, 0 vias): U49-16
+N801 (1 pins, 0 vias): U49-11
+N802 (1 pins, 0 vias): U49-10
+N803 (1 pins, 0 vias): C38-1
+N804 (1 pins, 0 vias): U50-16
+N805 (1 pins, 0 vias): U50-15
+N806 (1 pins, 0 vias): U50-11
+N807 (1 pins, 0 vias): U50-10
+N808 (1 pins, 0 vias): U47-4
+N809 (1 pins, 0 vias): U47-18
+N810 (1 pins, 2 vias): U53-24
+N811 (1 pins, 1 vias): U47-9
+N812 (1 pins, 1 vias): U52-16
+N813 (1 pins, 1 vias): U52-19
+N814 (1 pins, 1 vias): U52-11
+N815 (1 pins, 5 vias): U59-5
+N816 (1 pins, 1 vias): U48-5
+N817 (1 pins, 0 vias): J2-R18
+N818 (1 pins, 0 vias): U52-18
+N819 (1 pins, 0 vias): U52-17
+N820 (1 pins, 0 vias): U52-15
+N821 (1 pins, 0 vias): U52-14
+N822 (1 pins, 0 vias): U52-13
+N823 (1 pins, 0 vias): U52-12
+N824 (1 pins, 0 vias): U48-1
+N825 (1 pins, 0 vias): U48-2
+N826 (1 pins, 0 vias): U48-6
+N827 (1 pins, 0 vias): U48-8
+N828 (1 pins, 0 vias): U49-1
+N829 (1 pins, 0 vias): U50-1
+N830 (1 pins, 0 vias): U50-2
+N831 (1 pins, 1 vias): U50-3
+N832 (1 pins, 1 vias): J2-L19
+N833 (1 pins, 0 vias): J2-R19
+N834 (1 pins, 1 vias): U53-21
+N835 (1 pins, 1 vias): U53-26
+N836 (1 pins, 0 vias): RP5-3
+N837 (1 pins, 0 vias): U53-25
+N838 (1 pins, 0 vias): U53-22
+N839 (1 pins, 0 vias): U53-19
+N840 (1 pins, 0 vias): U53-18
+N841 (1 pins, 0 vias): U53-17
+N842 (1 pins, 0 vias): U53-16
+N843 (1 pins, 0 vias): U53-15
+N844 (1 pins, 0 vias): U54-13
+N845 (1 pins, 0 vias): U54-12
+N846 (1 pins, 0 vias): U54-11
+N847 (1 pins, 0 vias): U54-10
+N848 (1 pins, 0 vias): U54-9
+N849 (1 pins, 1 vias): RP5-4
+N850 (1 pins, 0 vias): RP5-6
+N851 (1 pins, 1 vias): RP5-7
+N852 (1 pins, 0 vias): RP5-8
+N853 (1 pins, 0 vias): J2-L20
+N854 (1 pins, 0 vias): J2-R20
+N855 (1 pins, 0 vias): U53-23
+N856 (1 pins, 1 vias): RP6-1
+N857 (1 pins, 0 vias): RP6-2
+N858 (1 pins, 0 vias): RP6-3
+N859 (1 pins, 0 vias): RP6-5
+N860 (1 pins, 0 vias): RP6-6
+N861 (1 pins, 1 vias): U52-5
+N862 (1 pins, 0 vias): U52-7
+N863 (1 pins, 0 vias): U52-8
+N864 (1 pins, 0 vias): U52-9
+N865 (1 pins, 0 vias): U52-1
+N866 (1 pins, 0 vias): U52-3
+N867 (1 pins, 0 vias): U52-4
+N868 (1 pins, 0 vias): R15-1
+N869 (1 pins, 1 vias): U57-14
+N870 (1 pins, 1 vias): U56-14
+N871 (1 pins, 1 vias): U55-11
+N872 (1 pins, 2 vias): U59-17
+N873 (1 pins, 1 vias): U57-18
+N874 (1 pins, 0 vias): U55-15
+N875 (1 pins, 0 vias): U55-13
+N876 (1 pins, 1 vias): U54-1
+N877 (1 pins, 1 vias): U54-2
+N878 (1 pins, 1 vias): U54-3
+N879 (1 pins, 1 vias): U54-4
+N880 (1 pins, 1 vias): U54-5
+N881 (1 pins, 1 vias): U54-6
+N882 (1 pins, 0 vias): U54-7
+N883 (1 pins, 0 vias): U55-14
+N884 (1 pins, 0 vias): U55-12
+N885 (1 pins, 0 vias): U55-10
+N886 (1 pins, 0 vias): U55-9
+N887 (1 pins, 0 vias): U56-19
+N888 (1 pins, 0 vias): U56-18
+N889 (1 pins, 0 vias): U56-17
+N890 (1 pins, 0 vias): U56-16
+N891 (1 pins, 0 vias): U56-15
+N892 (1 pins, 0 vias): U56-12
+N893 (1 pins, 0 vias): U57-20
+N894 (1 pins, 0 vias): U57-19
+N895 (1 pins, 0 vias): U57-16
+N896 (1 pins, 0 vias): U57-15
+N897 (1 pins, 0 vias): U57-12
+N898 (1 pins, 0 vias): U58-13
+N899 (1 pins, 0 vias): U58-12
+N900 (1 pins, 1 vias): U58-11
+N901 (1 pins, 0 vias): U58-9
+N902 (1 pins, 4 vias): U64-12
+N903 (1 pins, 1 vias): U59-15
+N904 (1 pins, 1 vias): U59-12
+N905 (1 pins, 1 vias): U59-13
+N906 (1 pins, 0 vias): U59-14
+N907 (1 pins, 2 vias): C45-2
+N908 (1 pins, 0 vias): U59-20
+N909 (1 pins, 0 vias): U59-19
+N910 (1 pins, 0 vias): U59-18
+N911 (1 pins, 1 vias): U59-16
+N912 (1 pins, 1 vias): U53-2
+N913 (1 pins, 0 vias): U55-1
+N914 (1 pins, 0 vias): U55-2
+N915 (1 pins, 0 vias): U55-3
+N916 (1 pins, 0 vias): U55-4
+N917 (1 pins, 0 vias): U55-5
+N918 (1 pins, 0 vias): U55-6
+N919 (1 pins, 0 vias): U55-7
+N920 (1 pins, 0 vias): U55-8
+N921 (1 pins, 0 vias): U53-9
+N922 (1 pins, 0 vias): U53-10
+N923 (1 pins, 0 vias): U53-11
+N924 (1 pins, 0 vias): U53-12
+N925 (1 pins, 0 vias): U53-13
+N926 (1 pins, 0 vias): U62-13
+N927 (1 pins, 1 vias): U62-12
+N928 (1 pins, 0 vias): U62-10
+N929 (1 pins, 0 vias): U62-9
+N930 (1 pins, 0 vias): U62-8
+N931 (1 pins, 0 vias): U56-1
+N932 (1 pins, 0 vias): U56-2
+N933 (1 pins, 1 vias): U56-3
+N934 (1 pins, 1 vias): U56-4
+N935 (1 pins, 0 vias): U56-5
+N936 (1 pins, 0 vias): U56-6
+N937 (1 pins, 1 vias): U56-7
+N938 (1 pins, 1 vias): U56-8
+N939 (1 pins, 0 vias): U56-9
+N940 (1 pins, 0 vias): U56-10
+N941 (1 pins, 0 vias): U57-1
+N942 (1 pins, 0 vias): U53-3
+N943 (1 pins, 0 vias): U53-4
+N944 (1 pins, 0 vias): U53-5
+N945 (1 pins, 0 vias): U53-6
+N946 (1 pins, 0 vias): U53-7
+N947 (1 pins, 0 vias): U53-8
+N948 (1 pins, 0 vias): U57-2
+N949 (1 pins, 0 vias): U57-3
+N950 (1 pins, 0 vias): U57-4
+N951 (1 pins, 0 vias): U57-5
+N952 (1 pins, 0 vias): U57-6
+N953 (1 pins, 1 vias): U57-7
+N954 (1 pins, 0 vias): U57-8
+N955 (1 pins, 0 vias): U57-10
+N956 (1 pins, 1 vias): U53-1
+N957 (1 pins, 0 vias): U58-2
+N958 (1 pins, 0 vias): U58-5
+N959 (1 pins, 0 vias): U58-6
+N960 (1 pins, 0 vias): U58-7
+N961 (1 pins, 1 vias): U65-15
+N962 (1 pins, 1 vias): U59-2
+N963 (1 pins, 0 vias): U59-6
+N964 (1 pins, 0 vias): U59-7
+N965 (1 pins, 1 vias): U66-15
+N966 (1 pins, 1 vias): U59-1
+N967 (1 pins, 0 vias): U59-4
+N968 (1 pins, 1 vias): U62-7
+N969 (1 pins, 1 vias): U64-10
+N970 (1 pins, 1 vias): U66-10
+N971 (1 pins, 0 vias): U65-16
+N972 (1 pins, 0 vias): U65-14
+N973 (1 pins, 1 vias): U65-13
+N974 (1 pins, 0 vias): U62-1
+N975 (1 pins, 2 vias): U62-2
+N976 (1 pins, 1 vias): U62-3
+N977 (1 pins, 0 vias): U62-6
+N978 (1 pins, 0 vias): U65-12
+N979 (1 pins, 0 vias): U65-11
+N980 (1 pins, 0 vias): U65-10
+N981 (1 pins, 0 vias): U65-9
+N982 (1 pins, 0 vias): U66-14
+N983 (1 pins, 0 vias): U66-12
+N984 (1 pins, 0 vias): U66-11
+N985 (1 pins, 0 vias): U66-9
+N986 (1 pins, 0 vias): U67-11
+N987 (1 pins, 0 vias): U67-9
+N988 (1 pins, 0 vias): U67-10
+N989 (1 pins, 0 vias): U67-8
+N990 (1 pins, 0 vias): C53-1
+N991 (1 pins, 0 vias): C53-2
+N992 (1 pins, 1 vias): U64-13
+N993 (1 pins, 0 vias): U64-11
+N994 (1 pins, 0 vias): U64-8
+N995 (1 pins, 0 vias): E16-1
+N996 (1 pins, 0 vias): E17-1
+N997 (1 pins, 1 vias): U61-20
+N998 (1 pins, 0 vias): U61-24
+N999 (1 pins, 0 vias): U61-23
+N1000 (1 pins, 0 vias): U61-22
+N1001 (1 pins, 0 vias): U61-21
+N1002 (1 pins, 0 vias): U61-19
+N1003 (1 pins, 0 vias): U61-27
+N1004 (1 pins, 0 vias): U61-26
+N1005 (1 pins, 0 vias): U61-25
+N1006 (1 pins, 1 vias): U65-5
+N1007 (1 pins, 0 vias): U65-1
+N1008 (1 pins, 0 vias): U65-2
+N1009 (1 pins, 0 vias): U65-3
+N1010 (1 pins, 0 vias): U65-4
+N1011 (1 pins, 0 vias): U65-6
+N1012 (1 pins, 0 vias): U65-7
+N1013 (1 pins, 0 vias): U65-8
+N1014 (1 pins, 0 vias): U66-1
+N1015 (1 pins, 0 vias): U66-2
+N1016 (1 pins, 0 vias): U66-3
+N1017 (1 pins, 0 vias): U66-4
+N1018 (1 pins, 0 vias): U66-6
+N1019 (1 pins, 0 vias): U66-8
+N1020 (1 pins, 1 vias): U67-1
+N1021 (1 pins, 0 vias): U67-4
+N1022 (1 pins, 0 vias): U67-6
+N1023 (1 pins, 0 vias): U60-15
+N1024 (1 pins, 0 vias): U60-14
+N1025 (1 pins, 0 vias): U60-12
+N1026 (1 pins, 0 vias): U60-10
+N1027 (1 pins, 1 vias): E20-1
+N1028 (1 pins, 1 vias): U64-4
+N1029 (1 pins, 1 vias): U64-1
+N1030 (1 pins, 0 vias): U64-2
+N1031 (1 pins, 0 vias): U64-6
+N1032 (1 pins, 0 vias): E19-1
+N1033 (1 pins, 1 vias): U63-10
+N1034 (1 pins, 0 vias): C48-2
+N1035 (1 pins, 0 vias): C46-1
+N1036 (1 pins, 2 vias): U70-13
+N1037 (1 pins, 1 vias): U63-12
+N1038 (1 pins, 0 vias): U63-8
+N1039 (1 pins, 0 vias): U63-13
+N1040 (1 pins, 0 vias): U63-11
+N1041 (1 pins, 1 vias): U68-8
+N1042 (1 pins, 1 vias): U69-11
+N1043 (1 pins, 1 vias): U68-9
+N1044 (1 pins, 0 vias): U68-13
+N1045 (1 pins, 0 vias): U68-12
+N1046 (1 pins, 0 vias): U68-11
+N1047 (1 pins, 0 vias): U68-10
+N1048 (1 pins, 1 vias): U69-10
+N1049 (1 pins, 0 vias): C54-1
+N1050 (1 pins, 1 vias): U69-13
+N1051 (1 pins, 0 vias): U69-9
+N1052 (1 pins, 1 vias): U69-8
+N1053 (1 pins, 0 vias): U70-12
+N1054 (1 pins, 0 vias): U70-11
+N1055 (1 pins, 0 vias): U70-10
+N1056 (1 pins, 0 vias): U70-8
+N1057 (1 pins, 0 vias): U60-8
+N1058 (1 pins, 0 vias): U60-2
+N1059 (1 pins, 0 vias): U60-4
+N1060 (1 pins, 0 vias): U60-6
+N1061 (1 pins, 0 vias): U60-7
+N1062 (1 pins, 0 vias): U60-1
+N1063 (1 pins, 0 vias): J4-1
+N1064 (1 pins, 0 vias): J4-4
+N1065 (1 pins, 1 vias): C56-1
+N1066 (1 pins, 0 vias): C52-1
+N1067 (1 pins, 0 vias): U63-3
+N1068 (1 pins, 0 vias): U63-4
+N1069 (1 pins, 0 vias): U61-13
+N1070 (1 pins, 0 vias): U63-1
+N1071 (1 pins, 0 vias): U63-6
+N1072 (1 pins, 0 vias): U63-2
+N1073 (1 pins, 0 vias): J5-A1
+N1074 (1 pins, 0 vias): J5-A4
+N1075 (1 pins, 0 vias): J5-A6
+N1076 (1 pins, 0 vias): U61-7
+N1077 (1 pins, 0 vias): U61-8
+N1078 (1 pins, 0 vias): U61-9
+N1079 (1 pins, 0 vias): U61-10
+N1080 (1 pins, 0 vias): U61-1
+N1081 (1 pins, 0 vias): U61-2
+N1082 (1 pins, 0 vias): U61-3
+N1083 (1 pins, 0 vias): U61-4
+N1084 (1 pins, 0 vias): U61-5
+N1085 (1 pins, 0 vias): U61-6
+N1086 (1 pins, 1 vias): U68-3
+N1087 (1 pins, 1 vias): U70-6
+N1088 (1 pins, 0 vias): U68-2
+N1089 (1 pins, 0 vias): U68-4
+N1090 (1 pins, 0 vias): U69-4
+N1091 (1 pins, 0 vias): U69-6
+N1092 (1 pins, 0 vias): J5-B5
+N1093 (1 pins, 0 vias): J5-B6
+N1094 (1 pins, 0 vias): U70-1
+N1095 (1 pins, 0 vias): U70-2
+N1096 (1 pins, 0 vias): U70-3
+N1097 (1 pins, 0 vias): U70-4
+N1098 (1 pins, 0 vias): U70-5

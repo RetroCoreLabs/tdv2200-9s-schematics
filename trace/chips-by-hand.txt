@@ -1,0 +1,41 @@
+# Pins of the chip types that KiCad's symbol library does not have.
+# Same layout as chips.txt: pin number, pin name, kind of pin.
+# Each type names the data sheet page the pins were read from.
+
+D41416C-15  # NEC uPD41416, 16,384 x 4 bit dynamic RAM. Data sheet "uPD41416, Revision 2", page 5-29, "Pin Configuration" (D41416.pdf in the Norsk Data library mirror, libother/extern)
+  1 ~{OE} input
+  2 I/O1 bidirectional
+  3 I/O2 bidirectional
+  4 ~{WE} input
+  5 ~{RAS} input
+  6 A6 input
+  7 A5 input
+  8 A4 input
+  9 VCC power_in
+  10 A7 input
+  11 A3 input
+  12 A2 input
+  13 A1 input
+  14 A0 input
+  15 I/O3 bidirectional
+  16 ~{CAS} input
+  17 I/O4 bidirectional
+  18 GND power_in
+
+N82S123  # Signetics 82S123, 32 x 8 bit PROM with three-state outputs. Data sheet "82S23 / 82S123, February 1975", "Pin Configuration", in the Signetics data book "Bipolar Memories" (1975), on bitsavers under components/signetics/_dataBooks
+  1 B0 tri_state
+  2 B1 tri_state
+  3 B2 tri_state
+  4 B3 tri_state
+  5 B4 tri_state
+  6 B5 tri_state
+  7 B6 tri_state
+  8 GND power_in
+  9 B7 tri_state
+  10 A0 input
+  11 A1 input
+  12 A2 input
+  13 A3 input
+  14 A4 input
+  15 ~{CE} input
+  16 VCC power_in

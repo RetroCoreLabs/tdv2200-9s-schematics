@@ -1,0 +1,444 @@
+# Machine output of pcbtrace.py, NOT CHECKED. Tracks on the component side that run under a chip.
+joined under U7 between pins 2/3 and 13/12
+joined under U10 between pins 2/3 and 13/12
+joined under U10 between pins 3/4 and 12/11
+joined under U11 between pins 2/3 and 13/12
+joined under U12 between pins 4/5 and 11/10
+joined under U13 between pins 3/4 and 12/11
+joined under U13 between pins 5/6 and 10/9
+joined under U13 between pins 5/6 and 10/9
+joined under U13 between pins 6/7 and 9/8
+joined under U14 between pins 5/6 and 10/9
+joined under U16 between pins 3/4 and 16/15
+joined under U20 between pins 3/4 and 12/11
+joined under U21 between pins 1/2 and 16/15
+joined under U21 between pins 2/3 and 15/14
+joined under U22 between pins 1/2 and 14/13
+joined under U22 between pins 2/3 and 13/12
+joined under U22 between pins 3/4 and 12/11
+joined under U24 between pins 1/2 and 16/15
+joined under U24 between pins 4/5 and 13/12
+joined under U25 between pins 1/2 and 18/17
+joined under U25 between pins 1/2 and 18/17
+joined under U25 between pins 2/3 and 17/16
+joined under U25 between pins 2/3 and 17/16
+joined under U25 between pins 8/9 and 11/10
+joined under U26 between pins 1/2 and 14/13
+joined under U27 between pins 1/2 and 14/13
+joined under U27 between pins 5/6 and 10/9
+joined under U28 between pins 5/6 and 10/9
+joined under U29 between pins 2/3 and 15/14
+joined under U29 between pins 3/4 and 14/13
+joined under U29 between pins 4/5 and 13/12
+joined under U29 between pins 7/8 and 10/9
+joined under U30 between pins 1/2 and 16/15
+joined under U31 between pins 2/3 and 13/12
+joined under U31 between pins 3/4 and 12/11
+joined under U31 between pins 4/5 and 11/10
+joined under U32 between pins 4/5 and 11/10
+joined under U33 between pins 6/7 and 15/14
+joined under U33 between pins 7/8 and 14/13
+joined under U34 between pins 5/6 and 16/15
+joined under U34 between pins 9/10 and 12/11
+joined under U35 between pins 6/7 and 9/8
+joined under U36 between pins 2/3 and 15/14
+joined under U36 between pins 3/4 and 14/13
+joined under U36 between pins 4/5 and 13/12
+joined under U36 between pins 5/6 and 12/11
+joined under U36 between pins 7/8 and 10/9
+joined under U37 between pins 3/4 and 12/11
+joined under U38 between pins 5/6 and 12/11
+joined under U39 between pins 2/3 and 19/18
+joined under U39 between pins 3/4 and 18/17
+joined under U39 between pins 5/6 and 16/15
+joined under U40 between pins 3/4 and 18/17
+joined under U40 between pins 6/7 and 15/14
+joined under U40 between pins 8/9 and 13/12
+joined under U41 between pins 3/4 and 12/11
+joined under U41 between pins 6/7 and 9/8
+joined under U43 between pins 2/3 and 17/16
+joined under U43 between pins 2/3 and 17/16
+joined under U43 between pins 6/7 and 13/12
+joined under U43 between pins 6/7 and 13/12
+joined under U45 between pins 2/3 and 13/12
+joined under U46 between pins 7/8 and 14/13
+joined under U48 between pins 5/6 and 12/11
+joined under U49 between pins 1/2 and 18/17
+joined under U49 between pins 1/2 and 18/17
+joined under U49 between pins 5/6 and 14/13
+joined under U50 between pins 1/2 and 18/17
+joined under U50 between pins 1/2 and 18/17
+joined under U50 between pins 2/3 and 17/16
+joined under U50 between pins 8/9 and 11/10
+joined under U52 between pins 1/2 and 20/19
+joined under U54 between pins 4/5 and 11/10
+joined under U54 between pins 5/6 and 10/9
+joined under U55 between pins 6/7 and 11/10
+joined under U57 between pins 2/3 and 19/18
+joined under U57 between pins 3/4 and 18/17
+joined under U57 between pins 4/5 and 17/16
+joined under U57 between pins 8/9 and 13/12
+joined under U62 between pins 2/3 and 13/12
+joined under U67 between pins 3/4 and 12/11
+joined under U67 between pins 6/7 and 9/8
+joined under U67 between pins 6/7 and 9/8
+joined to the via H384 under U19 between pins 9/10 and 12/11
+joined to the via H893 under U23 between pins 2/3 and 39/38
+joined to the via H893 under U23 between pins 2/3 and 39/38
+joined to the via H881 under U23 between pins 17/18 and 24/23
+joined to the via H889 under U23 between pins 18/19 and 23/22
+joined to the via H1035 under U30 between pins 3/4 and 14/13
+joined to the via H1012 under U32 between pins 6/7 and 9/8
+joined to the via H1513 under U42 between pins 7/8 and 10/9
+joined to the via H1592 under U47 between pins 12/13 and 29/28
+joined to the via H1580 under U47 between pins 17/18 and 24/23
+joined to the via H1739 under U48 between pins 4/5 and 13/12
+joined to the via H1922 under U53 between pins 1/2 and 28/27
+LOST under U1 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+LOST under U2 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+LOST under U3 between pins 4/5 and 13/12: tracks going in, below: 1, above: 0
+LOST under U3 between pins 7/8 and 10/9: tracks going in, below: 1, above: 0
+LOST under U4 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+LOST under U4 between pins 3/4 and 12/11: tracks going in, below: 1, above: 0
+LOST under U4 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+LOST under U4 between pins 6/7 and 9/8: tracks going in, below: 1, above: 0
+LOST under U5 between pins 3/4 and 12/11: tracks going in, below: 2, above: 0
+LOST under U7 between pins 3/4 and 12/11: tracks going in, below: 1, above: 0
+LOST under U7 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+LOST under U8 between pins 2/3 and 19/18: tracks going in, below: 1, above: 0
+LOST under U8 between pins 3/4 and 18/17: tracks going in, below: 2, above: 0
+LOST under U8 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+LOST under U8 between pins 9/10 and 12/11: tracks going in, below: 2, above: 0
+LOST under U9 between pins 1/2 and 16/15: tracks going in, below: 1, above: 0
+LOST under U10 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+LOST under U11 between pins 3/4 and 12/11: tracks going in, below: 0, above: 2
+LOST under U11 between pins 6/7 and 9/8: tracks going in, below: 1, above: 0
+LOST under U12 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+LOST under U12 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+LOST under U13 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+LOST under U13 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+LOST under U14 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+LOST under U14 between pins 3/4 and 12/11: tracks going in, below: 0, above: 1
+LOST under U14 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+LOST under U15 between pins 1/2 and 16/15: tracks going in, below: 0, above: 1
+LOST under U15 between pins 2/3 and 15/14: tracks going in, below: 1, above: 0
+LOST under U15 between pins 3/4 and 14/13: tracks going in, below: 1, above: 0
+LOST under U15 between pins 6/7 and 11/10: tracks going in, below: 1, above: 0
+LOST under U16 between pins 1/2 and 18/17: tracks going in, below: 2, above: 0
+LOST under U16 between pins 2/3 and 17/16: tracks going in, below: 1, above: 0
+LOST under U16 between pins 4/5 and 15/14: tracks going in, below: 2, above: 3
+LOST under U16 between pins 5/6 and 14/13: tracks going in, below: 1, above: 0
+LOST under U16 between pins 6/7 and 13/12: tracks going in, below: 1, above: 0
+LOST under U16 between pins 7/8 and 12/11: tracks going in, below: 1, above: 0
+LOST under U16 between pins 8/9 and 11/10: tracks going in, below: 1, above: 0
+LOST under U17 between pins 1/2 and 16/15: tracks going in, below: 0, above: 2
+LOST under U17 between pins 2/3 and 15/14: tracks going in, below: 0, above: 1
+LOST under U18 between pins 1/2 and 14/13: tracks going in, below: 1, above: 0
+LOST under U18 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+LOST under U18 between pins 6/7 and 9/8: tracks going in, below: 1, above: 0
+LOST under U19 between pins 1/2 and 20/19: tracks going in, below: 0, above: 1
+LOST under U19 between pins 2/3 and 19/18: tracks going in, below: 0, above: 1
+LOST under U19 between pins 4/5 and 17/16: tracks going in, below: 0, above: 1
+LOST under U19 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+LOST under U19 between pins 7/8 and 14/13: tracks going in, below: 0, above: 1
+LOST under U19 between pins 8/9 and 13/12: tracks going in, below: 0, above: 1
+LOST under U20 between pins 2/3 and 13/12: tracks going in, below: 0, above: 1
+LOST under U20 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+LOST under U20 between pins 6/7 and 9/8: tracks going in, below: 0, above: 1
+LOST under U21 between pins 3/4 and 14/13: tracks going in, below: 0, above: 1
+LOST under U21 between pins 4/5 and 13/12: tracks going in, below: 0, above: 1
+LOST under U21 between pins 5/6 and 12/11: tracks going in, below: 1, above: 0
+LOST under U21 between pins 7/8 and 10/9: tracks going in, below: 0, above: 1
+LOST under U22 between pins 4/5 and 11/10: tracks going in, below: 0, above: 1
+LOST under U22 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+LOST under U22 between pins 6/7 and 9/8: tracks going in, below: 1, above: 0
+LOST under U23 between pins 1/2 and 40/39: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U23 between pins 3/4 and 38/37: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U23 between pins 4/5 and 37/36: tracks going in, below: 2, above: 0; a wide chip, not followed
+LOST under U23 between pins 5/6 and 36/35: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U23 between pins 6/7 and 35/34: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U23 between pins 8/9 and 33/32: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U23 between pins 9/10 and 32/31: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U23 between pins 11/12 and 30/29: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U23 between pins 12/13 and 29/28: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U23 between pins 13/14 and 28/27: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U23 between pins 14/15 and 27/26: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U23 between pins 15/16 and 26/25: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U23 between pins 16/17 and 25/24: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U23 between pins 19/20 and 22/21: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U24 between pins 3/4 and 14/13: tracks going in, below: 2, above: 1
+LOST under U24 between pins 5/6 and 12/11: tracks going in, below: 1, above: 2
+LOST under U24 between pins 7/8 and 10/9: tracks going in, below: 1, above: 0
+LOST under U25 between pins 3/4 and 16/15: tracks going in, below: 1, above: 2
+LOST under U25 between pins 4/5 and 15/14: tracks going in, below: 1, above: 2
+LOST under U25 between pins 5/6 and 14/13: tracks going in, below: 1, above: 0
+LOST under U25 between pins 6/7 and 13/12: tracks going in, below: 0, above: 1
+LOST under U25 between pins 7/8 and 12/11: tracks going in, below: 0, above: 1
+LOST under U26 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+LOST under U26 between pins 6/7 and 9/8: tracks going in, below: 1, above: 0
+LOST under U27 between pins 2/3 and 13/12: tracks going in, below: 0, above: 1
+LOST under U27 between pins 3/4 and 12/11: tracks going in, below: 1, above: 0
+LOST under U27 between pins 6/7 and 9/8: tracks going in, below: 1, above: 0
+LOST under U28 between pins 1/2 and 14/13: tracks going in, below: 1, above: 0
+LOST under U28 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+LOST under U28 between pins 6/7 and 9/8: tracks going in, below: 1, above: 0
+LOST under U29 between pins 1/2 and 16/15: tracks going in, below: 0, above: 1
+LOST under U29 between pins 5/6 and 12/11: tracks going in, below: 0, above: 1
+LOST under U29 between pins 6/7 and 11/10: tracks going in, below: 0, above: 1
+LOST under U30 between pins 2/3 and 15/14: tracks going in, below: 1, above: 2
+LOST under U31 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+LOST under U31 between pins 5/6 and 10/9: tracks going in, below: 0, above: 2
+LOST under U31 between pins 6/7 and 9/8: tracks going in, below: 0, above: 1
+LOST under U32 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+LOST under U32 between pins 2/3 and 13/12: tracks going in, below: 1, above: 2
+LOST under U32 between pins 3/4 and 12/11: tracks going in, below: 0, above: 1
+LOST under U32 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+LOST under U33 between pins 1/2 and 20/19: tracks going in, below: 1, above: 0
+LOST under U33 between pins 2/3 and 19/18: tracks going in, below: 0, above: 1
+LOST under U33 between pins 3/4 and 18/17: tracks going in, below: 2, above: 1
+LOST under U33 between pins 4/5 and 17/16: tracks going in, below: 2, above: 0
+LOST under U33 between pins 8/9 and 13/12: tracks going in, below: 1, above: 0
+LOST under U34 between pins 1/2 and 20/19: tracks going in, below: 2, above: 0
+LOST under U34 between pins 3/4 and 18/17: tracks going in, below: 2, above: 0
+LOST under U34 between pins 4/5 and 17/16: tracks going in, below: 2, above: 0
+LOST under U34 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+LOST under U34 between pins 7/8 and 14/13: tracks going in, below: 1, above: 0
+LOST under U34 between pins 8/9 and 13/12: tracks going in, below: 1, above: 0
+LOST under U35 between pins 1/2 and 14/13: tracks going in, below: 0, above: 2
+LOST under U35 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+LOST under U36 between pins 1/2 and 16/15: tracks going in, below: 1, above: 0
+LOST under U37 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+LOST under U37 between pins 2/3 and 13/12: tracks going in, below: 0, above: 1
+LOST under U37 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+LOST under U38 between pins 2/3 and 15/14: tracks going in, below: 1, above: 0
+LOST under U38 between pins 3/4 and 14/13: tracks going in, below: 0, above: 1
+LOST under U38 between pins 6/7 and 11/10: tracks going in, below: 1, above: 0
+LOST under U39 between pins 4/5 and 17/16: tracks going in, below: 0, above: 1
+LOST under U39 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+LOST under U39 between pins 7/8 and 14/13: tracks going in, below: 0, above: 1
+LOST under U39 between pins 8/9 and 13/12: tracks going in, below: 0, above: 2
+LOST under U39 between pins 9/10 and 12/11: tracks going in, below: 1, above: 0
+LOST under U40 between pins 1/2 and 20/19: tracks going in, below: 0, above: 2
+LOST under U40 between pins 2/3 and 19/18: tracks going in, below: 0, above: 1
+LOST under U40 between pins 4/5 and 17/16: tracks going in, below: 0, above: 1
+LOST under U40 between pins 5/6 and 16/15: tracks going in, below: 2, above: 1
+LOST under U40 between pins 7/8 and 14/13: tracks going in, below: 0, above: 2
+LOST under U40 between pins 9/10 and 12/11: tracks going in, below: 1, above: 0
+LOST under U41 between pins 4/5 and 11/10: tracks going in, below: 0, above: 1
+LOST under U42 between pins 2/3 and 15/14: tracks going in, below: 1, above: 0
+LOST under U42 between pins 5/6 and 12/11: tracks going in, below: 0, above: 1
+LOST under U42 between pins 6/7 and 11/10: tracks going in, below: 0, above: 1
+LOST under U43 between pins 1/2 and 18/17: tracks going in, below: 0, above: 1
+LOST under U43 between pins 3/4 and 16/15: tracks going in, below: 2, above: 0
+LOST under U43 between pins 4/5 and 15/14: tracks going in, below: 0, above: 1
+LOST under U43 between pins 5/6 and 14/13: tracks going in, below: 1, above: 0
+LOST under U43 between pins 7/8 and 12/11: tracks going in, below: 1, above: 0
+LOST under U43 between pins 8/9 and 11/10: tracks going in, below: 2, above: 0
+LOST under U44 between pins 1/2 and 18/17: tracks going in, below: 1, above: 0
+LOST under U44 between pins 2/3 and 17/16: tracks going in, below: 2, above: 1
+LOST under U44 between pins 3/4 and 16/15: tracks going in, below: 0, above: 1
+LOST under U44 between pins 5/6 and 14/13: tracks going in, below: 2, above: 1
+LOST under U44 between pins 6/7 and 13/12: tracks going in, below: 2, above: 1
+LOST under U44 between pins 7/8 and 12/11: tracks going in, below: 0, above: 2
+LOST under U44 between pins 8/9 and 11/10: tracks going in, below: 2, above: 0
+LOST under U45 between pins 3/4 and 12/11: tracks going in, below: 2, above: 0
+LOST under U46 between pins 1/2 and 20/19: tracks going in, below: 0, above: 1
+LOST under U46 between pins 2/3 and 19/18: tracks going in, below: 0, above: 1
+LOST under U46 between pins 3/4 and 18/17: tracks going in, below: 1, above: 0
+LOST under U46 between pins 8/9 and 13/12: tracks going in, below: 1, above: 0
+LOST under U46 between pins 9/10 and 12/11: tracks going in, below: 1, above: 0
+LOST under U47 between pins 4/5 and 37/36: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U47 between pins 5/6 and 36/35: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U47 between pins 7/8 and 34/33: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U47 between pins 8/9 and 33/32: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U47 between pins 9/10 and 32/31: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U47 between pins 10/11 and 31/30: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U47 between pins 11/12 and 30/29: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U47 between pins 16/17 and 25/24: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U47 between pins 18/19 and 23/22: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U47 between pins 19/20 and 22/21: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U48 between pins 2/3 and 15/14: tracks going in, below: 1, above: 0
+LOST under U49 between pins 2/3 and 17/16: tracks going in, below: 3, above: 2
+LOST under U49 between pins 3/4 and 16/15: tracks going in, below: 0, above: 2
+LOST under U49 between pins 4/5 and 15/14: tracks going in, below: 0, above: 1
+LOST under U49 between pins 6/7 and 13/12: tracks going in, below: 0, above: 1
+LOST under U49 between pins 7/8 and 12/11: tracks going in, below: 0, above: 2
+LOST under U49 between pins 8/9 and 11/10: tracks going in, below: 2, above: 0
+LOST under U50 between pins 3/4 and 16/15: tracks going in, below: 1, above: 2
+LOST under U50 between pins 4/5 and 15/14: tracks going in, below: 0, above: 1
+LOST under U50 between pins 5/6 and 14/13: tracks going in, below: 0, above: 2
+LOST under U50 between pins 6/7 and 13/12: tracks going in, below: 0, above: 1
+LOST under U50 between pins 7/8 and 12/11: tracks going in, below: 0, above: 1
+LOST under U52 between pins 2/3 and 19/18: tracks going in, below: 0, above: 1
+LOST under U52 between pins 3/4 and 18/17: tracks going in, below: 0, above: 2
+LOST under U52 between pins 4/5 and 17/16: tracks going in, below: 0, above: 1
+LOST under U52 between pins 6/7 and 15/14: tracks going in, below: 0, above: 1
+LOST under U52 between pins 7/8 and 14/13: tracks going in, below: 1, above: 0
+LOST under U52 between pins 8/9 and 13/12: tracks going in, below: 0, above: 1
+LOST under U52 between pins 9/10 and 12/11: tracks going in, below: 0, above: 1
+LOST under U53 between pins 2/3 and 27/26: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U53 between pins 3/4 and 26/25: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U53 between pins 4/5 and 25/24: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U53 between pins 5/6 and 24/23: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U53 between pins 6/7 and 23/22: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U53 between pins 7/8 and 22/21: tracks going in, below: 1, above: 0; a wide chip, not followed
+LOST under U53 between pins 8/9 and 21/20: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U53 between pins 9/10 and 20/19: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U53 between pins 10/11 and 19/18: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U53 between pins 11/12 and 18/17: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U53 between pins 12/13 and 17/16: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U53 between pins 13/14 and 16/15: tracks going in, below: 1, above: 1; a wide chip, not followed
+LOST under U54 between pins 2/3 and 13/12: tracks going in, below: 1, above: 2
+LOST under U54 between pins 3/4 and 12/11: tracks going in, below: 1, above: 0
+LOST under U54 between pins 6/7 and 9/8: tracks going in, below: 0, above: 1
+LOST under U55 between pins 1/2 and 16/15: tracks going in, below: 0, above: 1
+LOST under U55 between pins 2/3 and 15/14: tracks going in, below: 0, above: 1
+LOST under U55 between pins 4/5 and 13/12: tracks going in, below: 1, above: 2
+LOST under U55 between pins 5/6 and 12/11: tracks going in, below: 0, above: 1
+LOST under U56 between pins 2/3 and 19/18: tracks going in, below: 1, above: 0
+LOST under U56 between pins 5/6 and 16/15: tracks going in, below: 1, above: 0
+LOST under U56 between pins 7/8 and 14/13: tracks going in, below: 1, above: 0
+LOST under U57 between pins 1/2 and 20/19: tracks going in, below: 0, above: 2
+LOST under U57 between pins 5/6 and 16/15: tracks going in, below: 0, above: 1
+LOST under U57 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+LOST under U57 between pins 9/10 and 12/11: tracks going in, below: 0, above: 1
+LOST under U58 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+LOST under U58 between pins 6/7 and 9/8: tracks going in, below: 2, above: 3
+LOST under U59 between pins 3/4 and 18/17: tracks going in, below: 0, above: 1
+LOST under U59 between pins 4/5 and 17/16: tracks going in, below: 0, above: 1
+LOST under U59 between pins 6/7 and 15/14: tracks going in, below: 0, above: 1
+LOST under U59 between pins 8/9 and 13/12: tracks going in, below: 0, above: 1
+LOST under U61 between pins 4/5 and 25/24: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U61 between pins 5/6 and 24/23: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U61 between pins 6/7 and 23/22: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U61 between pins 7/8 and 22/21: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U61 between pins 10/11 and 19/18: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U61 between pins 12/13 and 17/16: tracks going in, below: 0, above: 1; a wide chip, not followed
+LOST under U62 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+LOST under U62 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+LOST under U62 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+LOST under U62 between pins 6/7 and 9/8: tracks going in, below: 1, above: 0
+LOST under U63 between pins 2/3 and 13/12: tracks going in, below: 0, above: 1
+LOST under U63 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+LOST under U64 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+LOST under U64 between pins 6/7 and 9/8: tracks going in, below: 0, above: 1
+LOST under U65 between pins 1/2 and 16/15: tracks going in, below: 0, above: 1
+LOST under U65 between pins 4/5 and 13/12: tracks going in, below: 0, above: 1
+LOST under U65 between pins 5/6 and 12/11: tracks going in, below: 0, above: 1
+LOST under U65 between pins 7/8 and 10/9: tracks going in, below: 0, above: 1
+LOST under U66 between pins 2/3 and 15/14: tracks going in, below: 0, above: 1
+LOST under U66 between pins 5/6 and 12/11: tracks going in, below: 0, above: 4
+LOST under U66 between pins 6/7 and 11/10: tracks going in, below: 1, above: 0
+LOST under U67 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+LOST under U67 between pins 4/5 and 11/10: tracks going in, below: 0, above: 2
+LOST under U68 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+LOST under U70 between pins 6/7 and 9/8: tracks going in, below: 0, above: 2
+supply, inferred: U1-7 joined to the hole H127 on the GND rail
+supply, inferred: U2-14 joined to the hole H104 on the +5V rail
+OPEN: the hole H105 under U2, column of pins 2/13: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H106 under U2, column of pins 4/11: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H107 under U2, column of pins 5/10: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U2-7 joined to the hole H129 on the GND rail
+OPEN: the hole H110 under U3, column of pins 6/11: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H131 under U3, column of pins 6/11: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U3-8 joined to the hole H132 on the GND rail
+supply, inferred: U4-14 joined to the hole H112 on the +5V rail
+supply, inferred: U4-7 joined to the hole H140 on the GND rail
+OPEN: the hole H117 under U5, column of pins 2/13: on the +5V rail; which pin is tied to it is not known
+OPEN: the hole H122 under U5, column of pins 4/11: on the +5V rail; which pin is tied to it is not known
+supply, inferred: U5-7 joined to the hole H144 on the GND rail
+supply, inferred: U7-14 joined to the hole H125 on the +5V rail
+supply, inferred: U7-7 joined to the hole H147 on the GND rail
+supply, inferred: U8-10 joined to the hole H136 on the GND rail
+tied, inferred: U9-15 (~{CE}) joined to the hole H135 on the GND rail; the other pin of the column is not an input
+supply, inferred: U9-8 joined to the hole H138 on the GND rail
+supply, inferred: U10-7 joined to the hole H409 on the GND rail
+OPEN: the hole H390 under U11, column of pins 2/13: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H391 under U11, column of pins 4/11: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U11-7 joined to the hole H412 on the GND rail
+supply, inferred: U12-7 joined to the hole H414 on the GND rail
+supply, inferred: U13-7 joined to the hole H417 on the GND rail
+supply, inferred: U14-14 joined to the hole H399 on the +5V rail
+supply, inferred: U14-7 joined to the hole H422 on the GND rail
+supply, inferred: U15-16 joined to the hole H401 on the +5V rail
+OPEN: the hole H425 under U15, column of pins 2/15: on the GND rail; which pin is tied to it is not known
+supply, inferred: U15-8 joined to the hole H426 on the GND rail
+supply, inferred: U16-9 joined to the hole H407 on the +5V rail
+OPEN: the hole H403 under U17, column of pins 5/12: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H404 under U17, column of pins 6/11: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U17-8 joined to the hole H423 on the GND rail
+supply, inferred: U18-7 joined to the hole H416 on the GND rail
+supply, inferred: U19-10 joined to the hole H420 on the GND rail
+supply, inferred: U20-7 joined to the hole H727 on the GND rail
+supply, inferred: U21-8 joined to the hole H729 on the GND rail
+OPEN: the hole H703 under U22, column of pins 5/10: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H732 under U22, column of pins 2/13: on the GND rail; which pin is tied to it is not known
+supply, inferred: U22-7 joined to the hole H734 on the GND rail
+OPEN: the hole H757 under U24, column of pins 2/15: on the GND rail; which pin is tied to it is not known
+supply, inferred: U24-8 joined to the hole H769 on the GND rail
+supply, inferred: U25-18 joined to the hole H720 on the GND rail
+supply, inferred: U26-7 joined to the hole H712 on the GND rail
+supply, inferred: U27-7 joined to the hole H699 on the GND rail
+supply, inferred: U28-7 joined to the hole H701 on the GND rail
+OPEN: the hole H1016 under U29, column of pins 4/13: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U29-8 joined to the hole H1020 on the GND rail
+supply, inferred: U30-16 joined to the hole H1003 on the +5V rail
+supply, inferred: U31-7 joined to the hole H1024 on the GND rail
+supply, inferred: U32-14 joined to the hole H1030 on the +5V rail
+supply, inferred: U32-7 joined to the hole H1055 on the GND rail
+supply, inferred: U34-20 joined to the hole H997 on the +5V rail
+supply, inferred: U34-10 joined to the hole H1014 on the GND rail
+OPEN: the hole H871 under U35, column of pins 4/11: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H877 under U35, column of pins 2/13: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U35-7 joined to the hole H890 on the GND rail
+OPEN: the hole H1278 under U38, column of pins 1/16: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H1284 under U38, column of pins 8/9: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U40-10 joined to the hole H1281 on the GND rail
+supply, inferred: U41-7 joined to the hole H1282 on the GND rail
+tied, inferred: U42-1 (Ea) joined to the hole H1562 on the GND rail; the other pin of the column is not an input
+OPEN: the hole H1563 under U42, column of pins 2/15: on the GND rail; which pin is tied to it is not known
+supply, inferred: U42-8 joined to the hole H1564 on the GND rail
+supply, inferred: U43-9 joined to the hole H1528 on the +5V rail
+supply, inferred: U43-18 joined to the hole H1566 on the GND rail
+supply, inferred: U44-9 joined to the hole H1531 on the +5V rail
+supply, inferred: U44-18 joined to the hole H1568 on the GND rail
+supply, inferred: U45-7 joined to the hole H1525 on the GND rail
+supply, inferred: U46-10 joined to the hole H1626 on the GND rail
+supply, inferred: U47-11 joined to the hole H1533 on the +5V rail
+OPEN: the hole H1534 under U47, column of pins 16/25: on the +5V rail; which pin is tied to it is not known
+supply, inferred: U47-29 joined to the hole H1557 on the GND rail
+OPEN: the hole H1771 under U48, column of pins 1/16: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H1773 under U48, column of pins 8/9: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U49-9 joined to the hole H1755 on the +5V rail
+supply, inferred: U50-9 joined to the hole H1758 on the +5V rail
+supply, inferred: U50-18 joined to the hole H1777 on the GND rail
+supply, inferred: U52-10 joined to the hole H1889 on the GND rail
+OPEN: the hole H1922 under U53, column of pins none: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U53-14 joined to the hole H1929 on the GND rail
+OPEN: the hole H1924 under U54, column of pins 3/12: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2009 under U55, column of pins 1/16: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2010 under U55, column of pins 2/15: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2015 under U55, column of pins 8/9: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2016 under U56, column of pins 1/20: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2021 under U57, column of pins 1/20: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2028 under U57, column of pins 10/11: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U59-10 joined to the hole H2091 on the GND rail
+supply, inferred: U61-28 joined to the hole H2266 on the +5V rail
+supply, inferred: U61-14 joined to the hole H2303 on the GND rail
+supply, inferred: U62-14 joined to the hole H2106 on the +5V rail
+supply, inferred: U63-14 joined to the hole H2350 on the +5V rail
+supply, inferred: U64-14 joined to the hole H2223 on the +5V rail
+supply, inferred: U64-7 joined to the hole H2231 on the GND rail
+OPEN: the hole H2183 under U65, column of pins 8/9: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2194 under U65, column of pins 1/16: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2200 under U65, column of pins 6/11: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2201 under U65, column of pins 8/9: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2186 under U66, column of pins 8/9: on a rail, and which rail is not known (no vote on its rail)
+OPEN: the hole H2210 under U66, column of pins 6/11: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U67-7 joined to the hole H2219 on the GND rail
+supply, inferred: U68-14 joined to the hole H2359 on the +5V rail
+OPEN: the hole H2361 under U68, column of pins 4/11: on a rail, and which rail is not known (no vote on its rail)
+supply, inferred: U68-7 joined to the hole H2380 on the GND rail
+supply, inferred: U69-14 joined to the hole H2362 on the +5V rail
+supply, inferred: U69-7 joined to the hole H2368 on the GND rail
+supply, inferred: U70-7 joined to the hole H2394 on the GND rail

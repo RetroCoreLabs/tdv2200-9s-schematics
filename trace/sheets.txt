@@ -1,0 +1,17 @@
+# Which parts go on which sheet of the draft drawing made by kicad_sheets.py.
+# One line per sheet: file name | title | parts.
+# The first six sheets hold parts whose job is plain from their type or from the traced nets
+# (the reasons are on the page "The board, traced from photos"). The others are grouped by where
+# the chips sit on the board, row by row from the top, because what they do is not traced yet.
+td720b_processor | Processor and EPROMs | U47 U53 U61
+td720b_display_chip | Display chip | U23
+td720b_memory | Memory chips | U16 U25 U43 U44 U49 U50
+td720b_ports | Ports and link registers | U29 U59 U60 U46 U52
+td720b_address | Picture memory address choosers | U38 U42 U48 U55
+td720b_registers | Latches, registers and buffers | U8 U19 U33 U34 U39 U40 U56 U57
+td720b_row1 | Small logic, board row 1 | U1 U2 U3 U4 U5 U6 U7 U9
+td720b_row2 | Small logic, board row 2 | U10 U11 U12 U13 U14 U15 U17 U18
+td720b_row3 | Small logic, board row 3 | U20 U21 U22 U24 U26 U27 U28 U35
+td720b_row4 | Small logic, board rows 4 to 7 | U30 U31 U32 U36 U37 U41 U45 U54 U58
+td720b_row8 | Small logic, board rows 8 and 9 | U62 U63 U64 U65 U66 U67 U68 U69 U70
+td720b_connectors | Connectors and resistor packs | J1 J2 J4 RP1 RP2 RP3 RP4 RP5 RP6

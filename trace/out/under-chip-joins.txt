@@ -1,0 +1,19 @@
+# Machine output of pcbtrace.py, NOT CHECKED. Nets taken to be one because a track goes in under a
+# chip between two pins on one row and a track comes out between the same two pins on the other
+# row. INFERRED, not seen. Layout as inferred.txt: name | pins | reason | multimeter test.
+# The pins of the biggest traced net come first; hidden-under-chips.txt names each pair.
+UNDER001 | C30-1 U36-16 J1-1 | B5 |
+UNDER002 | R15-2 U58-8 U58-10 U67-10 | B5 |
+UNDER003 | U2-3 U20-11 | B5 |
+UNDER004 | U8-14 U23-38 | B5 |
+UNDER005 | U10-5 U47-22 | B5 |
+UNDER006 | U39-7 U56-17 | B5 |
+UNDER007 | U43-5 U57-14 | B5 |
+UNDER008 | U49-7 U50-7 U43-7 | B5 |
+UNDER009 | U46-2 U59-17 | B5 |
+UNDER010 | RP2-5 U25-12 U16-12 | B8 |
+UNDER011 | RP2-1 U15-1 U25-11 U16-11 | B8 |
+UNDER012 | U11-6 U21-4 | B8 |
+UNDER013 | RP2-3 U16-6 U25-6 | B8 |
+UNDER014 | U49-12 U50-12 RP4-5 U43-12 | B8 |
+UNDER015 | U43-8 RP5-1 U49-8 U50-8 | B8 |

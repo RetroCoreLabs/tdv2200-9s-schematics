@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TD720")(type "KiCad")(uri "${KIPRJMOD}/TD720.kicad_sym")(options "")(descr "Boxes for the TD720 parts KiCad has no symbol for"))
+)

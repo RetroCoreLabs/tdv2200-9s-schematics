@@ -1,0 +1,428 @@
+# Machine output of pcbtrace.py, NOT CHECKED. The tracks found between two pins of a chip row
+# (component side) and walked away from the chip: what was paired, what was not, and where a
+# track that does not come out again can end.
+walked, NOT PAIRED under U1 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+walked, paired under U1 between pins 3/4 and 12/11: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U1 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U2 between pins 4/5 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U3 between pins 4/5 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U3 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U4 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U4 between pins 3/4 and 12/11: tracks going in, below: 1, above: 0
+walked, paired under U4 between pins 5/6 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U4 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U5 between pins 3/4 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U6 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U7 between pins 1/2 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, paired under U7 between pins 2/3 and 13/12: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U7 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U7 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U7 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U8 between pins 2/3 and 19/18: tracks going in, below: 2, above: 1
+walked, paired under U8 between pins 3/4 and 18/17: tracks going in, below: 1, above: 1
+walked, paired under U8 between pins 4/5 and 17/16: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U8 between pins 5/6 and 16/15: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U8 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U8 between pins 8/9 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U8 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U9 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, paired under U9 between pins 3/4 and 14/13: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U9 between pins 4/5 and 13/12: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U9 between pins 5/6 and 12/11: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U9 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U10 between pins 1/2 and 14/13: tracks going in, below: 2, above: 1
+walked, paired under U10 between pins 2/3 and 13/12: tracks going in, below: 1, above: 1
+walked, paired under U10 between pins 3/4 and 12/11: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U11 between pins 1/2 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U11 between pins 2/3 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U11 between pins 3/4 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U11 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U12 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+walked, paired under U12 between pins 4/5 and 11/10: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U12 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U13 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+walked, paired under U13 between pins 2/3 and 13/12: tracks going in, below: 1, above: 1
+walked, paired under U13 between pins 3/4 and 12/11: tracks going in, below: 1, above: 1
+walked, paired under U13 between pins 5/6 and 10/9: tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U13 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U14 between pins 1/2 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U14 between pins 3/4 and 12/11: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U14 between pins 4/5 and 11/10: tracks going in, below: 2, above: 0
+walked, paired under U14 between pins 5/6 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U15 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U15 between pins 2/3 and 15/14: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U15 between pins 3/4 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U15 between pins 6/7 and 11/10: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U16 between pins 1/2 and 18/17: a hole lies under the chip in this gap; tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U16 between pins 2/3 and 17/16: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U16 between pins 3/4 and 16/15: tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U16 between pins 4/5 and 15/14: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U16 between pins 5/6 and 14/13: tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U16 between pins 6/7 and 13/12: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U16 between pins 7/8 and 12/11: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U16 between pins 8/9 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U17 between pins 1/2 and 16/15: tracks going in, below: 1, above: 2
+walked, paired under U17 between pins 2/3 and 15/14: tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U17 between pins 4/5 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U17 between pins 6/7 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U17 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U18 between pins 1/2 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U18 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U18 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U18 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U19 between pins 3/4 and 18/17: tracks going in, below: 0, above: 1
+walked, paired under U19 between pins 4/5 and 17/16: tracks going in, below: 1, above: 1
+walked, paired under U19 between pins 6/7 and 15/14: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U19 between pins 7/8 and 14/13: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U19 between pins 8/9 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U19 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U20 between pins 1/2 and 14/13: tracks going in, below: 1, above: 0
+walked, paired under U20 between pins 2/3 and 13/12: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U20 between pins 3/4 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U20 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U20 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, paired under U21 between pins 1/2 and 16/15: tracks going in, below: 1, above: 1
+walked, paired under U21 between pins 2/3 and 15/14: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U21 between pins 3/4 and 14/13: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U21 between pins 4/5 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U21 between pins 5/6 and 12/11: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U21 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U22 between pins 1/2 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U22 between pins 2/3 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, paired under U22 between pins 3/4 and 12/11: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U22 between pins 4/5 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U22 between pins 5/6 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U22 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 1/2 and 40/39: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U23 between pins 2/3 and 39/38: a wide chip, room to turn; tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U23 between pins 3/4 and 38/37: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 4/5 and 37/36: a wide chip, room to turn; tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U23 between pins 5/6 and 36/35: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 6/7 and 35/34: a wide chip, room to turn; tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U23 between pins 7/8 and 34/33: a wide chip, room to turn; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U23 between pins 8/9 and 33/32: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 9/10 and 32/31: a wide chip, room to turn; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U23 between pins 10/11 and 31/30: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 11/12 and 30/29: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 12/13 and 29/28: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 13/14 and 28/27: a wide chip, room to turn; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U23 between pins 14/15 and 27/26: a wide chip, room to turn; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U23 between pins 15/16 and 26/25: a wide chip, room to turn; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U23 between pins 16/17 and 25/24: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 17/18 and 24/23: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U23 between pins 18/19 and 23/22: a wide chip, room to turn; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U23 between pins 19/20 and 22/21: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U24 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U24 between pins 3/4 and 14/13: tracks going in, below: 2, above: 1
+walked, paired under U24 between pins 4/5 and 13/12: tracks going in, below: 1, above: 1
+walked, paired under U24 between pins 5/6 and 12/11: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U24 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U25 between pins 1/2 and 18/17: a hole lies under the chip in this gap; tracks going in, below: 2, above: 2
+walked, paired under U25 between pins 2/3 and 17/16: tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U25 between pins 3/4 and 16/15: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U25 between pins 4/5 and 15/14: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U25 between pins 5/6 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U25 between pins 6/7 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U25 between pins 7/8 and 12/11: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U25 between pins 8/9 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U26 between pins 1/2 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, paired under U26 between pins 2/3 and 13/12: tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U26 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U26 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U26 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, paired under U27 between pins 1/2 and 14/13: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U27 between pins 2/3 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U27 between pins 3/4 and 12/11: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U27 between pins 5/6 and 10/9: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U27 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U28 between pins 1/2 and 14/13: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U28 between pins 2/3 and 13/12: tracks going in, below: 0, above: 1
+walked, paired under U28 between pins 4/5 and 11/10: tracks going in, below: 1, above: 1
+walked, paired under U28 between pins 5/6 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U28 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U29 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, paired under U29 between pins 2/3 and 15/14: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U29 between pins 3/4 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U29 between pins 4/5 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U29 between pins 5/6 and 12/11: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U29 between pins 6/7 and 11/10: tracks going in, below: 0, above: 1
+walked, paired under U29 between pins 7/8 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U30 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U30 between pins 2/3 and 15/14: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U30 between pins 3/4 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U31 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+walked, paired under U31 between pins 2/3 and 13/12: tracks going in, below: 1, above: 1
+walked, paired under U31 between pins 3/4 and 12/11: tracks going in, below: 1, above: 1
+walked, paired under U31 between pins 4/5 and 11/10: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U31 between pins 5/6 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U31 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, paired under U32 between pins 2/3 and 13/12: tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U32 between pins 3/4 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U32 between pins 4/5 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U32 between pins 5/6 and 10/9: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U32 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U33 between pins 1/2 and 20/19: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U33 between pins 2/3 and 19/18: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U33 between pins 3/4 and 18/17: tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U33 between pins 4/5 and 17/16: tracks going in, below: 2, above: 1
+walked, paired under U33 between pins 6/7 and 15/14: tracks going in, below: 1, above: 1
+walked, paired under U33 between pins 7/8 and 14/13: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U33 between pins 8/9 and 13/12: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U33 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U34 between pins 1/2 and 20/19: a hole lies under the chip in this gap; tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U34 between pins 3/4 and 18/17: tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U34 between pins 4/5 and 17/16: tracks going in, below: 2, above: 0
+walked, paired under U34 between pins 5/6 and 16/15: tracks going in, below: 1, above: 1
+walked, paired under U34 between pins 6/7 and 15/14: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U34 between pins 7/8 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U34 between pins 8/9 and 13/12: tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U34 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U35 between pins 1/2 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U35 between pins 4/5 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, paired under U35 between pins 5/6 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U35 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U36 between pins 1/2 and 16/15: tracks going in, below: 1, above: 0
+walked, paired under U36 between pins 2/3 and 15/14: tracks going in, below: 1, above: 1
+walked, paired under U36 between pins 3/4 and 14/13: tracks going in, below: 1, above: 1
+walked, paired under U36 between pins 4/5 and 13/12: tracks going in, below: 1, above: 1
+walked, paired under U36 between pins 5/6 and 12/11: tracks going in, below: 1, above: 1
+walked, paired under U36 between pins 7/8 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U37 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U37 between pins 2/3 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 0, above: 2
+walked, paired under U37 between pins 3/4 and 12/11: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U37 between pins 4/5 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U37 between pins 5/6 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U37 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U38 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U38 between pins 2/3 and 15/14: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U38 between pins 3/4 and 14/13: tracks going in, below: 0, above: 1
+walked, paired under U38 between pins 4/5 and 13/12: tracks going in, below: 1, above: 1
+walked, paired under U38 between pins 5/6 and 12/11: tracks going in, below: 1, above: 1
+walked, paired under U38 between pins 6/7 and 11/10: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U38 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U39 between pins 2/3 and 19/18: tracks going in, below: 0, above: 2
+walked, paired under U39 between pins 3/4 and 18/17: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U39 between pins 4/5 and 17/16: tracks going in, below: 0, above: 1
+walked, paired under U39 between pins 5/6 and 16/15: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U39 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U39 between pins 7/8 and 14/13: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U39 between pins 8/9 and 13/12: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U39 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U40 between pins 1/2 and 20/19: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U40 between pins 2/3 and 19/18: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U40 between pins 3/4 and 18/17: tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U40 between pins 4/5 and 17/16: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U40 between pins 5/6 and 16/15: tracks going in, below: 2, above: 1
+walked, paired under U40 between pins 6/7 and 15/14: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U40 between pins 7/8 and 14/13: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U40 between pins 8/9 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U40 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U41 between pins 1/2 and 14/13: tracks going in, below: 0, above: 2
+walked, paired under U41 between pins 3/4 and 12/11: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U41 between pins 4/5 and 11/10: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U41 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U42 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U42 between pins 2/3 and 15/14: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U42 between pins 5/6 and 12/11: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U42 between pins 6/7 and 11/10: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U42 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U43 between pins 1/2 and 18/17: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, paired under U43 between pins 2/3 and 17/16: tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U43 between pins 3/4 and 16/15: tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U43 between pins 4/5 and 15/14: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U43 between pins 5/6 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U43 between pins 6/7 and 13/12: tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U43 between pins 7/8 and 12/11: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U43 between pins 8/9 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U44 between pins 1/2 and 18/17: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U44 between pins 2/3 and 17/16: tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U44 between pins 3/4 and 16/15: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U44 between pins 5/6 and 14/13: tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U44 between pins 6/7 and 13/12: tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U44 between pins 7/8 and 12/11: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U44 between pins 8/9 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U45 between pins 1/2 and 14/13: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U45 between pins 3/4 and 12/11: tracks going in, below: 2, above: 1
+walked, paired under U46 between pins 1/2 and 20/19: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U46 between pins 2/3 and 19/18: tracks going in, below: 0, above: 1
+walked, paired under U46 between pins 3/4 and 18/17: tracks going in, below: 1, above: 1
+walked, paired under U46 between pins 5/6 and 16/15: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U46 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+walked, paired under U46 between pins 7/8 and 14/13: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U46 between pins 8/9 and 13/12: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U46 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U47 between pins 3/4 and 38/37: a wide chip, room to turn; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U47 between pins 4/5 and 37/36: a wide chip, room to turn; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U47 between pins 5/6 and 36/35: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U47 between pins 6/7 and 35/34: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U47 between pins 7/8 and 34/33: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U47 between pins 11/12 and 30/29: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U47 between pins 12/13 and 29/28: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U47 between pins 13/14 and 28/27: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U47 between pins 15/16 and 26/25: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U47 between pins 17/18 and 24/23: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U47 between pins 18/19 and 23/22: a wide chip, room to turn; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U47 between pins 19/20 and 22/21: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U48 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U48 between pins 2/3 and 15/14: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U48 between pins 3/4 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U48 between pins 4/5 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U48 between pins 5/6 and 12/11: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U49 between pins 1/2 and 18/17: a hole lies under the chip in this gap; tracks going in, below: 2, above: 2
+walked, paired under U49 between pins 2/3 and 17/16: tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U49 between pins 3/4 and 16/15: tracks going in, below: 1, above: 2
+walked, paired under U49 between pins 4/5 and 15/14: tracks going in, below: 1, above: 1
+walked, paired under U49 between pins 5/6 and 14/13: tracks going in, below: 1, above: 1
+walked, paired under U49 between pins 6/7 and 13/12: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U49 between pins 7/8 and 12/11: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U49 between pins 8/9 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U50 between pins 1/2 and 18/17: a hole lies under the chip in this gap; tracks going in, below: 2, above: 3
+walked, paired under U50 between pins 2/3 and 17/16: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U50 between pins 3/4 and 16/15: tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U50 between pins 4/5 and 15/14: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U50 between pins 5/6 and 14/13: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U50 between pins 6/7 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U50 between pins 7/8 and 12/11: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U50 between pins 8/9 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U52 between pins 1/2 and 20/19: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U52 between pins 2/3 and 19/18: tracks going in, below: 2, above: 1
+walked, paired under U52 between pins 3/4 and 18/17: tracks going in, below: 1, above: 1
+walked, paired under U52 between pins 4/5 and 17/16: tracks going in, below: 1, above: 1
+walked, paired under U52 between pins 6/7 and 15/14: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U52 between pins 7/8 and 14/13: tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U52 between pins 8/9 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U52 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U53 between pins 2/3 and 27/26: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U53 between pins 3/4 and 26/25: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U53 between pins 4/5 and 25/24: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U53 between pins 5/6 and 24/23: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U53 between pins 6/7 and 23/22: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U53 between pins 7/8 and 22/21: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U53 between pins 8/9 and 21/20: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U53 between pins 9/10 and 20/19: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U53 between pins 10/11 and 19/18: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U53 between pins 11/12 and 18/17: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U53 between pins 12/13 and 17/16: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U53 between pins 13/14 and 16/15: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U54 between pins 2/3 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U54 between pins 3/4 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, paired under U54 between pins 4/5 and 11/10: tracks going in, below: 1, above: 1
+walked, paired under U54 between pins 5/6 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U54 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U55 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U55 between pins 2/3 and 15/14: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, paired under U55 between pins 4/5 and 13/12: tracks going in, below: 1, above: 1
+walked, paired under U55 between pins 5/6 and 12/11: tracks going in, below: 1, above: 1
+walked, paired under U55 between pins 6/7 and 11/10: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U56 between pins 1/2 and 20/19: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U56 between pins 2/3 and 19/18: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U56 between pins 3/4 and 18/17: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U56 between pins 4/5 and 17/16: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U56 between pins 5/6 and 16/15: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U56 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U56 between pins 7/8 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U56 between pins 8/9 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U56 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U57 between pins 1/2 and 20/19: a hole lies under the chip in this gap; tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U57 between pins 2/3 and 19/18: tracks going in, below: 2, above: 1
+walked, paired under U57 between pins 3/4 and 18/17: tracks going in, below: 1, above: 1
+walked, paired under U57 between pins 4/5 and 17/16: tracks going in, below: 1, above: 1
+walked, paired under U57 between pins 5/6 and 16/15: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U57 between pins 6/7 and 15/14: tracks going in, below: 1, above: 0
+walked, paired under U57 between pins 8/9 and 13/12: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U57 between pins 9/10 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, paired under U58 between pins 4/5 and 11/10: tracks going in, below: 1, above: 1
+walked, paired under U58 between pins 5/6 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U58 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 2, above: 2
+walked, paired under U59 between pins 1/2 and 20/19: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U59 between pins 3/4 and 18/17: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U59 between pins 4/5 and 17/16: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U59 between pins 7/8 and 14/13: tracks going in, below: 2, above: 0
+walked, NOT PAIRED under U60 between pins 3/4 and 14/13: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U60 between pins 4/5 and 13/12: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U60 between pins 5/6 and 12/11: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U60 between pins 6/7 and 11/10: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U60 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U61 between pins 4/5 and 25/24: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U61 between pins 5/6 and 24/23: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U61 between pins 6/7 and 23/22: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U61 between pins 7/8 and 22/21: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U61 between pins 8/9 and 21/20: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U61 between pins 9/10 and 20/19: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U61 between pins 10/11 and 19/18: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U61 between pins 11/12 and 18/17: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U61 between pins 12/13 and 17/16: a wide chip, room to turn; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U61 between pins 13/14 and 16/15: a wide chip, room to turn; tracks going in, below: 0, above: 1
+walked, paired under U62 between pins 2/3 and 13/12: tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U62 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U62 between pins 5/6 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U62 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U63 between pins 2/3 and 13/12: tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U63 between pins 4/5 and 11/10: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U63 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U64 between pins 1/2 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U64 between pins 2/3 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U64 between pins 3/4 and 12/11: tracks going in, below: 1, above: 0
+walked, paired under U64 between pins 5/6 and 10/9: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U64 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 2
+walked, NOT PAIRED under U65 between pins 1/2 and 16/15: a hole lies under the chip in this gap; tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U65 between pins 2/3 and 15/14: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U65 between pins 3/4 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U65 between pins 4/5 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U65 between pins 5/6 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U65 between pins 6/7 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U65 between pins 7/8 and 10/9: a hole lies under the chip in this gap; tracks going in, below: 2, above: 1
+walked, NOT PAIRED under U66 between pins 4/5 and 13/12: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U66 between pins 5/6 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 0, above: 2
+walked, NOT PAIRED under U67 between pins 1/2 and 14/13: tracks going in, below: 1, above: 0
+walked, paired under U67 between pins 3/4 and 12/11: tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U67 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 2, above: 2
+walked, NOT PAIRED under U68 between pins 1/2 and 14/13: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U68 between pins 2/3 and 13/12: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U68 between pins 3/4 and 12/11: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U68 between pins 4/5 and 11/10: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U68 between pins 5/6 and 10/9: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U68 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 1
+walked, NOT PAIRED under U69 between pins 3/4 and 12/11: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U69 between pins 4/5 and 11/10: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U69 between pins 5/6 and 10/9: tracks going in, below: 0, above: 1
+walked, NOT PAIRED under U69 between pins 6/7 and 9/8: a hole lies under the chip in this gap; tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U70 between pins 1/2 and 14/13: tracks going in, below: 1, above: 0
+walked, NOT PAIRED under U70 between pins 2/3 and 13/12: tracks going in, below: 1, above: 0
+walked, REFUSED: the nets joined under chips would break a pin rule: U6-1 U43-1 U23-4 U38-13 U8-9
+walked, REFUSED: the nets joined under chips would break a pin rule: U46-6 U59-12
+ENDS under U4, going in on the lower row, from U13-10: U4-2 (free); U4-3 (has a net); U4-13 (free); U4-12 (free)
+ENDS under U4, going in on the lower row, from RP2-7: U4-3 (has a net); U4-4 (free); U4-12 (free); U4-11 (has a net)
+ENDS under U6, going in on the lower row, from U18-5 U18-11: U6-4 (free); U6-5 (cannot be); U6-11 (free); U6-10 (has a net)
+ENDS under U7, going in on the upper row, from U1-9 U1-11 U4-11 U5-12: U7-5 (has a net); U7-6 (free); U7-10 (free); U7-9 (has a net)
+ENDS under U8, going in on the upper row, from U8-16: U8-8 (free); U8-9 (cannot be); U8-13 (free); U8-12 (cannot be)
+ENDS under U9, going in on the lower row, from U18-12 U19-16: U9-4 (free); U9-5 (free); U9-13 (free); U9-12 (free)
+ENDS under U9, going in on the lower row, from U19-15: U9-5 (free); U9-6 (free); U9-12 (free); U9-11 (free)
+ENDS under U12, going in on the lower row, from U6-1 U43-1 U23-4 U38-13 U8-9: U12-2 (cannot be); U12-3 (cannot be); U12-13 (cannot be); U12-12 (cannot be)
+ENDS under U15, going in on the lower row, from RP2-6: U15-6 (free); U15-7 (free); U15-11 (free); U15-10 (free)
+ENDS under U16, going in on the lower row, from RP2-5 U25-12: U16-6 (cannot be); U16-7 (cannot be); U16-13 (cannot be); U16-12 (free)  TAKEN: the only one that can be
+ENDS under U16, going in on the lower row, from RP2-1 U15-1 U25-11: U16-7 (cannot be); U16-8 (cannot be); U16-12 (cannot be); U16-11 (free)  TAKEN: the only one that can be
+ENDS under U20, going in on the lower row, from U36-14: U20-5 (free); U20-6 (cannot be); U20-10 (has a net); U20-9 (free)
+ENDS under U21, going in on the upper row, from U11-6: U21-4 (free); U21-5 (cannot be); U21-13 (cannot be); U21-12 (cannot be)  TAKEN: the only one that can be
+ENDS under U25, going in on the lower row, from RP3-5: U25-5 (free); U25-6 (free); U25-14 (free); U25-13 (has a net)
+ENDS under U25, going in on the upper row, from RP2-3 U16-6: U25-6 (free); U25-7 (cannot be); U25-13 (cannot be); U25-12 (cannot be)  TAKEN: the only one that can be
+ENDS under U26, going in on the lower row, from U26-2 U26-5: U26-4 (free); U26-5 (is on this net); U26-11 (free); U26-10 (free)
+ENDS under U36, going in on the lower row, from U52-18: U36-1 (free); U36-2 (has a net); U36-16 (has a net); U36-15 (free)
+ENDS under U38, going in on the upper row, from U6-1 U43-1 U23-4 U38-13 U8-9: U38-3 (cannot be); U38-4 (cannot be); U38-14 (cannot be); U38-13 (is on this net)
+ENDS under U40, going in on the upper row, from U39-19 U40-19: U40-1 (free); U40-2 (has a net); U40-20 (has a net); U40-19 (is on this net)
+ENDS under U42, going in on the upper row, from RP4-6: U42-6 (free); U42-7 (free); U42-11 (has a net); U42-10 (free)
+ENDS under U43, going in on the lower row, from U49-14 U50-14: U43-5 (free); U43-6 (cannot be); U43-14 (free); U43-13 (cannot be)
+ENDS under U43, going in on the lower row, from U49-12 U50-12: U43-7 (cannot be); U43-8 (cannot be); U43-12 (has a net); U43-11 (cannot be)  TAKEN: the only one that can be
+ENDS under U44, going in on the upper row, from U40-7: U44-3 (free); U44-4 (free); U44-16 (free); U44-15 (free)
+ENDS under U46, going in on the lower row, from U52-13: U46-8 (has a net); U46-9 (free); U46-13 (has a net); U46-12 (free)
+ENDS under U49, going in on the upper row, from U43-8: U49-7 (cannot be); U49-8 (has a net); U49-12 (cannot be); U49-11 (cannot be)  TAKEN: the only one that can be
+ENDS under U50, going in on the upper row, from U44-5: U50-4 (has a net); U50-5 (has a net); U50-15 (free); U50-14 (has a net)
+ENDS under U50, going in on the upper row, from U44-7: U50-6 (cannot be); U50-7 (has a net); U50-13 (cannot be); U50-12 (cannot be)
+ENDS under U50, going in on the upper row, from U44-8: U50-7 (cannot be); U50-8 (has a net); U50-12 (cannot be); U50-11 (cannot be)
+ENDS under U52, going in on the upper row, from U46-9: U52-8 (free); U52-9 (free); U52-13 (free); U52-12 (free)
+ENDS under U56, going in on the lower row, from U65-14: U56-2 (free); U56-3 (free); U56-19 (free); U56-18 (free)
+ENDS under U56, going in on the lower row, from U65-11: U56-6 (free); U56-7 (free); U56-15 (free); U56-14 (free)
+ENDS under U56, going in on the lower row, from U65-10: U56-7 (free); U56-8 (free); U56-14 (free); U56-13 (has a net)
+ENDS under U60, going in on the upper row, from U59-3 U61-18: U60-3 (cannot be); U60-4 (free); U60-14 (free); U60-13 (cannot be)
+ENDS under U62, going in on the lower row, from U62-2: U62-4 (has a net); U62-5 (has a net); U62-11 (free); U62-10 (free)
+ENDS under U63, going in on the upper row, from U62-2: U63-5 (has a net); U63-6 (free); U63-10 (free); U63-9 (has a net)

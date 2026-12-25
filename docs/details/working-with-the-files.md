@@ -43,6 +43,23 @@ The block symbols are in the project library `kicad/TDV2200_9S.kicad_sym` and ar
 each sheet. A bus is drawn as one line (for example `TD720_A0-A15`). Pin numbers are hidden,
 because they are drawing numbers, not chip pins.
 
+## The trace of the real board
+
+The folder `trace/` holds the program that reads the board from photos, its input files and its
+output. Its own README says how it works. It needs Python 3 with OpenCV and NumPy, and the four
+photos of the board (they are not in this repository). After a run, the draft drawing and the
+pages under [The traced board](../traced-board/index.md) are written again with:
+
+```powershell
+# from the repository root
+python trace\pcbtrace.py --photos <folder with the photos> --work <a scratch folder> build
+python trace\kicad_sheets.py --kicad <KiCad symbols folder> --out trace\kicad-draft
+python trace\pages.py --svg
+python eng\check-docs.py
+```
+
+The last two need no photos: `pages.py` reads the text files in `trace/` only.
+
 ## Contributing
 
 See [.github/CONTRIBUTING.md](../../.github/CONTRIBUTING.md). Every new fact needs its source in

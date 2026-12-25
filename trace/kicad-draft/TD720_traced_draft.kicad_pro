@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "filename": "TD720_traced_draft.kicad_pro",
+    "version": 3
+  },
+  "sheets": [
+    [
+      "7bc78b46-8832-5fc5-a163-62934414a9a0",
+      "Root"
+    ],
+    [
+      "bf1c0799-3bd0-5e1a-824b-1ef96760c452",
+      "td720b_processor"
+    ],
+    [
+      "11636c36-59cf-550f-af5f-2644eaf7ef84",
+      "td720b_display_chip"
+    ],
+    [
+      "2983b4c0-107a-50b9-af66-c90ce0fff583",
+      "td720b_memory"
+    ],
+    [
+      "e5c1a49b-3f3b-5b77-8063-11287bb08a14",
+      "td720b_ports"
+    ],
+    [
+      "e640cdd1-b1b3-525d-bd02-4d79fbd72cf0",
+      "td720b_address"
+    ],
+    [
+      "6dd4f3fb-7981-5fe3-b1ab-5b1991ccb1cb",
+      "td720b_registers"
+    ],
+    [
+      "77379e79-4bba-5e97-b6d7-9210fb5df033",
+      "td720b_row1"
+    ],
+    [
+      "8c6b4202-6076-507d-a78c-8c8c6a7b64f8",
+      "td720b_row2"
+    ],
+    [
+      "a47234b1-d54b-5745-986a-ee88675c19e1",
+      "td720b_row3"
+    ],
+    [
+      "d530f631-4c2e-5781-b8de-10e523083d9c",
+      "td720b_row4"
+    ],
+    [
+      "2785f543-a927-5777-b6d5-085e625d5e00",
+      "td720b_row8"
+    ],
+    [
+      "0cdec9a5-3b3a-50f8-9b77-7d29a2a7c049",
+      "td720b_connectors"
+    ]
+  ],
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  }
+}

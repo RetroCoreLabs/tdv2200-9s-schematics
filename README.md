@@ -14,6 +14,10 @@ connects to the terminal's main board.**
 > RetroCore emulator to run the real firmware of both boards. They are a **logical** schematic:
 > they show what each part does, **not** a drawing traced from a real board. No schematic of
 > either board has been found. Anything marked **NOT KNOWN** is not known.
+>
+> A second drawing has been started the other way round: **the real board, traced from photos**
+> of its two sides. It is a draft, it is not complete and nothing in it has been tested on a
+> board. See [The board, traced from photos](docs/traced-board/index.md).
 
 ![Overview: the main board between the host computer, the printer, the keyboard and the tube; the TD720 graphics board below it on a byte link, with its own Z80, firmware, picture memory, display chip and light pen.](docs/images/terminal-overview.svg)
 
@@ -39,6 +43,10 @@ processor and firmware, and passes bytes to and from the main board one at a tim
 - **A PDF of all seven sheets**, for reading without KiCad:
   [docs/TDV2200_9S-schematic.pdf](docs/TDV2200_9S-schematic.pdf).
 - **These pages**, which explain the drawing in plain words, and list where every fact comes from.
+- **A draft of the real board's wiring**, traced from photos of the two sides of a TD720 board:
+  all 69 chips with their own pin numbers, a KiCad project in `trace/kicad-draft/`, a PDF
+  ([docs/TD720-traced-draft.pdf](docs/TD720-traced-draft.pdf)), and the program that made it,
+  in `trace/`.
 
 ## Where to start
 
@@ -46,6 +54,8 @@ processor and firmware, and passes bytes to and from the main board one at a tim
 |---|---|
 | [How it works](docs/how-it-works/index.md) | The two boards, how they talk, and how the picture is stored, in pictures |
 | [The schematics](docs/sheets/index.md) | One page per KiCad sheet: the drawing, then the details |
+| [The traced board](docs/traced-board/index.md) | The real board read from photos: which chips are on it, what is traced, what is worked out, what is still open |
+| [Measuring plan](docs/traced-board/measuring-plan.md) | For anyone with a board: the photos and the multimeter tests that would finish the trace |
 | [Models compared](docs/TDV-MODELS-COMPARED.md) | The TDV 2200, 2200/9, 2200/9 S, 2215 and 1200 side by side |
 | [Sources](docs/SOURCES.md) | Every fact on the drawing and the firmware address or file that proves it |
 | [Other sources](docs/details/related-sources.md) | Related repositories, ROM sets, manuals and photos |
@@ -60,6 +70,9 @@ No tagged release yet. Checked on 24 December 2026:
   vector were read again in the ROM dumps for this drawing. The rest is cited to the RetroCore
   emulator source or to a document.
 
+- The traced draft is a separate KiCad project and is **not checked**. How many pins it covers
+  is on [The traced board](docs/traced-board/index.md).
+
 What is not known is listed on [Known and not known](docs/how-it-works/known-and-unknown.md).
 
 ## Working with the files
@@ -68,8 +81,9 @@ The tools you need, the commands to check and rebuild the drawing and these page
 
 ## Current limitations
 
-- **Not traced from a board.** Chip types, pin numbers, values and connector pinouts are drawn only
-  where a source shows them.
+- **The seven sheets are not traced from a board.** Chip types, pin numbers, values and connector
+  pinouts are drawn only where a source shows them. The trace from photos is a separate draft
+  that covers a little over half of the chip pins; none of it is in the seven sheets yet.
 - **Designators.** U61 and U53 are the board's real names for its ROM sockets (from the ROM
   labels). `BLK` numbers are drawing numbers only.
 - **Photo readings not checked again.** Some part markings come from one photo of Ronny Hansen's

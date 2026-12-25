@@ -1,0 +1,5 @@
+{
+  "note": "Pixel positions of four mounting holes, measured on the photos; the script slides and refits them against every pad and via.",
+  "top":          [[727, 759], [1789, 788], [3454, 731], [3463, 1239]],
+  "bot_mirrored": [[734, 768], [1868, 813], [3629, 775], [3631, 1312]]
+}

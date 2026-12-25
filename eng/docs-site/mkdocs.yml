@@ -9,6 +9,7 @@
 # The page tree (nav below) is listed by hand so it reads as a story: what the terminal is, how
 # it works, the drawing itself, the other models, then the detail and the sources. The sheet pages
 # in docs/sheets/ are written by eng/gen_sheet_pages.py from the KiCad sheets.
+# The pages in docs/traced-board/ are written by trace/pages.py from the trace of the real board.
 #
 # Build, from the repository root (the output must be outside the checkout):
 #   mkdocs build --strict -f eng/docs-site/mkdocs.yml -d <a folder outside the checkout>
@@ -23,6 +24,7 @@ docs_dir: ../..
 exclude_docs: |
   /eng/
   /kicad/
+  /trace/
   /.github/
   /.claude/
   README.template.md
@@ -42,6 +44,10 @@ nav:
     - Byte link to the main board: docs/sheets/td720_link.md
     - Light pen: docs/sheets/td720_lightpen.md
     - The main board's side: docs/sheets/main_board_interface.md
+  - The traced board:
+    - docs/traced-board/index.md
+    - Every chip, pin by pin: docs/traced-board/chips.md
+    - Measuring plan: docs/traced-board/measuring-plan.md
   - Models compared: docs/TDV-MODELS-COMPARED.md
   - Details and sources:
     - Sources for every fact: docs/SOURCES.md

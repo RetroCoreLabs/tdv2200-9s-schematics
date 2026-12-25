@@ -1,0 +1,165 @@
+# Joins that are WORKED OUT, not seen on a photo. Each one is to be tested with a multimeter on
+# the real board; the last column is for the result (yes / no).
+#
+# One line per signal:  name | the pins taken to be joined | why | test result
+#
+# kicad_sheets.py draws these pins with the signal's name. A pin that hangs on the signal only by
+# this list, and not by a traced track, gets the word "inferred" beside it on the drawing.
+#
+# Why B1: the two EPROM sockets hold the program the Z80 runs. A Z80 can only read a 27128 EPROM
+# whose data pins D0 to D7 are on the Z80's data pins D0 to D7, and whose address pins A0 to A13
+# are on the Z80's address pins A0 to A13. Six of these lines are also seen on the photos (D3 to
+# D7 and A11 from the Z80 to U53). Pin numbers: KiCad's symbols Z84C00xxP and 27128 (chips.txt).
+#
+# Why B2: a chip works only with its +5 V pin on +5 V and its ground pin on ground. The two lines
+# are written by 'pcbtrace.py supply' from the pin tables (chips.txt, chips-by-hand.txt).
+
+# Why B3: memory chips U43 and U49 stand one above the other. On the component side, enlarged 8
+# times, each of the upper pads 10, 11, 12, 13, 14 and 16 of U49 takes a track that comes out from
+# under U43, in between the two lower pads of U43 below the upper pad with the same number (for
+# pad 10: one gap to the left). The end of that track under U43 cannot be seen. It is taken to
+# end on the pin of U43 with the same number, since these are the address pins and the column
+# select of a D41416, which the chips of one memory array share. Pin names: chips-by-hand.txt.
+# The right-hand pair, U44 above U50, shows the same for pads 11, 12, 13, 14 and 16 of U50 (pad 10
+# of U50 takes a track that comes down beside U44, not from under it, and is left out).
+# The address pins of the two pairs are put on the same signals: the trace joins U49-14 with
+# U50-14, U49-13 with U50-13, U43-11 with U44-11 and U43-10 with U44-10 on the photos, and a
+# memory array that shares some address lines shares them all (that last step is why A2 is here).
+# The column selects (pin 16) of the right-hand pair are NOT entered: nothing shows whether the
+# two pairs share that line, and a signal name of its own would forbid the join if they do.
+# Why B4: the tracks from the lower pads 4, 7 and 8 of U43 step left and run in under U49, in
+# between its upper pads (component side, enlarged 8 times). Below U49 no track comes out of
+# the gaps between its lower pads 3 and 4, 6 and 7, 7 and 8 (enlarged 5 times). So each of the
+# three ends under the chip, on one of the two lower pads beside its gap. The pad with the same
+# job on the memory chip is taken: write enable (4), address A5 (7), address A4 (8).
+# The right-hand pair shows the same for A5 and A4: the program's walk finds the tracks from
+# pads 7 and 8 of U44 going in under U50 between its upper pads and not coming out
+# (out/under-chip-walked.txt). They are put on the same two signals as the left-hand pair, for
+# the reason given under B3: the trace joins U49-7 with U50-7 on the photos. The track from pad
+# 5 of U44 (row select) goes in under U50 the same way and is NOT entered: nothing shows
+# whether the two pairs share that line.
+# Why B5 (used in out/under-chip-joins.txt, which the build writes): on the component side a
+# track goes in under a chip between two of its pins, and on the chip's other row a track comes
+# out between the same two pins. Under a chip whose rows are 0.3 inch apart a track has no room
+# to turn, so the two are taken to be one track. The stretch under the chip cannot be seen.
+# Why B6 (used in out/faint-joins.txt, which the build writes): the two nets run together when
+# the copper is looked for at a looser setting, where faint tracks show and tracks that lie side
+# by side are joined too. The pin rules do not forbid the join. Nothing else speaks for it, so it
+# is the weakest kind of join in the drawing.
+# Why B7: memory chips U16 and U25 stand one above the other, U16 above. Their data pins are
+# traced to different data lines of the display chip U23 (U16 to D4, D5 and D6, U25 to D2), so
+# the two are the two halves of one memory a byte wide, and such a pair shares every address and
+# control line. On the component side, enlarged 9 and 10 times, the gap between the two shows it
+# pin by pin:
+#  - the tracks from the lower pads 4, 5, 6, 7 and 8 of U16 each step aside and run in under
+#    U25, in between two of its upper pads, next to the pad that lies opposite the pin of U25
+#    with the same number;
+#  - each of the upper pads 16, 14, 13, 12, 11 and 10 of U25 takes a track that comes out from
+#    under U16, in between the two lower pads of U16 below the upper pad with the same number
+#    (the tracks for pads 14 and 13 come out of the same gap, side by side, in that order).
+# The stretch under the chip cannot be seen in any of the eleven. Pin 1 (output enable) is not
+# entered: the track from pad 1 of U16 runs round the end of U25, and its end was not followed.
+# Why B8 (used in out/under-chip-joins.txt, which the build writes): on the component side a
+# track goes in under a chip between two of its pins and no track comes out between the same two
+# pins on the other row, so it ends under the chip, on one of four pins: the two it passes
+# between and the two opposite. The pin rules forbid three of the four (an output on an output,
+# two address pins of one chip on one line, and so on), which leaves one.
+# Why B9: the firmware uses six input/output ports: 00, 20, 40, 60, C0 and E0/E1 (every IN and
+# OUT in the two EPROMs was read for the drawing in kicad/; see docs/sheets/td720_io_decode.md).
+# These numbers differ in the address lines A5, A6 and A7 only. U29 is a 74LS138, a decoder with
+# three select inputs. The trace joins its select inputs on pins 2 and 3 to the Z80's A6 and
+# A7, and its output 0 to the clock pin of the eight-bit latch U59 (port 00 is the firmware's
+# control latch). So U29 is the port decoder, and its third select input, pin 1, takes A5.
+# Why B10: two chips of one type that the trace shows wired pin for pin in some places are taken
+# to be wired the same way in the rest. This is the completion of a pattern, weaker than B1 to
+# B9; each line below says how much of the pattern is seen.
+#  - U39 and U40 (74LS244, eight buffers each): the trace joins their inputs on pins 2, 4, 6, 8
+#    and 11 and their enable on pin 19, pin for pin (six of six where a track is seen). The
+#    other three inputs, pins 13, 15 and 17, are entered.
+#  - U33 and U34 (74LS373, eight latches with outputs that can be switched off): the trace
+#    joins their outputs on pins 2 and 5, pin for pin (two of two). The other six outputs, pins
+#    6, 9, 12, 15, 16 and 19, are entered.
+#  - U46 and U52 (74LS374) and the cable plug J2 to the main board: the firmware reads and
+#    writes one link byte at port 40. The inputs of U46 are traced to pins of J2, and output 2
+#    of U52 (pin 6) is traced to input 2 of U46 (pin 7) on one J2 pin; out/faint-joins.txt has
+#    the same for bit 0. So U52 sends and U46 receives on the same eight cable lines; the other
+#    six bits are entered, output n of U52 with input n of U46.
+#  - U60 (74LS367, six buffers with outputs that can be switched off): the trace joins its
+#    outputs 1, 2, 4, 5 and 6 to the data pins D0, D1, D3, D4 and D5 of EPROM U61, so it is an
+#    input port on the Z80's data lines, output n on data line n-1 (five of five). Output 3,
+#    pin 7, is entered on D2.
+# Why B11: U38, U42, U48 and U55 are 74S153 chips: each half picks one of four inputs. Their
+# inputs are traced to address lines of the Z80 and to the refresh address outputs (MA) of the
+# display chip U23, and two of their outputs to resistor packs beside the picture memory. A
+# D41416 memory chip takes its address in two parts on the same pins, row then column, so each
+# address pin needs one such four-way choice: row or column, from the Z80 or from the display
+# chip. On the two halves where both display-chip inputs are traced, input 3 takes MA n and
+# input 2 takes MA n+6 (U38 second half: MA0 and MA6; U48 first half: MA3 and MA9). Three more
+# halves have one of the two traced; the other is entered by the same rule:
+# input 2 = MA8 gives input 3 = MA2; input 3 = MA1 gives input 2 = MA7; input 2 = MA10 gives
+# input 3 = MA4. Pin numbers of the display chip: KiCad's symbol MC6845 (chips.txt).
+D0  | U47-14 U53-11 U61-11 | B1 |
+D1  | U47-15 U53-12 U61-12 | B1 |
+D2  | U47-12 U53-13 U61-13 | B1 |
+D3  | U47-8 U53-15 U61-15 | B1 |
+D4  | U47-7 U53-16 U61-16 | B1 |
+D5  | U47-9 U53-17 U61-17 | B1 |
+D6  | U47-10 U53-18 U61-18 | B1 |
+D7  | U47-13 U53-19 U61-19 | B1 |
+A0  | U47-30 U53-10 U61-10 | B1 |
+A1  | U47-31 U53-9 U61-9 | B1 |
+A2  | U47-32 U53-8 U61-8 | B1 |
+A3  | U47-33 U53-7 U61-7 | B1 |
+A4  | U47-34 U53-6 U61-6 | B1 |
+A5  | U47-35 U53-5 U61-5 | B1 |
+A6  | U47-36 U53-4 U61-4 | B1 |
+A7  | U47-37 U53-3 U61-3 | B1 |
+A8  | U47-38 U53-25 U61-25 | B1 |
+A9  | U47-39 U53-24 U61-24 | B1 |
+A10 | U47-40 U53-21 U61-21 | B1 |
+A11 | U47-1 U53-23 U61-23 | B1 |
+A12 | U47-2 U53-2 U61-2 | B1 |
+A13 | U47-3 U53-26 U61-26 | B1 |
+RAM-A7  | U43-10 U49-10 U44-10 | B3 |
+RAM-A3  | U43-11 U49-11 U44-11 U50-11 | B3 |
+RAM-A2  | U43-12 U49-12 U44-12 U50-12 | B3 |
+RAM-A1  | U43-13 U49-13 U44-13 U50-13 | B3 |
+RAM-A0  | U43-14 U49-14 U44-14 U50-14 | B3 |
+RAM-CAS | U43-16 U49-16 | B3 |
+RAM-WE  | U43-4 U49-4 | B4 |
+RAM-A5  | U43-7 U49-7 U44-7 U50-7 | B4 |
+RAM-A4  | U43-8 U49-8 U44-8 U50-8 | B4 |
+RAM2-WE  | U16-4 U25-4 | B7 |
+RAM2-RAS | U16-5 U25-5 | B7 |
+RAM2-A6  | U16-6 U25-6 | B7 |
+RAM2-A5  | U16-7 U25-7 | B7 |
+RAM2-A4  | U16-8 U25-8 | B7 |
+RAM2-A7  | U16-10 U25-10 | B7 |
+RAM2-A3  | U16-11 U25-11 | B7 |
+RAM2-A2  | U16-12 U25-12 | B7 |
+RAM2-A1  | U16-13 U25-13 | B7 |
+RAM2-A0  | U16-14 U25-14 | B7 |
+RAM2-CAS | U16-16 U25-16 | B7 |
++5V | U1-14 U2-14 U3-16 U4-14 U5-14 U6-14 U7-14 U8-20 U9-16 U10-14 U11-14 U12-14 U13-14 U14-14 U15-16 U16-9 U17-16 U18-14 U19-20 U20-14 U21-16 U22-14 U23-20 U24-16 U25-9 U26-14 U27-14 U28-14 U29-16 U30-16 U31-14 U32-14 U33-20 U34-20 U35-14 U36-16 U37-14 U38-16 U39-20 U40-20 U41-14 U42-16 U43-9 U44-9 U45-14 U46-20 U47-11 U48-16 U49-9 U50-9 U52-20 U53-28 U54-14 U55-16 U56-20 U57-20 U58-14 U59-20 U60-16 U61-28 U62-14 U63-14 U64-14 U65-16 U66-16 U67-14 U68-14 U69-14 U70-14 | B2 |
+GND | U1-7 U2-7 U3-8 U4-7 U5-7 U6-7 U7-7 U8-10 U9-8 U10-7 U11-7 U12-7 U13-7 U14-7 U15-8 U16-18 U17-8 U18-7 U19-10 U20-7 U21-8 U22-7 U23-1 U24-8 U25-18 U26-7 U27-7 U28-7 U29-8 U30-8 U31-7 U32-7 U33-10 U34-10 U35-7 U36-8 U37-7 U38-8 U39-10 U40-10 U41-7 U42-8 U43-18 U44-18 U45-7 U46-10 U47-29 U48-8 U49-18 U50-18 U52-10 U53-14 U54-7 U55-8 U56-10 U57-10 U58-7 U59-10 U60-8 U61-14 U62-7 U63-7 U64-7 U65-8 U66-8 U67-7 U68-7 U69-7 U70-7 | B2 |
+A5  | U47-35 U29-1 | B9 |
+BUF-IN5 | U39-13 U40-13 | B10 |
+BUF-IN6 | U39-15 U40-15 | B10 |
+BUF-IN7 | U39-17 U40-17 | B10 |
+LAT-O2 | U33-6 U34-6 | B10 |
+LAT-O3 | U33-9 U34-9 | B10 |
+LAT-O4 | U33-12 U34-12 | B10 |
+LAT-O5 | U33-15 U34-15 | B10 |
+LAT-O6 | U33-16 U34-16 | B10 |
+LAT-O7 | U33-19 U34-19 | B10 |
+LINK-0 | U52-2 U46-3 | B10 |
+LINK-1 | U52-5 U46-4 | B10 |
+LINK-3 | U52-9 U46-8 | B10 |
+LINK-4 | U52-12 U46-13 | B10 |
+LINK-5 | U52-15 U46-14 | B10 |
+LINK-6 | U52-16 U46-17 | B10 |
+LINK-7 | U52-19 U46-18 | B10 |
+CRTC-MA2 | U23-6 U42-13 | B11 |
+CRTC-MA7 | U23-11 U42-4 | B11 |
+CRTC-MA4 | U23-8 U48-13 | B11 |
+D2  | U47-12 U60-7 | B10 |

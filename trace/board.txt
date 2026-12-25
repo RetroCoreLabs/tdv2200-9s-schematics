@@ -1,0 +1,317 @@
+# Parts of the TD720 graphics board, version B (Tandberg Data, "TDG 2200S GRAPHICS BOARD 965660").
+# One line per part:  REF  TYPE  PINS  X  Y  [wide]
+#   X Y  = the pad at the top left corner of the part, in pixels of the component side photo
+#          (nd-965660-3.jpg). The script finds every other pad from it.
+#   wide = the two pin rows are 0.6 inch apart instead of 0.3 inch.
+# All chips lie with the notch to the left (not yet proved for every chip): pin 1 is the bottom
+# left pad, the pins count along the bottom row to the right and back along the top row.
+# TYPE is what is printed on the chip in the photo. "?" = the print cannot be read on this board;
+# the type in brackets is what the version A photo (nd-965660-1.jpg) shows in the same place.
+U1  74LS02      14  302 137
+U2  74LS74      14  629 135
+U3  74LS123     16 1010 137
+U4  74LS10      14 1364 137
+U5  74LS74      14 1712 138
+U6  74S74       14 2086 134
+U7  74LS04      14 2410 131
+U8  74LS374     20 2788 125
+U9  N82S123     16 3388 113
+U10 ?(74LS32)   14  305 301
+U11 74LS74      14  634 300
+U12 74LS04      14 1015 300
+U13 74LS32      14 1365 301
+U14 74LS00      14 1715 300
+U15 74LS157     16 2089 296
+U16 D41416C-15  18 2407 293
+U17 74ALS109    16 2788 287
+U18 74F74       14 3086 280
+U19 74S374      20 3361 277
+U20 ?(74LS32)   14  310 489
+U21 74LS367     16  638 490
+U22 74LS74      14 1019 489
+U23 HD46505SP   40 1424 515 wide
+U24 74LS157     16 2090 484
+U25 D41416C-15  18 2409 454
+U26 74LS08      14 2786 448
+U27 74S74       14 3085 443
+U28 74AS32      14 3386 440
+U29 74LS138     16  395 679
+U30 74LS161     16  833 678
+U31 74LS04      14 1157 677
+U32 ?(74LS32)   14 2331 669
+U33 74LS373     20 2650 638
+U34 74LS373     20 3030 632
+U35 74LS74      14 3387 574
+U36 74LS138     16  397 867
+U37 74LS00      14 1481 782
+U38 74S153      16 2304 801
+U39 74LS244     20 2652 797
+U40 74LS244     20 3030 792
+U41 74AS32      14 3415 788
+U42 74S153      16 2306 986
+U43 D41416C-15  18 2653 984
+U44 D41416C-15  18 3032 979
+U45 74S74       14 3415 951
+U46 74LS374     20  400 1056
+U47 MK3880N-4   40  812 999 wide
+U48 74S153      16 2309 1145
+U49 D41416C-15  18 2656 1142
+U50 D41416C-15  18 3035 1140
+U52 74LS374     20  402 1245
+U53 27128       28  837 1292 wide
+U54 74LS30      14 1297 1287
+U55 74S153      16 2310 1357
+U56 74LS374     20 2658 1354
+U57 74LS374     20 3039 1353
+U58 74S74       14 3421 1353
+U59 74LS273     20  402 1432
+U60 74LS367     16  399 1623
+U61 27128       28  836 1588 wide
+U62 74LS74      14 1300 1446
+U63 74LS32      14 1297 1662
+U64 74LS02      14 2340 1543
+U65 74LS166     16 2662 1515
+U66 74LS166     16 3041 1514
+U67 74S00       14 3426 1515
+U68 74LS08      14 2609 1676
+U69 74F86       14 2907 1676
+U70 74F32       14 3430 1676
+
+# Parts that are not two-row chips. The last word says how the pads lie:
+#   row   one row of pads; pad 1 is the LEFT one        (a position, not a printed pin number)
+#   col   one column of pads; pad 1 is the TOP one
+#   col2  two columns side by side; L1, L2 .. down the left column, R1, R2 .. down the right one
+# All as seen on the component side photo. Which pad is "pin 1" of a connector or resistor pack
+# is not known yet, so these are position numbers.
+J2  header-2x20  40  236  787 col2
+J1  header-1x7    7  142  408 col
+J4  header-1x4    4 2315 1704 row
+RP1 resistor-pack 8  835  891 row
+RP2 resistor-pack 8 2090  432 row
+RP3 resistor-pack 8 2090  617 row
+RP4 resistor-pack 8 2307  933 row
+RP5 resistor-pack 8 2311 1277 row
+RP6 resistor-pack 8 3037 1272 row
+
+# Two-pad parts (resistors R, capacitors C): one "pin" line per pad, at the solder point found on
+# the photos. Pad 1 is the upper one (or the left one). Read by eye from the component side
+# photo; which pad a leg goes into is clear for most, and marked where it is not.
+# Top left corner of the board: R1 R2 R3 (resistors, upright), C1 (orange bead capacitor),
+# C2 C11 C15 C16 (yellow capacitors).
+pin R1-1    111  108
+pin R1-2    110  246
+pin R2-1    142  111
+pin R2-2    139  248
+pin R3-1    169  111
+pin R3-2    165  244
+pin C2-1    252  133
+pin C2-2    256  192
+pin C1-1    225  294
+pin C1-2    224  336
+pin C15-1   256  485
+pin C15-2   262  545
+pin C11-1   568  284
+pin C11-2   581  355
+# R16, C3 and C57 stand close together and their legs cross: which pad is whose is NOT settled.
+pin R16-1   937  135
+pin R16-2   935  275
+pin C3-1    960  136
+pin C3-2    958  191
+pin C57-1   960  219
+pin C57-2   963  275
+pin C16-1   967  487
+pin C16-2   965  544
+# Below U30 and U31: C24, R9 to R12 (lying, pad 1 on the left), and the strap pads E1 to E8
+# (single pads in two rows of four; a strap is a wire or a cut track between two of them).
+pin C24-1  1106  678
+pin C24-2  1103  737
+pin R9-1   1159  808
+pin R9-2   1289  807
+pin R10-1  1160  835
+pin R10-2  1297  835
+pin R11-1  1160  862
+pin R11-2  1297  861
+pin R12-1  1160  888
+pin R12-2  1297  887
+pin E1-1    891  810
+pin E2-1    917  808
+pin E3-1    945  810
+pin E4-1    971  812
+pin E5-1    891  837
+pin E6-1    918  838
+pin E7-1    945  839
+pin E8-1    973  838
+# Top middle of the board: R4 R5 (upright), C4 C7 (orange bead capacitors), C5 C6 C13 C17 C18 C19
+# C25 C26 C27 (C26 lies: pad 1 on the left).
+pin R4-1   1312  139
+pin R4-2   1315  282
+pin C4-1   1581  159
+pin C4-2   1580  193
+pin C5-1   1660  139
+pin C5-2   1658  203
+pin R5-1   1977  138
+pin R5-2   1982  268
+pin C6-1   2032  137
+pin C6-2   2034  191
+pin C7-1   2354  160
+pin C7-2   2351  182
+pin C26-1  1389  781
+pin C26-2  1454  772
+pin C25-1  1353  806
+pin C25-2  1347  863
+pin C17-1  1369  516
+pin C17-2  1370  571
+pin C13-1  2356  294
+pin C13-2  2355  349
+pin C19-1  2354  443
+pin C19-2  2356  509
+pin C18-1  2035  483
+pin C18-2  2036  539
+pin C27-1  2250  801
+pin C27-2  2251  856
+# Q1, a small three-legged transistor: three square pads inside its printed circle. Position
+# numbers (1 top, 2 left, 3 right), not the transistor's own pin numbers; its type is not read.
+pin Q1-1   1399  807
+pin Q1-2   1384  833
+pin Q1-3   1432  836
+# Strap pins E9 to E14 above U37: two rows of three pins (E9 E10 E11 over E12 E13 E14). A black
+# strap sits on the middle pair, E10 to E13. The solder points of E12 and E13 were not found on
+# the photos; their places here are worked out from the other four (one pin step below E9, E10).
+pin E9-1   1586  728
+pin E10-1  1613  728
+pin E11-1  1640  728
+pin E12-1  1586  754
+pin E13-1  1613  754
+pin E14-1  1639  754
+# Top right of the board: C8 C9 C14 C20 C21 C22 C28 C29, R8 (upright), C10 (orange bead).
+# C8 pad 2: two solder points lie at the lower end of its outline, the left one is taken; not settled.
+# C10 pad 2 is hidden by the capacitor; its place is worked out from the printed outline.
+pin C8-1   2734  124
+pin C8-2   2720  182
+pin C9-1   3337  108
+pin C9-2   3325  174
+pin C14-1  3027  282
+pin C14-2  3029  346
+pin C20-1  2733  450
+pin C20-2  2730  504
+pin C21-1  3032  445
+pin C21-2  3028  507
+pin R8-1   3303  446
+pin R8-2   3295  581
+pin C22-1  3329  427
+pin C22-2  3327  503
+pin C28-1  2597  626
+pin C28-2  2588  691
+pin C29-1  2976  791
+pin C29-2  2977  850
+pin C10-1  3633  138
+pin C10-2  3618  170
+# Bottom left of the board: C23 and C46 (orange bead capacitors), C30 C31 C40 C41 C42 C47 C48 C49.
+# C23: both pads lie under the bead, taken from the two solder points beside it; not settled.
+# C49 pad 2: the solder point at the lower left of its outline is taken; not settled.
+# Strap pins E15 E16 E17 above U61, one row of three; a black strap sits on E15 to E16. The solder
+# point of E15 was not found; its place is worked out (one pin step left of E16).
+pin C23-1   260  732
+pin C23-2   291  730
+pin C30-1   347  862
+pin C30-2   351  923
+pin C31-1   755  990
+pin C31-2   760 1053
+pin C40-1   354 1243
+pin C40-2   354 1300
+pin C41-1   785 1286
+pin C41-2   788 1347
+pin C42-1  1250 1283
+pin C42-2  1245 1340
+pin C46-1   296 1644
+pin C46-2   293 1678
+pin C47-1   351 1619
+pin C47-2   352 1676
+pin C48-1   787 1582
+pin C48-2   788 1652
+pin C49-1  1253 1654
+pin C49-2  1233 1733
+pin E16-1   838 1562
+pin E17-1   871 1562
+pin E15-1   811 1562
+# Bottom middle of the board: C32 C36 C43 C58, C52 and C53 (orange bead capacitors; C53 lies,
+# pad 1 on the left). C52 pad 2 is hidden under the bead and is not entered.
+pin C32-1  2251  986
+pin C32-2  2253 1042
+pin C36-1  2254 1139
+pin C36-2  2245 1200
+pin C43-1  2255 1357
+pin C43-2  2248 1412
+pin C53-1  2259 1544
+pin C53-2  2293 1544
+pin C52-1  1515 1734
+pin C58-1  2556 1671
+pin C58-2  2556 1734
+# Bottom right of the board: C33 C34 C35 C37 C38 C39 C44 C45 C50 C51 C54 C55, C56 (orange bead),
+# R13 (upright), R15 (lying, pad 1 on the left).
+pin C33-1  2599  982
+pin C33-2  2609 1036
+pin C34-1  2976  979
+pin C34-2  2970 1032
+pin C35-1  3359  949
+pin C35-2  3369 1003
+pin R13-1  3333  949
+pin R13-2  3334 1086
+pin C37-1  2601 1142
+pin C37-2  2604 1199
+pin C38-1  2980 1138
+pin C39-1  3356 1110
+pin C39-2  3366 1166
+pin R15-1  3397 1324
+pin R15-2  3534 1324
+pin C44-1  2604 1349
+pin C45-1  3372 1346
+pin C45-2  3371 1406
+pin C50-1  2986 1513
+pin C50-2  2986 1569
+pin C51-1  3369 1512
+pin C51-2  3374 1567
+pin C54-1  2853 1672
+pin C54-2  2855 1730
+pin C55-1  3374 1669
+pin C55-2  3377 1736
+pin C56-1  3651 1708
+pin C56-2  3652 1728
+pin C38-2  2989 1193
+pin C44-2  2596 1409
+# Strap pins E18 E19 E20 (one row of three above U68; a black strap sits on E19 to E20) and
+# E21 E22 E23 (one row of three right of U45; a black strap sits there too, on which two pins is
+# not settled). The pins are tall, so on the photo their tops stand a little away from these
+# solder points.
+pin E18-1  2690 1621
+pin E19-1  2716 1620
+pin E20-1  2744 1624
+pin E21-1  3474 1084
+pin E22-1  3500 1085
+pin E23-1  3527 1085
+# J5, the plug under the grey flat cable at the lower edge: two rows of eight pins, A1 to A8 the
+# upper row from the left, B1 to B8 the lower row. The cable hides it on the component side; the
+# pins are placed from their solder points on the other side. Ten of the sixteen were found.
+# Not found: A3 A5 A8 B1 B7 B8.
+pin J5-A1  3124 1730
+pin J5-A2  3155 1732
+pin J5-A4  3210 1728
+pin J5-A6  3266 1727
+pin J5-A7  3285 1727
+pin J5-B2  3161 1765
+pin J5-B3  3187 1763
+pin J5-B4  3205 1768
+pin J5-B5  3237 1757
+pin J5-B6  3264 1759
+# C12, right of U12.
+pin C12-1  1314  293
+pin C12-2  1314  364
+# NOT ENTERED:
+#  - the repair on U69 (74F86): three resistors soldered on top of the chip. Seen on the
+#    component side, enlarged 6 times: one resistor runs from the leg of pin 14 down to the lower
+#    pin row near pins 2 and 3; a second lies along the lower pin row from that same point to the
+#    lower right corner of the chip; a third runs from the leg of pin 10 down to that corner.
+#    Which lower legs the two meeting points are soldered to cannot be read from the photo.
+#  - R6, R7, R14 and a chip position U51: not found on the component side photo.
+#  - J1 pads 4 to 7 and six pins of J5 (A3 A5 A8 B1 B7 B8): no solder point was found for them.
+#  - C52 pad 2 (hidden under the capacitor).

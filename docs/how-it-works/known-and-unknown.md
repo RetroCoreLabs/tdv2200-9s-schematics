@@ -28,6 +28,9 @@ with that label, never as an invented chip.
 ## NOT KNOWN
 
 Each of these is a box on a sheet. A photo, a probe or a trace of a real board can answer them.
+A trace from photos has started and answers some of them in part: see
+[What this adds to the firmware drawing](../traced-board/index.md#what-this-adds-to-the-firmware-drawing).
+Nothing from it has been tested on a board, so the boxes below stay as they are.
 
 | What | Sheet |
 |---|---|
