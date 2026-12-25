@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1000" role="img" aria-labelledby="t d">
+  <title id="t">The four link routines, step by step</title>
+  <desc id="d">Main board sending (U32 96E2): check set-up byte 0Bh is G, read port 90 until bit 1 is set, write port 80, then wait at 9700 for 87h. Main board taking (96D0): check G, test port 90 bit 0 once, read port 80 if set; 9700 calls it until 87h comes. Graphics board taking (U61 0C38): send 87h once if not yet sent, read port 20 until bit 6 is set, read port 40, clear the ready mark. Graphics board sending (0C52): read port 20 until bit 5 is set, write port 40; 0C47 sends its 87h through it.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;fill:#1d2430}
+    .title{font-size:28px;font-weight:700}
+    .h{font-size:21px;font-weight:700}
+    .t{font-size:18px}
+    .ad{font-size:14px;fill:#5a6170}
+    .s{font-size:16px;fill:#5a6170}
+    .ln{stroke:#33415c;stroke-width:2.5;fill:none}
+    .pm{fill:#ffffff;stroke:#2f6fb3;stroke-width:2}
+    .pg{fill:#ffffff;stroke:#1f8a70;stroke-width:2}
+    .q{fill:#fbefd9;stroke:#c27c0e;stroke-width:2}
+    .note{fill:#f1f3f6;stroke:#b9c0cc;stroke-width:1.5;stroke-dasharray:6 4}
+  </style>
+  <rect x="1" y="1" width="758" height="998" rx="16" fill="#fbfaf7" stroke="#d9d6cc"/>
+  <text class="title" x="380" y="42" text-anchor="middle">The four link routines</text>
+
+  <!-- ===== top left: main board sends (U32 96E2) ===== -->
+  <rect x="20" y="64" width="352" height="430" rx="14" fill="#e3eefa" stroke="#2f6fb3" stroke-width="2"/>
+  <text class="h" x="196" y="96" text-anchor="middle">Main board sends</text>
+  <text class="ad" x="196" y="116" text-anchor="middle">U32 96E2</text>
+  <rect class="pm" x="40" y="132" width="250" height="40" rx="20"/>
+  <text class="t" x="165" y="158" text-anchor="middle">a byte to send</text>
+  <line class="ln" x1="165" y1="172" x2="165" y2="194" marker-end="url(#a)"/>
+  <rect class="q" x="40" y="196" width="250" height="52" rx="8"/>
+  <text class="t" x="165" y="219" text-anchor="middle">set-up byte 0Bh = G?</text>
+  <text class="ad" x="165" y="239" text-anchor="middle">RAM 5953</text>
+  <text class="s" x="300" y="218">no:</text>
+  <text class="s" x="300" y="238">stop</text>
+  <line class="ln" x1="165" y1="248" x2="165" y2="270" marker-end="url(#a)"/>
+  <rect class="q" x="40" y="272" width="250" height="52" rx="8"/>
+  <text class="t" x="165" y="295" text-anchor="middle">port 90 bit 1 = 1?</text>
+  <text class="ad" x="165" y="315" text-anchor="middle">96E9</text>
+  <path class="ln" d="M290 304 h28 v-44 h-62 v10" marker-end="url(#a)"/>
+  <text class="s" x="324" y="296">no</text>
+  <line class="ln" x1="165" y1="324" x2="165" y2="346" marker-end="url(#a)"/>
+  <rect class="pm" x="40" y="348" width="250" height="52" rx="8"/>
+  <text class="t" x="165" y="371" text-anchor="middle">write the byte to port 80</text>
+  <text class="ad" x="165" y="391" text-anchor="middle">96F1</text>
+  <line class="ln" x1="165" y1="400" x2="165" y2="422" marker-end="url(#a)"/>
+  <rect class="pm" x="40" y="424" width="250" height="52" rx="8"/>
+  <text class="t" x="165" y="447" text-anchor="middle">wait for 87h</text>
+  <text class="ad" x="165" y="467" text-anchor="middle">9700</text>
+
+  <!-- ===== top right: main board takes (U32 96D0) ===== -->
+  <rect x="388" y="64" width="352" height="430" rx="14" fill="#e3eefa" stroke="#2f6fb3" stroke-width="2"/>
+  <text class="h" x="564" y="96" text-anchor="middle">Main board takes</text>
+  <text class="ad" x="564" y="116" text-anchor="middle">U32 96D0</text>
+  <rect class="pm" x="408" y="132" width="250" height="40" rx="20"/>
+  <text class="t" x="533" y="158" text-anchor="middle">look for a byte</text>
+  <line class="ln" x1="533" y1="172" x2="533" y2="194" marker-end="url(#a)"/>
+  <rect class="q" x="408" y="196" width="250" height="52" rx="8"/>
+  <text class="t" x="533" y="219" text-anchor="middle">set-up byte 0Bh = G?</text>
+  <text class="ad" x="533" y="239" text-anchor="middle">RAM 5953</text>
+  <text class="s" x="668" y="218">no:</text>
+  <text class="s" x="668" y="238">stop</text>
+  <line class="ln" x1="533" y1="248" x2="533" y2="270" marker-end="url(#a)"/>
+  <rect class="q" x="408" y="272" width="250" height="52" rx="8"/>
+  <text class="t" x="533" y="295" text-anchor="middle">port 90 bit 0 = 1?</text>
+  <text class="ad" x="533" y="315" text-anchor="middle">96D6</text>
+  <text class="s" x="668" y="294">no:</text>
+  <text class="s" x="668" y="314">none yet</text>
+  <line class="ln" x1="533" y1="324" x2="533" y2="346" marker-end="url(#a)"/>
+  <rect class="pm" x="408" y="348" width="250" height="52" rx="8"/>
+  <text class="t" x="533" y="371" text-anchor="middle">read port 80</text>
+  <text class="ad" x="533" y="391" text-anchor="middle">96DF</text>
+  <rect class="note" x="402" y="418" width="324" height="64" rx="8"/>
+  <text class="s" x="564" y="444" text-anchor="middle">9700 calls this until 87h comes;</text>
+  <text class="s" x="564" y="468" text-anchor="middle">bytes below 80h go to the host</text>
+
+  <!-- ===== bottom left: graphics board takes (U61 0C38) ===== -->
+  <rect x="20" y="514" width="352" height="430" rx="14" fill="#dff3ec" stroke="#1f8a70" stroke-width="2"/>
+  <text class="h" x="196" y="546" text-anchor="middle">Graphics board takes</text>
+  <text class="ad" x="196" y="566" text-anchor="middle">U61 0C38</text>
+  <rect class="pg" x="40" y="582" width="250" height="40" rx="20"/>
+  <text class="t" x="165" y="608" text-anchor="middle">wait for a byte</text>
+  <line class="ln" x1="165" y1="622" x2="165" y2="644" marker-end="url(#a)"/>
+  <rect class="q" x="40" y="646" width="250" height="52" rx="8"/>
+  <text class="t" x="165" y="669" text-anchor="middle">87h sent already?</text>
+  <text class="ad" x="165" y="689" text-anchor="middle">ready mark F012</text>
+  <text class="s" x="298" y="668">no: send</text>
+  <text class="s" x="298" y="688">87h, 0C47</text>
+  <line class="ln" x1="165" y1="698" x2="165" y2="720" marker-end="url(#a)"/>
+  <rect class="q" x="40" y="722" width="250" height="52" rx="8"/>
+  <text class="t" x="165" y="745" text-anchor="middle">port 20 bit 6 = 1?</text>
+  <text class="ad" x="165" y="765" text-anchor="middle">0C33</text>
+  <path class="ln" d="M40 754 h-12 v-82 h10" marker-end="url(#a)"/>
+  <text class="s" x="34" y="716">no</text>
+  <line class="ln" x1="165" y1="774" x2="165" y2="796" marker-end="url(#a)"/>
+  <rect class="pg" x="40" y="798" width="250" height="52" rx="8"/>
+  <text class="t" x="165" y="821" text-anchor="middle">read port 40</text>
+  <text class="ad" x="165" y="841" text-anchor="middle">0C3D</text>
+  <line class="ln" x1="165" y1="850" x2="165" y2="872" marker-end="url(#a)"/>
+  <rect class="pg" x="40" y="874" width="250" height="52" rx="8"/>
+  <text class="t" x="165" y="897" text-anchor="middle">clear the ready mark</text>
+  <text class="ad" x="165" y="917" text-anchor="middle">F012 = 0</text>
+
+  <!-- ===== bottom right: graphics board sends (U61 0C52) ===== -->
+  <rect x="388" y="514" width="352" height="430" rx="14" fill="#dff3ec" stroke="#1f8a70" stroke-width="2"/>
+  <text class="h" x="564" y="546" text-anchor="middle">Graphics board sends</text>
+  <text class="ad" x="564" y="566" text-anchor="middle">U61 0C52</text>
+  <rect class="pg" x="408" y="582" width="250" height="40" rx="20"/>
+  <text class="t" x="533" y="608" text-anchor="middle">a byte to send</text>
+  <line class="ln" x1="533" y1="622" x2="533" y2="644" marker-end="url(#a)"/>
+  <rect class="q" x="408" y="646" width="250" height="52" rx="8"/>
+  <text class="t" x="533" y="669" text-anchor="middle">port 20 bit 5 = 1?</text>
+  <text class="ad" x="533" y="689" text-anchor="middle">0C52</text>
+  <path class="ln" d="M658 678 h28 v-44 h-62 v10" marker-end="url(#a)"/>
+  <text class="s" x="692" y="670">no</text>
+  <line class="ln" x1="533" y1="698" x2="533" y2="720" marker-end="url(#a)"/>
+  <rect class="pg" x="408" y="722" width="250" height="52" rx="8"/>
+  <text class="t" x="533" y="745" text-anchor="middle">write port 40</text>
+  <text class="ad" x="533" y="765" text-anchor="middle">0C59</text>
+  <rect class="note" x="402" y="796" width="324" height="64" rx="8"/>
+  <text class="s" x="564" y="822" text-anchor="middle">0C47 sends its 87h</text>
+  <text class="s" x="564" y="846" text-anchor="middle">through here too</text>
+
+  <text class="s" x="380" y="976" text-anchor="middle">No interrupts: every wait is a loop that reads a status port.</text>
+</svg>

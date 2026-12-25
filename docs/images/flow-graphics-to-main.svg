@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" role="img" aria-labelledby="t d">
+  <title id="t">One byte from the graphics board to the main board</title>
+  <desc id="d">The graphics board reads port 20 until bit 5 is set, then writes the byte to port 40 and the mailbox is full. The main board reads port 90 until bit 0 is set, then reads the byte from port 80 and the mailbox is empty again, so bit 5 of port 20 is set again.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;fill:#1d2430}
+    .title{font-size:28px;font-weight:700}
+    .h{font-size:22px;font-weight:700}
+    .l{font-size:20px;font-weight:600}
+    .s{font-size:18px;fill:#5a6170}
+    .f{font-size:16px;fill:#5a6170}
+    .n{font-size:16px;font-weight:700;fill:#ffffff}
+    .ln{stroke:#33415c;stroke-width:3;fill:none}
+    .dash{stroke:#33415c;stroke-width:2.5;fill:none;stroke-dasharray:8 6}
+  </style>
+  <rect x="1" y="1" width="758" height="638" rx="16" fill="#fbfaf7" stroke="#d9d6cc"/>
+  <text class="title" x="380" y="42" text-anchor="middle">One byte: graphics board to main board</text>
+
+  <!-- heads -->
+  <rect x="30" y="62" width="200" height="66" rx="16" fill="#e3eefa" stroke="#2f6fb3" stroke-width="2.5"/>
+  <text class="h" x="130" y="92" text-anchor="middle">Main board</text>
+  <text class="s" x="130" y="116" text-anchor="middle">8085</text>
+  <rect x="290" y="62" width="180" height="66" rx="12" fill="#fbefd9" stroke="#c27c0e" stroke-width="2.5"/>
+  <text class="h" x="380" y="92" text-anchor="middle">Mailbox</text>
+  <text class="s" x="380" y="116" text-anchor="middle">to main board</text>
+  <rect x="530" y="62" width="200" height="66" rx="16" fill="#dff3ec" stroke="#1f8a70" stroke-width="2.5"/>
+  <text class="h" x="630" y="92" text-anchor="middle">Graphics board</text>
+  <text class="s" x="630" y="116" text-anchor="middle">Z80</text>
+
+  <!-- lifelines -->
+  <line x1="130" y1="128" x2="130" y2="560" stroke="#2f6fb3" stroke-width="2.5"/>
+  <line x1="630" y1="128" x2="630" y2="560" stroke="#1f8a70" stroke-width="2.5"/>
+  <rect x="368" y="128" width="24" height="122" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/>
+  <rect x="368" y="250" width="24" height="160" fill="#e0a54a" stroke="#c27c0e" stroke-width="2"/>
+  <rect x="368" y="410" width="24" height="150" fill="#ffffff" stroke="#c27c0e" stroke-width="2"/>
+  <text class="s" x="404" y="152">empty</text>
+
+  <!-- 1: graphics board waits for bit 5 -->
+  <circle cx="710" cy="180" r="14" fill="#1f8a70"/><text class="n" x="710" y="186" text-anchor="middle">1</text>
+  <path class="ln" d="M630 162 h-56 v38 h52" marker-end="url(#a)"/>
+  <text class="l" x="564" y="178" text-anchor="end">read port 20</text>
+  <text class="s" x="564" y="200" text-anchor="end">until bit 5 = 1</text>
+
+  <!-- 2: graphics board writes port 40 -->
+  <circle cx="710" cy="250" r="14" fill="#1f8a70"/><text class="n" x="710" y="256" text-anchor="middle">2</text>
+  <text class="l" x="511" y="240" text-anchor="middle">write port 40</text>
+  <line class="ln" x1="628" y1="250" x2="394" y2="250" marker-end="url(#a)"/>
+  <text class="l" x="356" y="256" text-anchor="end" style="fill:#9a5f05">now full</text>
+
+  <!-- 3: main board waits for bit 0 -->
+  <circle cx="50" cy="320" r="14" fill="#2f6fb3"/><text class="n" x="50" y="326" text-anchor="middle">3</text>
+  <path class="ln" d="M130 302 h56 v38 h-52" marker-end="url(#a)"/>
+  <text class="l" x="196" y="318">read port 90</text>
+  <text class="s" x="196" y="340">until bit 0 = 1</text>
+
+  <!-- 4: main board reads port 80 -->
+  <circle cx="50" cy="410" r="14" fill="#2f6fb3"/><text class="n" x="50" y="416" text-anchor="middle">4</text>
+  <text class="l" x="248" y="400" text-anchor="middle">read port 80</text>
+  <line class="ln" x1="366" y1="410" x2="132" y2="410" marker-end="url(#a)"/>
+  <text class="s" x="248" y="436" text-anchor="middle">the byte</text>
+  <text class="l" x="404" y="416" style="fill:#9a5f05">empty again</text>
+
+  <!-- 5: status back to the graphics board -->
+  <text class="s" x="510" y="482" text-anchor="middle">port 20 bit 5 = 1 again</text>
+  <line class="dash" x1="394" y1="494" x2="626" y2="494" marker-end="url(#a)"/>
+  <text class="s" x="510" y="522" text-anchor="middle">the next byte may go</text>
+
+  <line x1="30" y1="578" x2="730" y2="578" stroke="#d9d6cc" stroke-width="1.5"/>
+  <text class="f" x="380" y="602" text-anchor="middle">Graphics board U61: 0C52 waits, 0C59 writes.</text>
+  <text class="f" x="380" y="624" text-anchor="middle">Main board U32: 96D6 tests bit 0, 96DF reads; the loop at 9700 asks again.</text>
+</svg>

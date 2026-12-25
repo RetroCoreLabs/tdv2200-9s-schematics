@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 800" role="img" aria-labelledby="t d">
+  <title id="t">A whole exchange: the host asks the graphics board who it is</title>
+  <desc id="d">The host sends US ESC " 1 7 h. The main board passes US as 1F, then each later host byte as 82h followed by the byte. After every byte it waits until the graphics board sends 87h. The graphics board answers with its name text and CR, which the main board passes to the host unchanged, and then sends 87h.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+  </defs>
+  <style>
+    text{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;fill:#1d2430}
+    .title{font-size:26px;font-weight:700}
+    .h{font-size:22px;font-weight:700}
+    .s{font-size:18px;fill:#5a6170}
+    .f{font-size:16px;fill:#5a6170}
+    .b{font-size:19px;font-weight:700;font-family:Consolas,"Cascadia Mono",Menlo,monospace;fill:#1d2430}
+    .r{font-size:19px;font-weight:700;font-family:Consolas,"Cascadia Mono",Menlo,monospace;fill:#14705a}
+    .ln{stroke:#33415c;stroke-width:2.5;fill:none}
+    .bk{stroke:#1f8a70;stroke-width:2.5;fill:none}
+    .wait{fill:#c9d3e0}
+  </style>
+  <rect x="1" y="1" width="758" height="798" rx="16" fill="#fbfaf7" stroke="#d9d6cc"/>
+  <text class="title" x="380" y="40" text-anchor="middle">A whole exchange: "who are you?"</text>
+
+  <!-- heads -->
+  <rect x="20" y="60" width="120" height="58" rx="14" fill="#efefef" stroke="#8a8f98" stroke-width="2.5"/>
+  <text class="h" x="80" y="96" text-anchor="middle">Host</text>
+  <rect x="200" y="60" width="180" height="58" rx="14" fill="#e3eefa" stroke="#2f6fb3" stroke-width="2.5"/>
+  <text class="h" x="290" y="96" text-anchor="middle">Main board</text>
+  <rect x="440" y="60" width="180" height="58" rx="14" fill="#dff3ec" stroke="#1f8a70" stroke-width="2.5"/>
+  <text class="h" x="530" y="96" text-anchor="middle">Graphics board</text>
+
+  <line x1="80" y1="118" x2="80" y2="700" stroke="#8a8f98" stroke-width="2.5"/>
+  <line x1="290" y1="118" x2="290" y2="700" stroke="#2f6fb3" stroke-width="2.5"/>
+  <line x1="530" y1="118" x2="530" y2="700" stroke="#1f8a70" stroke-width="2.5"/>
+
+  <!-- main board waiting at 9700 -->
+  <rect class="wait" x="283" y="196" width="14" height="44"/>
+  <rect class="wait" x="283" y="316" width="14" height="38"/>
+  <rect class="wait" x="283" y="386" width="14" height="38"/>
+  <rect class="wait" x="283" y="530" width="14" height="140"/>
+
+  <!-- US -->
+  <text class="b" x="185" y="152" text-anchor="middle">US 1F</text>
+  <line class="ln" x1="82" y1="162" x2="288" y2="162" marker-end="url(#a)"/>
+  <text class="b" x="410" y="186" text-anchor="middle">1F</text>
+  <line class="ln" x1="292" y1="196" x2="528" y2="196" marker-end="url(#a)"/>
+  <text class="s" x="552" y="202">graphics mode on</text>
+  <text class="r" x="410" y="230" text-anchor="middle">87</text>
+  <line class="bk" x1="528" y1="240" x2="292" y2="240" marker-end="url(#a)"/>
+  <text class="s" x="552" y="246">ready</text>
+
+  <!-- ESC -->
+  <text class="b" x="185" y="282" text-anchor="middle">ESC 1B</text>
+  <line class="ln" x1="82" y1="292" x2="288" y2="292" marker-end="url(#a)"/>
+  <text class="b" x="410" y="306" text-anchor="middle">82</text>
+  <line class="ln" x1="292" y1="316" x2="528" y2="316" marker-end="url(#a)"/>
+  <text class="s" x="552" y="322">a host byte follows</text>
+  <text class="r" x="410" y="344" text-anchor="middle">87</text>
+  <line class="bk" x1="528" y1="354" x2="292" y2="354" marker-end="url(#a)"/>
+  <text class="b" x="410" y="376" text-anchor="middle">1B</text>
+  <line class="ln" x1="292" y1="386" x2="528" y2="386" marker-end="url(#a)"/>
+  <text class="s" x="552" y="392">the byte</text>
+  <text class="r" x="410" y="414" text-anchor="middle">87</text>
+  <line class="bk" x1="528" y1="424" x2="292" y2="424" marker-end="url(#a)"/>
+  <text class="s" x="552" y="430">ready</text>
+
+  <!-- the rest of the request -->
+  <rect x="100" y="446" width="640" height="66" rx="10" fill="#f1f3f6" stroke="#b9c0cc" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text class="s" x="420" y="472" text-anchor="middle">the same four steps for each byte of</text>
+  <text class="b" x="420" y="500" text-anchor="middle">" 1 7 h   (22 31 37 68)</text>
+
+  <!-- reply -->
+  <text class="r" x="410" y="546" text-anchor="middle">TD720 FW067 ...</text>
+  <line class="bk" x1="528" y1="556" x2="292" y2="556" marker-end="url(#a)"/>
+  <text class="s" x="552" y="562">its name, as</text>
+  <text class="s" x="552" y="584">plain bytes</text>
+  <text class="r" x="410" y="606" text-anchor="middle">CR 0D</text>
+  <line class="bk" x1="528" y1="616" x2="292" y2="616" marker-end="url(#a)"/>
+  <text class="s" x="185" y="572" text-anchor="middle">passed on</text>
+  <line class="bk" x1="288" y1="582" x2="82" y2="582" marker-end="url(#a)"/>
+  <text class="s" x="185" y="632" text-anchor="middle">unchanged</text>
+  <line class="bk" x1="288" y1="642" x2="82" y2="642" marker-end="url(#a)"/>
+  <text class="r" x="410" y="654" text-anchor="middle">87</text>
+  <line class="bk" x1="528" y1="664" x2="292" y2="664" marker-end="url(#a)"/>
+  <text class="s" x="552" y="670">ready: the main</text>
+  <text class="s" x="552" y="692">board stops waiting</text>
+
+  <line x1="20" y1="716" x2="740" y2="716" stroke="#d9d6cc" stroke-width="1.5"/>
+  <rect class="wait" x="24" y="730" width="14" height="18"/>
+  <text class="f" x="46" y="745">main board waits at U32 9700 until the board sends 87h</text>
+  <text class="f" x="24" y="768">US: U93 26FA. 82h + byte: U32 97A9. 87h: U61 0C47, each time the board</text>
+  <text class="f" x="24" y="788">waits for a byte. Every step read in the ROM dumps.</text>
+</svg>

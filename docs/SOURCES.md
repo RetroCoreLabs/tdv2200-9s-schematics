@@ -89,6 +89,12 @@ and graphics as a marked assumption (`Tdv2200CombinedDisplay.cs`).
 | Main board: `IN A,(90) / AND 02` - the board can take a byte; `OUT (80),A` | U32 96E9, 96F1 | ROM, checked |
 | Graphics board: status 20 bit 6 / data 40 in; status 20 bit 5 / data 40 out | U61 0C33, 0C3D, 0C52, 0C59 | ROM, checked |
 | Both sides poll; no interrupt is seen | `Td720Link.cs` | RetroCore |
+| Main board send routine: checks `G`, waits for 90 bit 1, `OUT (80),A`, then `CALL 9700` | U32 96E2-96F6 | ROM, checked |
+| Main board take routine: checks `G`, tests 90 bit 0 once, returns with carry set when no byte waits | U32 96D0-96E1 | ROM, checked |
+| 9700 loops until a byte comes; below 80h goes to the host line (`CALL 00C4`); 80h and up through the table at 9729 by the low three bits (`3ECA`: eight `RRC`, `ANI 07`); entry 7 (87h) is `RET`, entry 4 (84h) homes the cursor and erases the screen | U32 9700-977F, U93 3ECA | ROM, checked |
+| US in graphics mode sends a plain 1F; each later host byte goes as 82h, then the byte `ANI 7F`; CAN ends graphics mode | U93 26FA, U32 97A9-97C0 | ROM, checked |
+| The graphics board sends 87h (`LD L,87 / CALL 0C52`) when it waits for a byte and the mark F012 is 0; reading port 40 clears F012 | U61 0C2C, 0C47, 0C3D | ROM, checked |
+| The host's identify request `US ESC " 1 7 h` is answered with the firmware name text | RetroCore test `Tdv2200GraphicsLinkTests.IdentifyRequestFromTheHost_IsAnsweredByTheGraphicsBoard` | RetroCore |
 
 The two one-byte latches, each with a "full" flag, are the least hardware that gives the four
 status bits (`Td720Link.cs`). They are a **model of the behaviour**, not parts seen on a board.
