@@ -14,7 +14,7 @@
 # Build, from the repository root (the output must be outside the checkout):
 #   mkdocs build --strict -f eng/docs-site/mkdocs.yml -d <a folder outside the checkout>
 site_name: tdv2200-9s-schematics
-site_description: How the TD720 graphics board of the Tandberg TDV 2200/9 S terminal works and connects to the main board - a logical schematic made from the firmware, and a comparison of the TDV terminals
+site_description: How the TD720 graphics board of the Tandberg TDV 2200/9 S terminal works and connects to the main board - a logical schematic made from the firmware, a draft of the real board's wiring traced from photos, and a comparison of the TDV terminals
 site_url: https://retrocorelabs.github.io/tdv2200-9s-schematics/
 repo_url: https://github.com/RetroCoreLabs/tdv2200-9s-schematics
 repo_name: RetroCoreLabs/tdv2200-9s-schematics
