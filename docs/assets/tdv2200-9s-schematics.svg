@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="t">
+  <title id="t">tdv2200-9s-schematics: a chip with a line drawing on it</title>
+  <!-- The site's header colour as the background, so the same file reads in the blue header
+       (the square disappears into it) and in a browser tab of any colour. -->
+  <rect width="64" height="64" rx="12" fill="#3f51b5"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- chip body with its notch -->
+    <path d="M28 12 H21 a3 3 0 0 0 -3 3 V49 a3 3 0 0 0 3 3 H43 a3 3 0 0 0 3 -3 V15 a3 3 0 0 0 -3 -3 H36 a4 4 0 0 1 -8 0 Z"/>
+    <!-- four legs on each side -->
+    <path d="M10 20 H18 M10 28 H18 M10 36 H18 M10 44 H18 M46 20 H54 M46 28 H54 M46 36 H54 M46 44 H54"/>
+    <!-- the picture the board draws: a line chart -->
+    <path d="M24 44 L29 36 L34 40 L40 27"/>
+  </g>
+</svg>

@@ -1,5 +1,7 @@
 # tdv2200-9s-schematics
 
+<img src="docs/assets/tdv2200-9s-schematics.svg" alt="Icon: a chip with a line drawing on it" width="72" align="right">
+
 [![docs site](https://github.com/RetroCoreLabs/tdv2200-9s-schematics/actions/workflows/docs.yml/badge.svg)](https://github.com/RetroCoreLabs/tdv2200-9s-schematics/actions/workflows/docs.yml)
 [![licence](https://img.shields.io/github/license/RetroCoreLabs/tdv2200-9s-schematics)](LICENSE)
 

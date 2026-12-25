@@ -57,6 +57,10 @@ hooks:
   - hooks.py
 theme:
   name: material
+  # The repository's own icon in the header and in the browser tab, not the theme's stock one.
+  # Paths are from docs_dir, the repository root.
+  logo: docs/assets/tdv2200-9s-schematics.svg
+  favicon: docs/assets/tdv2200-9s-schematics.svg
   palette:
     - media: "(prefers-color-scheme)"
       toggle: {icon: material/brightness-auto, name: Switch to light mode}
