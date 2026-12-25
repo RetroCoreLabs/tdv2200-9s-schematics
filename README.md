@@ -50,6 +50,8 @@ processor and firmware, and passes bytes to and from the main board one at a tim
   ([docs/TD720-traced-draft.pdf](docs/TD720-traced-draft.pdf)), and the program that made it,
   in `trace/`.
 
+![The link sheet of the KiCad drawing: two one-byte latches between the main board and the graphics board, the main board's status port 90, the board side of port 40, and the two `full` flags the firmware of both boards polls, with the firmware addresses that prove them in the notes at the bottom left.](docs/images/schematic-link-sheet.png)
+
 ## Where to start
 
 | Page | What it tells you |
