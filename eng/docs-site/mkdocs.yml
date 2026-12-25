@@ -46,6 +46,7 @@ nav:
   - Details and sources:
     - Sources for every fact: docs/SOURCES.md
     - Other sources: docs/details/related-sources.md
+    - Working with the files: docs/details/working-with-the-files.md
 hooks:
   - hooks.py
 theme:
