@@ -61,8 +61,10 @@ Both are marked as assumptions in its source, so neither is drawn on the schemat
 
 Two boards have been photographed. Which version Ronny Hansen's board is, is not known.
 
-**Version A**, on the Norsk Data hardware page for board 965660 ("TDV-2200/S graphics board"; read
-in a local copy of the sintran.com site, photo `nd-965660-1.jpg`, component side):
+**Version A**, on the [Norsk Data hardware page for board 965660](http://norsk-data.com/hardware/hw-terminal/nd-965660.html)
+("TDV-2200/S graphics board"; read in a local copy of the sintran.com site, photo
+[`nd-965660-1.jpg`](http://norsk-data.com/hardware/hw-terminal/nd-965660-1.jpg), component side;
+both links are the original addresses from the local copy's index, not checked live):
 
 - printed "(C) 1984 Digital Engineering, Inc.", "Retro-Graphics", "Made in USA";
 - an SGS Z8400AB1 Z80A processor at U47;
@@ -77,7 +79,7 @@ chip; an MK3880 or Z80A processor; chips marked 965786-2.1 at U53 and U61; a 338
 with 2 layers; connectors J1 and J4 for power, J2 and J5 to the main board.
 
 **Ronny Hansen's board**, from one photo taken on 11 December 2026 and recorded in the RetroTerm
-repository (`docs/BUGS.md`, entry B65). The photo is not in any repository and was **not checked
+repository ([`docs/BUGS.md`, entry B65](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md#b65---td720-board-the-graphics-text-mark-does-not-blink-on-screen-because-the-boards-tick-rate-is-not-known-open)). The photo is not in any repository and was **not checked
 again** for this drawing:
 
 - an SGS Z8400BB1 processor;
@@ -87,5 +89,5 @@ again** for this drawing:
 - the main board is marked "TDV2200 S MAINBOARD", level 3, week 50 of 1985, with a TMS9937 video
   controller.
 
-The ROM set readme by Frode van der Meeren notes that U9 on the graphics card "may be
+The ROM set [readme](https://github.com/Supermagnum/Tandberg/blob/main/TDV-2200/readme.md) by Frode van der Meeren notes that U9 on the graphics card "may be
 programmable, but unfortunately soldered down". It has not been read, and its job is not known.

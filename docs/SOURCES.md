@@ -10,7 +10,7 @@ Labels used below:
 |---|---|
 | **ROM, checked** | Read in the ROM dump and checked again, byte by byte, when this drawing was made (24 December 2026). |
 | **RetroCore** | Read in the RetroCore emulator of the graphics board, which runs the real firmware. RetroCore is a private repository (Azure DevOps); the file names below are inside `Nuget/RetroCore.Machines.TDV2200/` there. |
-| **Photo (B65)** | Read from Ronny's photo of the board, 11 December 2026, as recorded in the RetroTerm repository, `docs/BUGS.md` entry B65. The photo is not in any repository and was **not re-checked** for this drawing. |
+| **Photo (B65)** | Read from Ronny's photo of the board, 11 December 2026, as recorded in the RetroTerm repository, [`docs/BUGS.md` entry B65](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md#b65---td720-board-the-graphics-text-mark-does-not-blink-on-screen-because-the-boards-tick-rate-is-not-known-open). The photo is not in any repository and was **not re-checked** for this drawing. |
 | **Earlier board** | From documents of the original TDV 2200 (1980) main board, not the 9 S. Shown for comparison only. |
 | **NOT KNOWN** | No source shows it. Drawn as a box with that label, never as an invented part. |
 
@@ -23,8 +23,8 @@ themselves are not in this repository.
 
 | Fact | Source | Label |
 |---|---|---|
-| U61 is 067141, sum 92AF; U53 is 067142, sum 229C; both 2764 (8 KB) | ROM set readme by Frode van der Meeren (2020); sums computed again on the dumps: 92AF and 229C | ROM, checked |
-| U61 holds "TD720 FW067 V1.4 (C) Copyright Digital Engineering, Inc. 1984" | RetroCore `Td720GraphicsBoard.cs` (class summary); RetroTerm `docs/BUGS.md` | RetroCore |
+| U61 is 067141, sum 92AF; U53 is 067142, sum 229C; both 2764 (8 KB) | ROM set [readme](https://github.com/Supermagnum/Tandberg/blob/main/TDV-2200/readme.md) by Frode van der Meeren (2020); sums computed again on the dumps: 92AF and 229C | ROM, checked |
+| U61 holds "TD720 FW067 V1.4 (C) Copyright Digital Engineering, Inc. 1984" | RetroCore `Td720GraphicsBoard.cs` (class summary); RetroTerm [`docs/BUGS.md`](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md) | RetroCore |
 | The processor runs Z80 code | Both ROMs disassemble as Z80; RetroCore runs them on its Z80 | RetroCore |
 | U61 starts `C3 8C 0E` (jump to 0E8C, the reset code) | Dump offset 0000 | ROM, checked |
 | U61 at 0000-1FFF, U53 at 2000-3FFF | `Td720Memory.cs` (U61's restart vectors jump into U53, 0010 to 22E7) | RetroCore |
@@ -33,10 +33,10 @@ themselves are not in this repository.
 | 4000-BFFF is never addressed | `Td720Memory.cs` counts every access there; the tests keep the count at zero | RetroCore |
 | NMI vector 0066 jumps to 0D3E, which only counts timers down | Dump offset 0066: `C3 3E 0D` | ROM, checked |
 | The firmware cannot start without a periodic NMI (1BB2 waits for F048 to reach zero) | `Td720GraphicsBoard.cs` remarks | RetroCore |
-| Start-up count at 0DF3 ties the Z80 clock to the NMI rate: count = 2 x clock / (49 x NMI rate) | `Td720GraphicsBoard.cs` remarks; RetroTerm `docs/BUGS.md` B65 | RetroCore |
-| Processor marking SGS Z8400BB1 | RetroTerm `docs/BUGS.md` B65 | Photo (B65) |
-| No crystal on the board | RetroTerm `docs/BUGS.md` B65 | Photo (B65) |
-| U9 "may be programmable, but unfortunately soldered down" | ROM set readme by Frode van der Meeren | ROM set notes |
+| Start-up count at 0DF3 ties the Z80 clock to the NMI rate: count = 2 x clock / (49 x NMI rate) | `Td720GraphicsBoard.cs` remarks; RetroTerm [`docs/BUGS.md` B65](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md#b65---td720-board-the-graphics-text-mark-does-not-blink-on-screen-because-the-boards-tick-rate-is-not-known-open) | RetroCore |
+| Processor marking SGS Z8400BB1 | RetroTerm [`docs/BUGS.md` B65](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md#b65---td720-board-the-graphics-text-mark-does-not-blink-on-screen-because-the-boards-tick-rate-is-not-known-open) | Photo (B65) |
+| No crystal on the board | RetroTerm [`docs/BUGS.md` B65](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md#b65---td720-board-the-graphics-text-mark-does-not-blink-on-screen-because-the-boards-tick-rate-is-not-known-open) | Photo (B65) |
+| U9 "may be programmable, but unfortunately soldered down" | ROM set [readme](https://github.com/Supermagnum/Tandberg/blob/main/TDV-2200/readme.md) by Frode van der Meeren | ROM set notes |
 
 **NOT KNOWN boxes:** the Z80 clock source, the NMI source, the reset source (one box, BLK4); the
 work RAM chips (BLK2); the memory decode parts (BLK3). U9's job is not known, so U9 is not drawn.
@@ -72,9 +72,9 @@ were checked on the dump.
 | Registers 0-13 from the table at 0E55: `1E 18 18 01 63 02 55 57 00 03 00 00 00 00` | Dump offset 0E55 | ROM, checked |
 | R0 1E: 31 characters a line; R1 18: 24 shown; R4 63: 100 rows; R6 55: 85 rows shown; R9 03: 4 scan lines a row | 6845 register meanings applied to the bytes above | ROM, checked |
 | R2 comes from one of three timing sets, table 0E4C | `Tdv2200CombinedDisplay.cs` | RetroCore |
-| Display chip marking Hitachi HD46505RP-2 | RetroTerm `docs/BUGS.md` B65 | Photo (B65) |
+| Display chip marking Hitachi HD46505RP-2 | RetroTerm [`docs/BUGS.md` B65](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md#b65---td720-board-the-graphics-text-mark-does-not-blink-on-screen-because-the-boards-tick-rate-is-not-known-open) | Photo (B65) |
 | Four banks of 8 KB behind the window; dot line Y in bank (Y AND 3) at C000 + 96 x (Y >> 2) + X / 8, leftmost dot in bit 7 | Plot routine 09DC, `Td720Memory.cs` | RetroCore |
-| 720 x 336 dots are drawn | RetroTerm `docs/spec/TDV2200/TDV2200-GRAPHIC-OPTION-TD720.md`, section 3 ("The picture", labelled ROM there) | RetroTerm document |
+| 720 x 336 dots are drawn | RetroTerm [`docs/spec/TDV2200/TDV2200-GRAPHIC-OPTION-TD720.md`, section 3](https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/spec/TDV2200/TDV2200-GRAPHIC-OPTION-TD720.md#the-picture-rom) ("The picture", labelled ROM there) | RetroTerm document |
 
 **NOT KNOWN boxes:** how RS and R/W reach the display chip (BLK21); the refresh address path from
 the display chip to the picture memory (BLK24); the picture memory chips (BLK22); dot shift-out,
@@ -118,11 +118,11 @@ schematic or photo shows the circuit.
 | Data port 80, status port 90 | U32 96D6, 96DF, 96E9, 96F1 | ROM, checked |
 | Every link routine first checks set-up byte 0Bh (RAM 5953) is `G` | `Td720MainPorts.cs`; 21CB in U93 reads set-up byte 0B (`LD HL,000B`) | RetroCore, 21CB checked |
 | With `G` and no board the firmware waits for ever | 9700, `TDV2200Machine.cs` | RetroCore |
-| The 8085 puts the port number on A8-A15 as well as A0-A7 | tingox `notes/address_map.md`, "I/O addresses" | Earlier board notes |
-| I/O 8000-FFFF are "Expansion cards"; 0000-7FFF the main board's own chips | Frode van der Meeren's I/O map for these terminals (Ronny's local hardware archive, `Terminal Mem IO-map.txt`) | ROM set notes |
-| Connector W10 "Extension Signal and Power Connection", 40 pins, pin table | TDV 2200 Hardware Manual TDV-392894-0, section 3.9, pages 35-36; tingox mainboard sheet 1 (W10 "Extension") | Earlier board |
-| The earlier board's I/O logic decodes A12-A15 and names enables for 0000-7000 only | tingox `notes/mainboard.md`, "I/O Logic" | Earlier board |
-| The graphics board's cable is J2; main board "TDV2200 S MAINBOARD", level 3, week 50 of 1985, TMS9937 video controller | RetroTerm `docs/BUGS.md` B65 | Photo (B65) |
+| The 8085 puts the port number on A8-A15 as well as A0-A7 | tingox [`notes/address_map.md`](https://gitlab.com/tingox/tandberg-tdv2200-series/-/blob/master/notes/address_map.md), "I/O addresses" | Earlier board notes |
+| I/O 8000-FFFF are "Expansion cards"; 0000-7FFF the main board's own chips | Frode van der Meeren's I/O map for these terminals ([`Terminal Mem IO-map.txt`](https://github.com/Supermagnum/Tandberg/blob/main/TDV-2200/Terminal%20Mem%20IO-map.txt) in Supermagnum/Tandberg; also in Ronny's local hardware archive) | ROM set notes |
+| Connector W10 "Extension Signal and Power Connection", 40 pins, pin table | TDV 2200 Hardware Manual TDV-392894-0 ([OCR text](https://github.com/RetroCoreLabs/RetroTerm/blob/main/docs/spec/TDV2200/OCR/TDV-392894-0-EN_combined.md)), section 3.9, pages 35-36; tingox [mainboard sheet 1](https://gitlab.com/tingox/tandberg-tdv2200-series/-/blob/master/Tandberg_TDV2000_schematics/mainboard_1.sch) (W10 "Extension") | Earlier board |
+| The earlier board's I/O logic decodes A12-A15 and names enables for 0000-7000 only | tingox [`notes/mainboard.md`](https://gitlab.com/tingox/tandberg-tdv2200-series/-/blob/master/notes/mainboard.md), "I/O Logic" | Earlier board |
+| The graphics board's cable is J2; main board "TDV2200 S MAINBOARD", level 3, week 50 of 1985, TMS9937 video controller | RetroTerm [`docs/BUGS.md` B65](https://github.com/RetroCoreLabs/RetroTerm/blob/ui-style-guide/docs/BUGS.md#b65---td720-board-the-graphics-text-mark-does-not-blink-on-screen-because-the-boards-tick-rate-is-not-known-open) | Photo (B65) |
 
 **NOT KNOWN boxes:** the 9 S main board's I/O 80/90 decode (BLK51) and where the graphics picture
 joins the main board video (BLK52). Whether the 9 S board has W10, and whether J2 plugs into it, is
