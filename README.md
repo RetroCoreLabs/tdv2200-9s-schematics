@@ -6,7 +6,7 @@
 **A schematic of the TD720 graphics board in the Tandberg TDV 2200/9 S terminal, and of how it
 connects to the terminal's main board.**
 
-[The terminal](#about-the-tdv-22009-s) · [What is here](#what-is-in-this-repository) · [Where to start](#where-to-start) · [Status](#status) · [Working with the files](#working-with-the-files) · [Licence](#licence)
+[The terminal](#about-the-tdv-22009-s) · [What is here](#what-is-in-this-repository) · [Where to start](#where-to-start) · [Status](#status) · [Working with the files](#working-with-the-files) · [Licence](#licence) · [Source on GitHub](https://github.com/RetroCoreLabs/tdv2200-9s-schematics)
 
 > [!IMPORTANT]
 > **How these schematics were made.** They were drawn by AI (Claude, a model made by Anthropic)

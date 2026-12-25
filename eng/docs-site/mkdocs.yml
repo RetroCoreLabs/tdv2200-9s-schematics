@@ -31,13 +31,13 @@ exclude_docs: |
 nav:
   - Home: README.md
   - How it works:
-    - docs/how-it-works/index.md
+    - Overview: docs/how-it-works/index.md
     - How the boards talk: docs/how-it-works/link.md
     - The graphics board: docs/how-it-works/graphics-board.md
     - The picture memory: docs/how-it-works/picture-memory.md
     - Known and not known: docs/how-it-works/known-and-unknown.md
   - The schematics:
-    - docs/sheets/index.md
+    - Overview: docs/sheets/index.md
     - Processor and memory: docs/sheets/td720_cpu_memory.md
     - I/O ports: docs/sheets/td720_io_decode.md
     - Display chip and picture memory: docs/sheets/td720_display.md
@@ -45,7 +45,7 @@ nav:
     - Light pen: docs/sheets/td720_lightpen.md
     - The main board's side: docs/sheets/main_board_interface.md
   - The traced board:
-    - docs/traced-board/index.md
+    - Overview: docs/traced-board/index.md
     - Every chip, pin by pin: docs/traced-board/chips.md
     - Measuring plan: docs/traced-board/measuring-plan.md
   - Models compared: docs/TDV-MODELS-COMPARED.md
@@ -67,7 +67,11 @@ theme:
       scheme: slate
       toggle: {icon: material/brightness-4, name: Switch to system preference}
   features:
-    - navigation.indexes
+    # All menus are on the left: the headings of the open page stand in the page tree, under the
+    # page, not in a column of their own on the right. navigation.indexes is left out on purpose:
+    # with it the headings of a section's own page would be in no menu, so each section has an
+    # entry "Overview" instead.
+    - toc.integrate
     - navigation.sections
     - navigation.path
     - navigation.top
